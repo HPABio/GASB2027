@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "synbioreactor",
+    "name": "SynBioReactor",
+    "url": "https://synbioreactor.de/",
+    "kind": "project",
+    "logoUrl": "https://gasb.de/wp-content/uploads/2024/11/SBR2025-Logo.png",
+    "description": {
+      "en": "GASB’s summit for synbio start-ups, industry and investors.",
+      "de": "Der GASB-Gipfel für SynBio-Start-ups, Industrie und Investor:innen."
+    },
+    "logo": {
+      "src": "/media/2024/11/SBR2025-Logo-w800.webp",
+      "width": 800,
+      "height": 274,
+      "alt": {
+        "en": "SynBioReactor"
+      }
+    }
+  },
+  {
+    "slug": "bio-innovations-europe",
+    "name": "Bio Innovations Europe",
+    "url": "https://www.bioinnovationseurope.com/",
+    "kind": "collaboration",
+    "logoUrl": "https://gasb.de/wp-content/uploads/2026/04/LogoDesign_BioInnovationsFinal_BIE_Colour_Dates-scaled-1.webp",
+    "description": {
+      "en": "Industrial biotechnology meeting in The Hague, organised by World Bio Markets.",
+      "de": "Treffen der industriellen Biotechnologie in Den Haag, organisiert von World Bio Markets."
+    },
+    "logo": {
+      "src": "/media/2026/04/LogoDesign_BioInnovationsFinal_BIE_Colour_Dates-scaled-1-w800.webp",
+      "width": 800,
+      "height": 174,
+      "alt": {
+        "en": "Bio Innovations Europe"
+      }
+    }
+  },
+  {
+    "slug": "synbio-masteratlas",
+    "name": "SynBio Master Atlas",
+    "kind": "project",
+    "url": "/atlas/masters/",
+    "logoUrl": "https://gasb.de/wp-content/uploads/2022/06/Synbio_Masteratlas_Schriftzug.png",
+    "logo": {
+      "src": "/media/2022/06/Synbio_Masteratlas_Schriftzug-w800.webp",
+      "width": 800,
+      "height": 251,
+      "alt": {
+        "en": "SynBio Master Atlas"
+      }
+    }
+  },
+  {
+    "slug": "oekoprog",
+    "name": "Öko-Progressives Netzwerk",
+    "kind": "collaboration",
+    "url": "https://oekoprog.de/",
+    "logoUrl": "https://gasb.de/wp-content/uploads/2021/09/GASB-meets-Ökoprog-Logo-schwarz.png",
+    "logo": {
+      "src": "/media/2021/09/GASB-meets-Oekoprog-Logo-schwarz-w800.webp",
+      "width": 800,
+      "height": 644,
+      "alt": {
+        "en": "Öko-Progressives Netzwerk"
+      }
+    }
+  }
+]

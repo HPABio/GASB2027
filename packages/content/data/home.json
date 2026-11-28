@@ -1,0 +1,72 @@
+{
+  "heroTitle": {
+    "en": "We connect Germany’s synthetic biology community.",
+    "de": "Wir vernetzen die Community der Synthetischen Biologie in Deutschland."
+  },
+  "heroBody": {
+    "en": "GASB is a non-profit association run by early-career scientists. We organise conferences, speak up in politics, map where synthetic biology happens and explain the field to anyone who is curious.",
+    "de": "Die GASB ist ein gemeinnütziger Verein, getragen von jungen Wissenschaftler:innen. Wir organisieren Konferenzen, mischen uns in die Politik ein, kartieren, wo Synthetische Biologie stattfindet, und erklären das Feld allen, die neugierig sind."
+  },
+  "pillars": [
+    {
+      "title": {
+        "en": "Conferences and meetings",
+        "de": "Konferenzen und Treffen"
+      },
+      "body": {
+        "en": "Since 2017 our annual conference has brought the German synbio community together. We co-organise the German Conference on Synthetic Biology and run the SynBioReactor for founders and investors.",
+        "de": "Seit 2017 bringt unsere Jahreskonferenz die deutsche SynBio-Community zusammen. Wir organisieren die German Conference on Synthetic Biology mit und veranstalten den SynBioReactor für Gründer:innen und Investor:innen."
+      },
+      "href": "/activities/",
+      "linkLabel": {
+        "en": "See our formats",
+        "de": "Unsere Formate"
+      }
+    },
+    {
+      "title": {
+        "en": "A voice in politics",
+        "de": "Eine Stimme in der Politik"
+      },
+      "body": {
+        "en": "We ask parties where they stand, survey our community and bring its demands to Berlin and Brussels: from gene-editing rules to research funding.",
+        "de": "Wir fragen Parteien nach ihren Positionen, befragen unsere Community und bringen ihre Forderungen nach Berlin und Brüssel: von Gentechnik-Regeln bis zur Forschungsförderung."
+      },
+      "href": "/activities/politics/",
+      "linkLabel": {
+        "en": "Our political work",
+        "de": "Unsere politische Arbeit"
+      }
+    },
+    {
+      "title": {
+        "en": "The SynBio Atlas",
+        "de": "Der SynBio-Atlas"
+      },
+      "body": {
+        "en": "Where can you study synthetic biology, and which labs work on it? The Atlas maps master’s programmes and research groups across Germany.",
+        "de": "Wo kann man Synthetische Biologie studieren und welche Labore forschen dazu? Der Atlas zeigt Masterstudiengänge und Forschungsgruppen in ganz Deutschland."
+      },
+      "href": "/atlas/",
+      "linkLabel": {
+        "en": "Open the Atlas",
+        "de": "Atlas öffnen"
+      }
+    },
+    {
+      "title": {
+        "en": "Explaining the field",
+        "de": "Das Feld erklären"
+      },
+      "body": {
+        "en": "Synthetic biology raises big questions. Our guide explains how it works, what it is used for and how it is regulated in Germany, in plain language.",
+        "de": "Synthetische Biologie wirft große Fragen auf. Unser Leitfaden erklärt in einfacher Sprache, wie sie funktioniert, wofür sie genutzt wird und wie sie in Deutschland reguliert ist."
+      },
+      "href": "/synbio/",
+      "linkLabel": {
+        "en": "Read the guide",
+        "de": "Zum Leitfaden"
+      }
+    }
+  ]
+}

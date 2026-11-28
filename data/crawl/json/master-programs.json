@@ -1,0 +1,1364 @@
+{
+  "en": {
+    "intro": "# **SynBio Masteratlas**\n\nGerman Association for Synthetic Biology (GASB)",
+    "programs": [
+      {
+        "heading": "Philipps University of Marburg",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular Biology of Cellular Systems",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "120 CP",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "60-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "A mix of English and German",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Studienordnung.pdf",
+                "links": [
+                  {
+                    "text": "Studienordnung.pdf",
+                    "href": "https://www.uni-marburg.de/de/fb17/studium/master/msc-molbiol-zellulaerer-systeme/pruefungsordnung"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on SynBio",
+                "value": "Yes (max. 90 CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "#SyntheticMicrobiology\n#Modeling #DesignOfBiologicalSystems\n#CellularSignalProcessing\n#ChassisAndGenomes",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "LOEWE-Zentrum für Synthetische Mikrobiologe (Synmikro)",
+                "links": [
+                  {
+                    "text": "LOEWE-Zentrum für Synthetische Mikrobiologe (Synmikro)",
+                    "href": "https://www.uni-marburg.de/de/synmikro"
+                  }
+                ]
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "17 different research gropus Synmikro Research",
+                "links": [
+                  {
+                    "text": "Synmikro Research",
+                    "href": "https://www.uni-marburg.de/en/synmikro/research"
+                  }
+                ]
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "51-75% of the program can be Synthetic Biology (max. 90 CP)",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course (12 CP)",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in industry/ another university",
+                "value": "Both possible",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "Synthetic Microbiology, Microbial Genetics, …",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Studiendekanat Uni Marburg – Biologie\nbettina.maier@biologie.uni-marburg.de",
+                "links": [
+                  {
+                    "text": "Studiendekanat Uni Marburg – Biologie",
+                    "href": "https://www.uni-marburg.de/de/fb17/studium/beratung/studiendekanat"
+                  }
+                ]
+              },
+              {
+                "key": "Address",
+                "value": "Philipps-Universität Marburg,\nFachbereich Biologie, Karl-von-Frisch Str. 8, 35032 Marburg",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "TU Darmstadt",
+        "texts": [],
+        "slides": [
+          {
+            "title": "General Information",
+            "rows": [
+              {
+                "key": "Course of Study",
+                "value": "Synthetic Biology (M. Sc.)",
+                "links": []
+              },
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "105 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "15 CP",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "84 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "Primarily English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Dedicated Synthetic Biology master’s program\nUniversity specific scholarship\nMentoring Program",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Study program Synthetic Biology",
+                "links": [
+                  {
+                    "text": "Study program Synthetic Biology",
+                    "href": "https://www.bio.tu-darmstadt.de/studium/studieninteressierte/synthetic_biology_m__sc__/master_synthetic_biology.de.jsp"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes (max. 120 CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "-International and interdisciplinary\n-Method oriented\n-Engineering based approach\n-Creativity, innovation and independent work",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "Centre for Synthetic Biology",
+                "links": [
+                  {
+                    "text": "Centre for Synthetic Biology",
+                    "href": "https://www.tu-darmstadt.de/synbio/synbio/index.de.jsp"
+                  }
+                ]
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course or Extracurricular activity (6 CP)",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in industry/ another university",
+                "value": "Both possible",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Studienbüro-Team – Biologie – TU Darmstadt (tu-darmstadt.de)\nraetz@bio.tu-darmstadt.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "TU Darmstadt, Department of Biology, Schnittspahnstra. 11, 64287 Darmstadt",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rheinisch-Westfälische Technische Hochschule Aachen",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular and Applied Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "18 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "102 CP (62 CP with further restrictions)",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "51-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "A mix of English and German",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Specific Scholarships\nMentoring Program",
+                "links": [
+                  {
+                    "text": "Specific Scholarships",
+                    "href": "https://www.rwth-aachen.de/cms/root/studium/Im-Studium/~ehg/Stipendien-Foerderung/"
+                  }
+                ]
+              },
+              {
+                "key": "Important Links",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes; 75-102 CP",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "#SyntheticMicrobiology #ProteinEngineering\n#AutomationAndDigitalization\n#GenomeEngineering\n#ComputationalLifeSciences",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "Blank Lab",
+                "links": [
+                  {
+                    "text": "Blank Lab",
+                    "href": "https://www.iamb.rwth-aachen.de/cms/~ilqf/iamb/"
+                  }
+                ]
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "14",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "5",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (other faculties)",
+                "value": "1",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "76-100% of the program can be Synthetic Biology",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course (15 CP)",
+                "links": []
+              },
+              {
+                "key": "SynBio-related activites/organizations",
+                "value": "From courses to iGEM and conferences to external collaborations at an early stage; Contributions to GASB conferences are made and supervised and published (also together with students) in relevant SynBio journals.",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "Both possible",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "Synthetic Microbiology, Modeling of biological systems, iGEM, Synthetic enzyme cascades, Synthetic cell factories, Molecular Biology",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Fachstudienberatung – RWTH AACHEN UNIVERSITY Fachgruppe Biologie – Deutsch (rwth-aachen.de)\nStudienberater.Biologie@rwth-aachen.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "Aachen Biology and Biotechnology (ABBt), Worringerweg 1, 52074 Aachen",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "University of Cologne",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular and Applied Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "18 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "102 CP (62 CP with further restrictions)",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "51-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "Primarily English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Specific Scholarship: Cologne Graduate School of Ageing Master Fellowships",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Study orientation",
+                "links": [
+                  {
+                    "text": "Study orientation",
+                    "href": "https://studienorientierung.uni-koeln.de/range_of_courses/index_eng.html?app=true&id=343"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "No",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "–",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "21",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "No and Yes",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "–",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "https://biochemistry.uni-koeln.de/counseling#\nmaster-biochemistry@uni-koeln.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "University of Cologne, Institute of Biochemistry, Zülpicher Str. 47, 50674 Köln",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Saarland university",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "60 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "30 CP from 6 areas of specialisation + 30 CP Master’s thesis",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "7 obligatory practical courses (18+ weeks, 22 CP) + Master’s thesis (24 weeks, 30 CP)",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "German, English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "–NanoBioMed research hub\n-Helmholtz Institute for Pharmaceutical Research Saarland (HIPS)\n-Leibniz Institute for New Materials (INM)\n-Fraunhofer Institute for Biomedical Engineering (IBMT)\n-Max Planck Institute for Informatics (MPI)",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Program website\nwww.biotechnologie-saarland.de",
+                "links": [
+                  {
+                    "text": "Program website",
+                    "href": "http://www.uni-saarland.de/studium/angebot/master/biotechnologie.html"
+                  },
+                  {
+                    "text": "www.biotechnologie-saarland.de",
+                    "href": "http://www.biotechnologie-saarland.de/"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes (up to 56+ CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "– Industrial Biotechnology / Metabolic Engineering\n– Biotech Entrepreneurship / Bioeconomy / Sustainability\n– Pharmaceutical and Medical Biotechnology / Drug discovery\n– Bioinformatics",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "– Saarland University | Wittmann lab\n– Saarland University | Luzhetskyy lab\n– Saarland University | Tang lab\n– Leibniz INM | Weber lab\n– Helmholtz HIPS | Müller lab\n– Fraunhofer IMBT | Zimmermann lab",
+                "links": [
+                  {
+                    "text": "Wittmann lab",
+                    "href": "http://www.isbio.de/"
+                  },
+                  {
+                    "text": "Luzhetskyy lab",
+                    "href": "http://www.amegbio.com/"
+                  },
+                  {
+                    "text": "Tang lab",
+                    "href": "http://www.uni-saarland.de/fakultaet/nt/profs-gruppen/professuren/biowissenschaften/prof-dr-dora-tang.html"
+                  },
+                  {
+                    "text": "Leibniz INM",
+                    "href": "http://www.leibniz-inm.de/"
+                  },
+                  {
+                    "text": "Helmholtz HIPS",
+                    "href": "http://www.helmholtz-hips.de/"
+                  },
+                  {
+                    "text": "Fraunhofer IMBT",
+                    "href": "http://www.ibmt.fraunhofer.de/"
+                  }
+                ]
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "50+",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "10+",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "Up to 50% SynBio focus possible",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Soon",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "Both possible, also abroad",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "– Metabolic Engineering\n– Systems biology (Multi-omics)\n– Metabolic Modelling\n– Computational Biology\n– Optogenetics\n– Living therapeutic materials",
+                "links": []
+              },
+              {
+                "key": "SynBio-related activites/organizations",
+                "value": "– btS e.V. (life sciences student initiative)\n– Regular student excursions to SynBio-related conferences and companies",
+                "links": []
+              },
+              {
+                "key": "",
+                "value": "",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Dr.-Ing. Michael Kohlstedt\n+49(0)681-302-71974\nhttps://www.uni-saarland.de/studium/angebot/master/biotechnologie.html\nbiotechnologie@uni-saarland.de",
+                "links": [
+                  {
+                    "text": "https://www.uni-saarland.de/studium/angebot/master/biotechnologie.html",
+                    "href": "https://www.uni-saarland.de/studium/angebot/master/biotechnologie.html"
+                  }
+                ]
+              },
+              {
+                "key": "Address",
+                "value": "Saarland University, Institute of Systems Biotechnology, Campus A1.5, 66123 Saarbrücken",
+                "links": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "markers": [
+      {
+        "id": "Darmstadt",
+        "name": "Darmstadt",
+        "lat": 49.8748,
+        "lng": 8.6563
+      },
+      {
+        "id": "Marburg",
+        "name": "Marburg",
+        "lat": 50.8019,
+        "lng": 8.7658
+      },
+      {
+        "id": "Cologne",
+        "name": "Cologne",
+        "lat": 50.9283,
+        "lng": 6.9294
+      },
+      {
+        "id": "Aachen",
+        "name": "Aachen",
+        "lat": 50.7779,
+        "lng": 6.0775
+      },
+      {
+        "id": "Saarbrücken",
+        "name": "Saarbrücken",
+        "lat": 49.218934,
+        "lng": 7.065195
+      }
+    ]
+  },
+  "de": {
+    "intro": "# **SynBio Masteratlas**\n\nDeutsche Gesellschaft für Synthetische Biologie (GASB)",
+    "programs": [
+      {
+        "heading": "Philipps University of Marburg",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular Biology of Cellular Systems",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "120 CP",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "60-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "A mix of English and German",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Studienordnung.pdf",
+                "links": [
+                  {
+                    "text": "Studienordnung.pdf",
+                    "href": "https://www.uni-marburg.de/de/fb17/studium/master/msc-molbiol-zellulaerer-systeme/pruefungsordnung"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on SynBio",
+                "value": "Yes (max. 90 CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "#SyntheticMicrobiology\n#Modeling #DesignOfBiologicalSystems\n#CellularSignalProcessing\n#ChassisAndGenomes",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "LOEWE-Zentrum für Synthetische Mikrobiologe (Synmikro)",
+                "links": [
+                  {
+                    "text": "LOEWE-Zentrum für Synthetische Mikrobiologe (Synmikro)",
+                    "href": "https://www.uni-marburg.de/de/synmikro"
+                  }
+                ]
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "17 different research gropus Synmikro Research",
+                "links": [
+                  {
+                    "text": "Synmikro Research",
+                    "href": "https://www.uni-marburg.de/en/synmikro/research"
+                  }
+                ]
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "51-75% of the program can be Synthetic Biology (max. 90 CP)",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course (12 CP)",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in industry/ another university",
+                "value": "Both possible",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "Synthetic Microbiology, Microbial Genetics, …",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Studiendekanat Uni Marburg – Biologie\nbettina.maier@biologie.uni-marburg.de",
+                "links": [
+                  {
+                    "text": "Studiendekanat Uni Marburg – Biologie",
+                    "href": "https://www.uni-marburg.de/de/fb17/studium/beratung/studiendekanat"
+                  }
+                ]
+              },
+              {
+                "key": "Address",
+                "value": "Philipps-Universität Marburg,\nFachbereich Biologie, Karl-von-Frisch Str. 8, 35032 Marburg",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "TU Darmstadt",
+        "texts": [],
+        "slides": [
+          {
+            "title": "General Information",
+            "rows": [
+              {
+                "key": "Course of Study",
+                "value": "Synthetic Biology (M. Sc.)",
+                "links": []
+              },
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "105 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "15 CP",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "84 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "Primarily English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Dedicated Synthetic Biology master’s program\nUniversity specific scholarship\nMentoring Program",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Study program Synthetic Biology",
+                "links": [
+                  {
+                    "text": "Study program Synthetic Biology",
+                    "href": "https://www.bio.tu-darmstadt.de/studium/studieninteressierte/synthetic_biology_m__sc__/master_synthetic_biology.de.jsp"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes (max. 120 CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "-International and interdisciplinary\n-Method oriented\n-Engineering based approach\n-Creativity, innovation and independent work",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "Centre for Synthetic Biology",
+                "links": [
+                  {
+                    "text": "Centre for Synthetic Biology",
+                    "href": "https://www.tu-darmstadt.de/synbio/synbio/index.de.jsp"
+                  }
+                ]
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course or Extracurricular activity (6 CP)",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in industry/ another university",
+                "value": "Both possible",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Studienbüro-Team – Biologie – TU Darmstadt (tu-darmstadt.de)\nraetz@bio.tu-darmstadt.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "TU Darmstadt, Department of Biology, Schnittspahnstra. 11, 64287 Darmstadt",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Rheinisch-Westfälische Technische Hochschule Aachen",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular and Applied Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "18 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "102 CP (62 CP with further restrictions)",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "51-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "A mix of English and German",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Specific Scholarships\nMentoring Program",
+                "links": [
+                  {
+                    "text": "Specific Scholarships",
+                    "href": "https://www.rwth-aachen.de/cms/root/studium/Im-Studium/~ehg/Stipendien-Foerderung/"
+                  }
+                ]
+              },
+              {
+                "key": "Important Links",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes; 75-102 CP",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "#SyntheticMicrobiology #ProteinEngineering\n#AutomationAndDigitalization\n#GenomeEngineering\n#ComputationalLifeSciences",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "Blank Lab",
+                "links": [
+                  {
+                    "text": "Blank Lab",
+                    "href": "https://www.iamb.rwth-aachen.de/cms/~ilqf/iamb/"
+                  }
+                ]
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "14",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "5",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (other faculties)",
+                "value": "1",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "76-100% of the program can be Synthetic Biology",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Yes – Elective course (15 CP)",
+                "links": []
+              },
+              {
+                "key": "SynBio-related activites/organizations",
+                "value": "From courses to iGEM and conferences to external collaborations at an early stage; Contributions to GASB conferences are made and supervised and published (also together with students) in relevant SynBio journals.",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "Both possible",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "Synthetic Microbiology, Modeling of biological systems, iGEM, Synthetic enzyme cascades, Synthetic cell factories, Molecular Biology",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Fachstudienberatung – RWTH AACHEN UNIVERSITY Fachgruppe Biologie – Deutsch (rwth-aachen.de)\nStudienberater.Biologie@rwth-aachen.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "Aachen Biology and Biotechnology (ABBt), Worringerweg 1, 52074 Aachen",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "University of Cologne",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Molecular and Applied Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "18 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "102 CP (62 CP with further restrictions)",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "51-90 CP",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "Primarily English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "Specific Scholarship: Cologne Graduate School of Ageing Master Fellowships",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Study orientation",
+                "links": [
+                  {
+                    "text": "Study orientation",
+                    "href": "https://studienorientierung.uni-koeln.de/range_of_courses/index_eng.html?app=true&id=343"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "No",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "–",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "21",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "–",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "No and Yes",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "–",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "https://biochemistry.uni-koeln.de/counseling#\nmaster-biochemistry@uni-koeln.de",
+                "links": []
+              },
+              {
+                "key": "Address",
+                "value": "University of Cologne, Institute of Biochemistry, Zülpicher Str. 47, 50674 Köln",
+                "links": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Saarland university",
+        "texts": [],
+        "slides": [
+          {
+            "title": "M. Sc. Biotechnology",
+            "rows": [
+              {
+                "key": "Duration of Study",
+                "value": "4 semesters (120 CP)",
+                "links": []
+              },
+              {
+                "key": "Mandatory Courses",
+                "value": "60 CP",
+                "links": []
+              },
+              {
+                "key": "Elective Courses",
+                "value": "30 CP from 6 areas of specialisation + 30 CP Master’s thesis",
+                "links": []
+              },
+              {
+                "key": "Practical Work",
+                "value": "7 obligatory practical courses (18+ weeks, 22 CP) + Master’s thesis (24 weeks, 30 CP)",
+                "links": []
+              },
+              {
+                "key": "Language",
+                "value": "German, English",
+                "links": []
+              },
+              {
+                "key": "Special Features",
+                "value": "–NanoBioMed research hub\n-Helmholtz Institute for Pharmaceutical Research Saarland (HIPS)\n-Leibniz Institute for New Materials (INM)\n-Fraunhofer Institute for Biomedical Engineering (IBMT)\n-Max Planck Institute for Informatics (MPI)",
+                "links": []
+              },
+              {
+                "key": "Important Links",
+                "value": "Program website\nwww.biotechnologie-saarland.de",
+                "links": [
+                  {
+                    "text": "Program website",
+                    "href": "http://www.uni-saarland.de/studium/angebot/master/biotechnologie.html"
+                  },
+                  {
+                    "text": "www.biotechnologie-saarland.de",
+                    "href": "http://www.biotechnologie-saarland.de/"
+                  }
+                ]
+              },
+              {
+                "key": "Possibility to focus on synbio",
+                "value": "Yes (up to 56+ CP)",
+                "links": []
+              },
+              {
+                "key": "The study program offers the opportunity to deal with/lay focus on the following topics",
+                "value": "– Industrial Biotechnology / Metabolic Engineering\n– Biotech Entrepreneurship / Bioeconomy / Sustainability\n– Pharmaceutical and Medical Biotechnology / Drug discovery\n– Bioinformatics",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Synthetic Biology related content",
+            "rows": [
+              {
+                "key": "SynBio Center",
+                "value": "– Saarland University | Wittmann lab\n– Saarland University | Luzhetskyy lab\n– Saarland University | Tang lab\n– Leibniz INM | Weber lab\n– Helmholtz HIPS | Müller lab\n– Fraunhofer IMBT | Zimmermann lab",
+                "links": [
+                  {
+                    "text": "Wittmann lab",
+                    "href": "http://www.isbio.de/"
+                  },
+                  {
+                    "text": "Luzhetskyy lab",
+                    "href": "http://www.amegbio.com/"
+                  },
+                  {
+                    "text": "Tang lab",
+                    "href": "http://www.uni-saarland.de/fakultaet/nt/profs-gruppen/professuren/biowissenschaften/prof-dr-dora-tang.html"
+                  },
+                  {
+                    "text": "Leibniz INM",
+                    "href": "http://www.leibniz-inm.de/"
+                  },
+                  {
+                    "text": "Helmholtz HIPS",
+                    "href": "http://www.helmholtz-hips.de/"
+                  },
+                  {
+                    "text": "Fraunhofer IMBT",
+                    "href": "http://www.ibmt.fraunhofer.de/"
+                  }
+                ]
+              },
+              {
+                "key": "Molecular Biology/ Biochemistry related research groups",
+                "value": "50+",
+                "links": []
+              },
+              {
+                "key": "SynBio related research groups (biology)",
+                "value": "10+",
+                "links": []
+              },
+              {
+                "key": "Possible degree of focus",
+                "value": "Up to 50% SynBio focus possible",
+                "links": []
+              },
+              {
+                "key": "iGEM",
+                "value": "Soon",
+                "links": []
+              },
+              {
+                "key": "Master thesis in the field of SynBio in the industry/ another university",
+                "value": "Both possible, also abroad",
+                "links": []
+              },
+              {
+                "key": "Aspects of Synthetic Biology which are taught",
+                "value": "– Metabolic Engineering\n– Systems biology (Multi-omics)\n– Metabolic Modelling\n– Computational Biology\n– Optogenetics\n– Living therapeutic materials",
+                "links": []
+              },
+              {
+                "key": "SynBio-related activites/organizations",
+                "value": "– btS e.V. (life sciences student initiative)\n– Regular student excursions to SynBio-related conferences and companies",
+                "links": []
+              },
+              {
+                "key": "",
+                "value": "",
+                "links": []
+              }
+            ]
+          },
+          {
+            "title": "Contact",
+            "rows": [
+              {
+                "key": "Study Office",
+                "value": "Dr.-Ing. Michael Kohlstedt\n+49(0)681-302-71974\nhttps://www.uni-saarland.de/studium/angebot/master/biotechnologie.html\nbiotechnologie@uni-saarland.de",
+                "links": [
+                  {
+                    "text": "https://www.uni-saarland.de/studium/angebot/master/biotechnologie.html",
+                    "href": "https://www.uni-saarland.de/studium/angebot/master/biotechnologie.html"
+                  }
+                ]
+              },
+              {
+                "key": "Address",
+                "value": "Saarland University, Institute of Systems Biotechnology, Campus A1.5, 66123 Saarbrücken",
+                "links": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "markers": [
+      {
+        "id": "Darmstadt",
+        "name": "Darmstadt",
+        "lat": 49.8748,
+        "lng": 8.6563
+      },
+      {
+        "id": "Marburg",
+        "name": "Marburg",
+        "lat": 50.8019,
+        "lng": 8.7658
+      },
+      {
+        "id": "Cologne",
+        "name": "Cologne",
+        "lat": 50.9283,
+        "lng": 6.9294
+      },
+      {
+        "id": "Aachen",
+        "name": "Aachen",
+        "lat": 50.7779,
+        "lng": 6.0775
+      },
+      {
+        "id": "Saarbrücken",
+        "name": "Saarbrücken",
+        "lat": 49.218934,
+        "lng": 7.065195
+      }
+    ]
+  }
+}

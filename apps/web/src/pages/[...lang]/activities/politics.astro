@@ -1,0 +1,16 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import BlockRenderer from "@/components/blocks/BlockRenderer.astro";
+import { getContent, pageBySlug } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const page = pageBySlug(c, "politics");
+---
+<Base locale={locale} title={loc(page.title, locale)} description={loc(page.intro, locale)}>
+  <PageHeader locale={locale} title={loc(page.title, locale)} intro={loc(page.intro, locale)} crumbs={[{ label: t(locale, "nav.activities"), href: localePath(locale, "/activities/") }, { label: loc(page.title, locale), href: localePath(locale, "/activities/politics/") }]} />
+  <BlockRenderer blocks={page.blocks} locale={locale} content={c} />
+</Base>

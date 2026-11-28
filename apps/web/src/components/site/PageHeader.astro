@@ -1,0 +1,30 @@
+---
+import { localePath, t, type Locale } from "@/i18n";
+interface Props {
+  locale: Locale;
+  title: string;
+  intro?: string;
+  crumbs?: { label: string; href: string }[];
+  class?: string;
+  wide?: boolean;
+}
+const { locale, title, intro, crumbs = [], class: cls, wide = false } = Astro.props;
+const trail = [{ label: t(locale, "site.home"), href: localePath(locale, "/") }, ...crumbs];
+---
+<header class:list={["border-b", cls]}>
+  <div class="container-page pt-10 pb-12 md:pt-14 md:pb-16">
+    <nav aria-label="Breadcrumb">
+      <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground">
+        {trail.map((c, i) => (
+          <li class="flex items-center gap-1.5">
+            {i > 0 && <span aria-hidden="true" class="text-foreground/25">/</span>}
+            <a href={c.href} class="hover:text-foreground">{c.label}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+    <h1 class:list={["heading-1 mt-5 text-aubergine dark:text-white", wide ? "max-w-[24ch]" : "max-w-[20ch]"]}>{title}</h1>
+    {intro && <p class="lead mt-5">{intro}</p>}
+    <slot />
+  </div>
+</header>

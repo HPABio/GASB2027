@@ -1,0 +1,468 @@
+[
+  {
+    "slug": "florian-hansel",
+    "name": "Florian Hänsel",
+    "role": {
+      "en": "Head of Steering",
+      "de": "Vorstand"
+    },
+    "group": "steering",
+    "bio": {
+      "en": "Florian studied Biology and Bioengineering in Düsseldorf and London and is currently pursuing a PhD in Synthetic Microbiology at the CEPLAS Cluster of Excellence in Düsseldorf. He joined GASB in 2022 and has since been deeply involved at the interface of science, policy, and innovation governance, leading the association’s policy work for two years. As President of GASB, Florian is committed to strengthening the community and advancing a responsible synthetic biology ecosystem across academia, industry, and policy.",
+      "de": "Florian studied Biology and Bioengineering in Düsseldorf and London and is currently pursuing a PhD in Synthetic Microbiology at the CEPLAS Cluster of Excellence in Düsseldorf. He joined GASB in 2022 and has since been deeply involved at the interface of science, policy, and innovation governance, leading the association’s policy work for two years. As President of GASB, Florian is committed to strengthening the community and advancing a responsible synthetic biology ecosystem across academia, industry, and policy."
+    },
+    "photo": {
+      "src": "/media/2026/02/54134714079_d6bcf94d7d_6k-scaled-e1770658326891-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Florian Hänsel"
+      }
+    },
+    "email": "florian.haensel@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/florian-haensel/",
+    "order": 0
+  },
+  {
+    "slug": "dominic-schirmer",
+    "name": "Dominic Schirmer",
+    "role": {
+      "en": "Vice Head of Steering",
+      "de": "stellvertretender Vorstand"
+    },
+    "group": "steering",
+    "bio": {
+      "en": "Dominic is the current Vice-Head of Steering at GASB. He is a PhD student at Heinrich Heine University Düsseldorf and a member of the CEPLAS Excellence Cluster on Plant Science. His research focuses on the rational engineering of plant promoters. With a strong interest in research translation, he joined GASB in 2025 to engage with the synthetic biology industry alongside his PhD work. Through his role at GASB, Dominic aims to help drive synthetic biology toward tangible societal impact.",
+      "de": "Dominic is the current Vice-Head of Steering at GASB. He is a PhD student at Heinrich Heine University Düsseldorf and a member of the CEPLAS Excellence Cluster on Plant Science. His research focuses on the rational engineering of plant promoters. With a strong interest in research translation, he joined GASB in 2025 to engage with the synthetic biology industry alongside his PhD work. Through his role at GASB, Dominic aims to help drive synthetic biology toward tangible societal impact."
+    },
+    "photo": {
+      "src": "/media/2026/02/IMG_0107_pp-1-e1770658502103-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Dominic Schirmer"
+      }
+    },
+    "email": "dominic.schirmer@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/dominic-schirmer/",
+    "order": 1
+  },
+  {
+    "slug": "benedikt-wiebach",
+    "name": "Benedikt Wiebach",
+    "role": {
+      "en": "Treasurer",
+      "de": "Treasurer"
+    },
+    "group": "steering",
+    "bio": {
+      "en": "Benedikt joined GASB in 2024 and was quickly drawn in by the community’s spirit of creativity and collaboration. Having first studied Mechatronics before completing a Master’s degree in Bioinformatics, he sees synthetic biology as a fascinating form of engineering. As part of the industry team, he helped organize the SynBioReactor in 2025 and 26. As Treasurer, he’s excited to support GASB’s continued growth and to help the association foster future innovations in the field.",
+      "de": "Benedikt joined GASB in 2024 and was quickly drawn in by the community’s spirit of creativity and collaboration. Having first studied Mechatronics before completing a Master’s degree in Bioinformatics, he sees synthetic biology as a fascinating form of engineering. As part of the industry team, he helped organize the SynBioReactor in 2025 and 26. As Treasurer, he’s excited to support GASB’s continued growth and to help the association foster future innovations in the field."
+    },
+    "photo": {
+      "src": "/media/2026/02/DSC00701-scaled-e1770658679666-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Benedikt Wiebach"
+      }
+    },
+    "email": "benedikt.wiebach@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/benedikt-wiebach-ba8168341/",
+    "order": 2
+  },
+  {
+    "slug": "nikita-edel",
+    "name": "Nikita Edel",
+    "role": {
+      "en": "Head of Operations",
+      "de": "Head of Operations"
+    },
+    "group": "steering",
+    "bio": {
+      "en": "Nikita joined GASB in 2023 after participating in the SynBioWorld Cafe 2022. Currently he studies Biochemistry and Biophysics at the University of Freiburg. After acting as our Officer for Education last year, he now puts his GASB-experiance to use by taking care of the administrative tasks behind the scenes, allowing us to work effeciently.",
+      "de": "Nikita joined GASB in 2023 after participating in the SynBioWorld Cafe 2022. Currently he studies Biochemistry and Biophysics at the University of Freiburg. After acting as our Officer for Education last year, he now puts his GASB-experiance to use by taking care of the administrative tasks behind the scenes, allowing us to work effeciently."
+    },
+    "photo": {
+      "src": "/media/2023/10/Nikita-Edel-e1706120115261-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Nikita Edel"
+      }
+    },
+    "email": "nikita.edel@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/nikita-edel-93b014239/",
+    "order": 3
+  },
+  {
+    "slug": "lena-maria-hummler",
+    "name": "Lena Maria Hümmler",
+    "role": {
+      "en": "Head of Academia",
+      "de": "Head of Academia"
+    },
+    "group": "steering",
+    "bio": {
+      "en": "Lena is a PhD student focusing on synthetic microbiology and metabolic engineering in the Lindlich Lab at Charité – Universitätsmedizin Berlin. Her involvement began after the GCSB 2024. As Officer of Scientific Collaboration, Lena is responsible for communication with academic partners as well as coordinating the organization of academic events.",
+      "de": "Lena is a PhD student focusing on synthetic microbiology and metabolic engineering in the Lindlich Lab at Charité – Universitätsmedizin Berlin. Her involvement began after the GCSB 2024. As Officer of Scientific Collaboration, Lena is responsible for communication with academic partners as well as coordinating the organization of academic events."
+    },
+    "photo": {
+      "src": "/media/2024/12/Hummler_Lena-Maria_picture-scaled-e1735407026805-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Lena Maria Hümmler"
+      }
+    },
+    "email": "lena.huemmler@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/lena-maria-h%C3%BCmmler-9b3267237/",
+    "order": 4
+  },
+  {
+    "slug": "jan-kalkowski",
+    "name": "Jan Kalkowski",
+    "role": {
+      "en": "Officer for Education",
+      "de": "Referent für Bildung"
+    },
+    "group": "project-lead",
+    "bio": {
+      "en": "SynBio Masteratlas",
+      "de": "SynBio Masteratlas"
+    },
+    "photo": {
+      "src": "/media/2024/01/Jan_Kalkowski-e1706119457237-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Jan Kalkowski"
+      }
+    },
+    "email": "jan.kalkowski@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/jan-kalkowski-791017200/",
+    "order": 5
+  },
+  {
+    "slug": "michael-spadt",
+    "name": "Michael Spädt",
+    "role": {
+      "en": "Officer for Representation",
+      "de": "Officer for Representation"
+    },
+    "group": "project-lead",
+    "bio": {
+      "en": "Website, Newsletter, Social Media",
+      "de": "Website, Newsletter, Social Media"
+    },
+    "photo": {
+      "src": "/media/2024/12/T5G86MXND-U04GS6HAWE4-54dd0db82ffa-192-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Michael Spädt"
+      }
+    },
+    "email": "michael.spaedt@ga-sb.de",
+    "linkedin": "https://www.linkedin.com/in/michael-sp%C3%A4dt-73a694263/",
+    "x": "https://x.com/MichaelSpaedt",
+    "order": 6
+  },
+  {
+    "slug": "peter-yudichev",
+    "name": "Peter Yudichev",
+    "group": "active",
+    "bio": {
+      "en": "Industry",
+      "de": "Industry"
+    },
+    "photo": {
+      "src": "/media/2025/02/DSC_0594-copy-scaled-e1739385405673-w800.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Peter Yudichev"
+      }
+    },
+    "email": "peter.yudichev@ga-sb.de",
+    "order": 7
+  },
+  {
+    "slug": "anna-ticha",
+    "name": "Anna Tichá",
+    "group": "active",
+    "bio": {
+      "en": "Politics",
+      "de": "Politics"
+    },
+    "photo": {
+      "src": "/media/2022/07/Anna-Ticha_resied-w800.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Anna Tichá"
+      }
+    },
+    "email": "anna.ticha@ga-sb.de",
+    "order": 8
+  },
+  {
+    "slug": "markus-jeschek",
+    "name": "Markus Jeschek",
+    "role": {
+      "en": "Chair",
+      "de": "Vorsitz"
+    },
+    "group": "advisory-chair",
+    "affiliation": "University of Regensburg",
+    "photo": {
+      "src": "/media/2024/03/Markus-Jeschek-min-e1710688133932-w800.webp",
+      "width": 420,
+      "height": 420,
+      "alt": {
+        "en": "Markus Jeschek"
+      }
+    },
+    "website": "https://www.synmibi.de/",
+    "order": 0
+  },
+  {
+    "slug": "barbara-di-ventura",
+    "name": "Barbara Di Ventura",
+    "role": {
+      "en": "Vice Chair",
+      "de": "stellvertretender Vorsitzender"
+    },
+    "group": "advisory-chair",
+    "affiliation": "University of Freiburg",
+    "photo": {
+      "src": "/media/2021/07/Barbara-Di-Ventura-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Barbara Di Ventura"
+      }
+    },
+    "website": "https://diventura.biologie.uni-freiburg.de",
+    "order": 1
+  },
+  {
+    "slug": "anke-becker",
+    "name": "Anke Becker",
+    "group": "advisory",
+    "affiliation": "SYNMIKRO Marburg",
+    "photo": {
+      "src": "/media/2021/07/Anke-Becker-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Anke Becker"
+      }
+    },
+    "website": "https://www.uni-marburg.de/en/fb17/disciplines/mircobiology/becker-lab",
+    "order": 2
+  },
+  {
+    "slug": "kathrin-brenker",
+    "name": "Kathrin Brenker",
+    "group": "advisory",
+    "affiliation": "Opto Biolabs",
+    "photo": {
+      "src": "/media/2025/06/1615808787130-w800.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Kathrin Brenker"
+      }
+    },
+    "order": 3
+  },
+  {
+    "slug": "patrick-rose",
+    "name": "Patrick Rose",
+    "group": "advisory",
+    "affiliation": "SPRIND",
+    "photo": {
+      "src": "/media/2025/06/unnamed-w800.webp",
+      "width": 240,
+      "height": 240,
+      "alt": {
+        "en": "Patrick Rose"
+      }
+    },
+    "order": 4
+  },
+  {
+    "slug": "tobias-erb",
+    "name": "Tobias Erb",
+    "group": "advisory",
+    "affiliation": "MPI-TM Marburg",
+    "photo": {
+      "src": "/media/2021/07/Tobias-Erb-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Tobias Erb"
+      }
+    },
+    "website": "https://www.mpi-marburg.mpg.de/erb",
+    "order": 5
+  },
+  {
+    "slug": "kerstin-gopfrich",
+    "name": "Kerstin Göpfrich",
+    "group": "advisory",
+    "affiliation": "ZMBH Heidelberg",
+    "photo": {
+      "src": "/media/2024/03/Kerstin-Gopfrich-min-scaled-e1710688338274-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Kerstin Göpfrich"
+      }
+    },
+    "website": "https://goepfrichgroup.de/",
+    "order": 6
+  },
+  {
+    "slug": "nicolas-krink",
+    "name": "Nicolas Krink",
+    "group": "advisory",
+    "affiliation": "SPRIND",
+    "photo": {
+      "src": "/media/2021/07/Nicolas-Krink-w800.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "en": "Nicolas Krink"
+      }
+    },
+    "website": "https://www.sprind.org/en/",
+    "order": 7
+  },
+  {
+    "slug": "melanie-mikosch-wersching",
+    "name": "Melanie Mikosch-Wersching",
+    "group": "advisory",
+    "affiliation": "SynBio Centre TU Darmstadt",
+    "photo": {
+      "src": "/media/2024/03/Melanie_Mikosch-Wersching_415x415-min-w800.webp",
+      "width": 415,
+      "height": 415,
+      "alt": {
+        "en": "Melanie Mikosch-Wersching"
+      }
+    },
+    "website": "https://www.tu-darmstadt.de/synbio/synbio/index.en.jsp",
+    "order": 8
+  },
+  {
+    "slug": "max-lebeau",
+    "name": "Max Lebeau",
+    "group": "advisory",
+    "affiliation": "Bio Investor",
+    "photo": {
+      "src": "/media/2025/06/1738228614546-w800.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Max Lebeau"
+      }
+    },
+    "order": 9
+  },
+  {
+    "slug": "claudia-seitz",
+    "name": "Claudia Seitz",
+    "group": "advisory",
+    "affiliation": "Private Universität im Fürstentum Liechtenstein (UFL)",
+    "photo": {
+      "src": "/media/2021/07/Claudia-Seitz-w800.webp",
+      "width": 512,
+      "height": 512,
+      "alt": {
+        "en": "Claudia Seitz"
+      }
+    },
+    "website": "https://www.ufl.li/universitaet/organisation/fakultaeten-institute/rechtswissenschaftliche-fakultaet/detail/prof-dr-iur-claudia-seitz-ma-london-102",
+    "order": 10
+  },
+  {
+    "slug": "steffen-lindner",
+    "name": "Steffen Lindner",
+    "group": "advisory",
+    "affiliation": "Charité",
+    "photo": {
+      "src": "/media/2024/10/Steffen-e1728116021310-w800.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Steffen Lindner"
+      }
+    },
+    "order": 11
+  },
+  {
+    "slug": "martin-reich",
+    "name": "Martin Reich",
+    "group": "advisory",
+    "affiliation": "BIOCOM AG",
+    "photo": {
+      "src": "/media/2024/03/Martin-Reich-min-scaled-e1710688245545-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Martin Reich"
+      }
+    },
+    "website": "https://biocom.de/?lang=en",
+    "order": 12
+  },
+  {
+    "slug": "beatrix-suss",
+    "name": "Beatrix Süß",
+    "group": "advisory",
+    "affiliation": "SynBio Centre TU Darmstadt",
+    "photo": {
+      "src": "/media/2021/07/Beatrix-Suess-w800.webp",
+      "width": 300,
+      "height": 300,
+      "alt": {
+        "en": "Beatrix Süß"
+      }
+    },
+    "website": "https://www.suesslab.de/",
+    "order": 13
+  },
+  {
+    "slug": "jakob-schweizer",
+    "name": "Jakob Schweizer",
+    "group": "advisory",
+    "affiliation": "MPI-MolGen Berlin",
+    "photo": {
+      "src": "/media/2024/03/SchweizerJakob-Portrait-min-e1710688049286-w800.webp",
+      "width": 400,
+      "height": 400,
+      "alt": {
+        "en": "Jakob Schweizer"
+      }
+    },
+    "website": "https://www.molgen.mpg.de/person/129966/2168",
+    "order": 14
+  },
+  {
+    "slug": "hr-team",
+    "name": "HR Team",
+    "role": {
+      "en": "Member administration",
+      "de": "Mitgliederverwaltung"
+    },
+    "group": "office",
+    "email": "hr@ga-sb.de",
+    "bio": {
+      "en": "Questions about joining, getting active or membership fees? Write to the HR team.",
+      "de": "Fragen zum Beitritt, zur aktiven Mitarbeit oder zu Mitgliedsbeiträgen? Schreib dem HR-Team."
+    },
+    "order": 0
+  }
+]

@@ -1,0 +1,972 @@
+[
+  {
+    "from": "/244285-2/",
+    "to": "/news/244285-2/",
+    "status": 301
+  },
+  {
+    "from": "/244752-2/",
+    "to": "/news/244752-2/",
+    "status": 301
+  },
+  {
+    "from": "/activities-events/",
+    "to": "/activities/",
+    "status": 301
+  },
+  {
+    "from": "/addjob/",
+    "to": "/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/advisory-board/",
+    "to": "/about/advisory-board/",
+    "status": 301
+  },
+  {
+    "from": "/author/gasb_steering/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/gasb_steering/page/2/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/gasb_steering/page/3/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/gasb_steering/page/4/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/mburgis/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/pjaisankar/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/trender/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/author/uhaensel/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/become-a-member/",
+    "to": "/membership/",
+    "status": 301
+  },
+  {
+    "from": "/become-active/",
+    "to": "/membership/",
+    "status": 301
+  },
+  {
+    "from": "/bio-innovations-europe-2026-industry-insights-for-the-next-generation-ofsynthetic-biologists/",
+    "to": "/news/bio-innovations-europe-2026-industry-insights-for-the-next-generation-ofsynthetic-biologists/",
+    "status": 301
+  },
+  {
+    "from": "/biobits/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/biodiversitat/",
+    "to": "/news/biodiversitat/",
+    "status": 301
+  },
+  {
+    "from": "/bioeconomy-changemakers-festival-2024/",
+    "to": "/news/bioeconomy-changemakers-festival-2024/",
+    "status": 301
+  },
+  {
+    "from": "/biologisch-in-die-zukunft/",
+    "to": "/news/biologisch-in-die-zukunft/",
+    "status": 301
+  },
+  {
+    "from": "/bmwk-bioeconomy-symposium-2024/",
+    "to": "/news/bmwk-bioeconomy-symposium-2024/",
+    "status": 301
+  },
+  {
+    "from": "/category/conference/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/gasb-meets-okoprog/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/gasb/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/news/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/news/page/2/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/news/page/3/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/news/page/4/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/people/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/politics/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/category/politics/page/2/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/cbd-statement/",
+    "to": "/news/cbd-statement/",
+    "status": 301
+  },
+  {
+    "from": "/conference/",
+    "to": "/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/contact-us/",
+    "to": "/contact/",
+    "status": 301
+  },
+  {
+    "from": "/datenschutz/",
+    "to": "/privacy/",
+    "status": 301
+  },
+  {
+    "from": "/de/244285-2/",
+    "to": "/de/news/244285-2/",
+    "status": 301
+  },
+  {
+    "from": "/de/244752-2/",
+    "to": "/de/news/244752-2/",
+    "status": 301
+  },
+  {
+    "from": "/de/activities-events/",
+    "to": "/de/activities/",
+    "status": 301
+  },
+  {
+    "from": "/de/addjob/",
+    "to": "/de/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/de/advisory-board/",
+    "to": "/de/about/advisory-board/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/gasb_steering/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/gasb_steering/page/2/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/gasb_steering/page/3/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/gasb_steering/page/4/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/mburgis/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/pjaisankar/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/trender/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/author/uhaensel/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/become-a-member/",
+    "to": "/de/membership/",
+    "status": 301
+  },
+  {
+    "from": "/de/bio-innovations-europe-2026-industry-insights-for-the-next-generation-ofsynthetic-biologists/",
+    "to": "/de/news/bio-innovations-europe-2026-industry-insights-for-the-next-generation-ofsynthetic-biologists/",
+    "status": 301
+  },
+  {
+    "from": "/de/biodiversitat/",
+    "to": "/de/news/biodiversitat/",
+    "status": 301
+  },
+  {
+    "from": "/de/bioeconomy-changemakers-festival-2024/",
+    "to": "/de/news/bioeconomy-changemakers-festival-2024/",
+    "status": 301
+  },
+  {
+    "from": "/de/biologisch-in-die-zukunft/",
+    "to": "/de/news/biologisch-in-die-zukunft/",
+    "status": 301
+  },
+  {
+    "from": "/de/bmwk-bioeconomy-symposium-2024/",
+    "to": "/de/news/bmwk-bioeconomy-symposium-2024/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/conference/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/gasb-meets-okoprog/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/gasb/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/news/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/news/page/2/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/news/page/3/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/news/page/4/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/people/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/politics/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/category/politics/page/2/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/cbd-statement/",
+    "to": "/de/news/cbd-statement/",
+    "status": 301
+  },
+  {
+    "from": "/de/conference/",
+    "to": "/de/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/de/contact-us/",
+    "to": "/de/contact/",
+    "status": 301
+  },
+  {
+    "from": "/de/datenschutz/",
+    "to": "/de/privacy/",
+    "status": 301
+  },
+  {
+    "from": "/de/dsgvo/",
+    "to": "/de/privacy/",
+    "status": 301
+  },
+  {
+    "from": "/de/education/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/eu-commission-announces-mission-to-boost-biotechnology-and-biomanufacturing/",
+    "to": "/de/news/eu-commission-announces-mission-to-boost-biotechnology-and-biomanufacturing/",
+    "status": 301
+  },
+  {
+    "from": "/de/eu-legislation-draft-genome-editing/",
+    "to": "/de/news/eu-legislation-draft-genome-editing/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb-at-synbiobeta-2024/",
+    "to": "/de/news/gasb-at-synbiobeta-2024/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb-meets-oekoprog/",
+    "to": "/de/activities/gasb-meets-oekoprog/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb-recap-2023/",
+    "to": "/de/news/gasb-recap-2023/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb-team/",
+    "to": "/de/about/team/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb-welcomes-eu-envi-committee-decision-on-ngt-report/",
+    "to": "/de/news/gasb-welcomes-eu-envi-committee-decision-on-ngt-report/",
+    "status": 301
+  },
+  {
+    "from": "/de/gasb6_archive/",
+    "to": "/de/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/de/historic-decision-for-new-genomic-techniques/",
+    "to": "/de/news/historic-decision-for-new-genomic-techniques/",
+    "status": 301
+  },
+  {
+    "from": "/de/home/",
+    "to": "/de/",
+    "status": 301
+  },
+  {
+    "from": "/de/impressum/",
+    "to": "/de/imprint/",
+    "status": 301
+  },
+  {
+    "from": "/de/international-day-of-women-and-girls-in-science/",
+    "to": "/de/news/international-day-of-women-and-girls-in-science/",
+    "status": 301
+  },
+  {
+    "from": "/de/job-dashboard/",
+    "to": "/de/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/de/lab-list/",
+    "to": "/de/atlas/labs/",
+    "status": 301
+  },
+  {
+    "from": "/de/login-page/",
+    "to": "/de/membership/",
+    "status": 301
+  },
+  {
+    "from": "/de/mec-category/conference/",
+    "to": "/de/",
+    "status": 301
+  },
+  {
+    "from": "/de/member-portal/",
+    "to": "/de/membership/",
+    "status": 301
+  },
+  {
+    "from": "/de/mission-vision/",
+    "to": "/de/about/",
+    "status": 301
+  },
+  {
+    "from": "/de/monitoring-the-german-political-landscape-for-synthetic-biology-gasb-community-presents-its-demands/",
+    "to": "/de/news/monitoring-the-german-political-landscape-for-synthetic-biology-gasb-community-presents-its-demands/",
+    "status": 301
+  },
+  {
+    "from": "/de/news/page/2/",
+    "to": "/de/",
+    "status": 301
+  },
+  {
+    "from": "/de/news/page/3/",
+    "to": "/de/",
+    "status": 301
+  },
+  {
+    "from": "/de/past-conferences/",
+    "to": "/de/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/de/pflanzen-der-zukunft/",
+    "to": "/de/news/pflanzen-der-zukunft/",
+    "status": 301
+  },
+  {
+    "from": "/de/pflanzenschutz-und-gentechnik/",
+    "to": "/de/news/pflanzenschutz-und-gentechnik/",
+    "status": 301
+  },
+  {
+    "from": "/de/sciencewatch-partys/",
+    "to": "/de/activities/",
+    "status": 301
+  },
+  {
+    "from": "/de/shop/",
+    "to": "/de/membership/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbio-calendar/",
+    "to": "/de/events/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbio-jobs/",
+    "to": "/de/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbio-labs/",
+    "to": "/de/atlas/labs/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbio-masteratlas/",
+    "to": "/de/atlas/masters/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbio-trifft-nachhaltigkeit/",
+    "to": "/de/news/synbio-trifft-nachhaltigkeit/",
+    "status": 301
+  },
+  {
+    "from": "/de/synbioworld-cafe/",
+    "to": "/de/activities/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/bottom-up/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/conference/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/conference/page/2/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/conference/page/3/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/darmstadt/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/de/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/europe/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/france/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/gasb/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/gcsb/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/germany/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/lausanne/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/mammalian-synthetic-biology/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/munich/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/switzerland/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/synbio-world-cafe/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/synbio/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/synthetic-biology/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/synthetic-biology/page/2/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/us/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/tag/workshop/",
+    "to": "/de/news/",
+    "status": 301
+  },
+  {
+    "from": "/de/the-synbioreactor-2025/",
+    "to": "/de/news/the-synbioreactor-2025/",
+    "status": 301
+  },
+  {
+    "from": "/de/the-tech-tour-bio-based-industries-2025-investment-programme-returns-connecting-capital-with-circular-innovation-in-wuppertal/",
+    "to": "/de/news/the-tech-tour-bio-based-industries-2025-investment-programme-returns-connecting-capital-with-circular-innovation-in-wuppertal/",
+    "status": 301
+  },
+  {
+    "from": "/de/under-construction/",
+    "to": "/de/",
+    "status": 301
+  },
+  {
+    "from": "/de/wahlpruefsteine2021/",
+    "to": "/de/activities/politics/",
+    "status": 301
+  },
+  {
+    "from": "/de/wahlprufsteine-2024/",
+    "to": "/de/news/wahlprufsteine-2024/",
+    "status": 301
+  },
+  {
+    "from": "/de/what-is-synbio/",
+    "to": "/de/synbio/",
+    "status": 301
+  },
+  {
+    "from": "/dsgvo/",
+    "to": "/privacy/",
+    "status": 301
+  },
+  {
+    "from": "/education/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/eu-commission-announces-mission-to-boost-biotechnology-and-biomanufacturing/",
+    "to": "/news/eu-commission-announces-mission-to-boost-biotechnology-and-biomanufacturing/",
+    "status": 301
+  },
+  {
+    "from": "/eu-legislation-draft-genome-editing/",
+    "to": "/news/eu-legislation-draft-genome-editing/",
+    "status": 301
+  },
+  {
+    "from": "/gasb-at-synbiobeta-2024/",
+    "to": "/news/gasb-at-synbiobeta-2024/",
+    "status": 301
+  },
+  {
+    "from": "/gasb-meets-oekoprog/",
+    "to": "/activities/gasb-meets-oekoprog/",
+    "status": 301
+  },
+  {
+    "from": "/gasb-recap-2023/",
+    "to": "/news/gasb-recap-2023/",
+    "status": 301
+  },
+  {
+    "from": "/gasb-team/",
+    "to": "/about/team/",
+    "status": 301
+  },
+  {
+    "from": "/gasb-welcomes-eu-envi-committee-decision-on-ngt-report/",
+    "to": "/news/gasb-welcomes-eu-envi-committee-decision-on-ngt-report/",
+    "status": 301
+  },
+  {
+    "from": "/gasb6_archive/",
+    "to": "/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/historic-decision-for-new-genomic-techniques/",
+    "to": "/news/historic-decision-for-new-genomic-techniques/",
+    "status": 301
+  },
+  {
+    "from": "/home/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/igem/",
+    "to": "/activities/",
+    "status": 301
+  },
+  {
+    "from": "/impressum/",
+    "to": "/imprint/",
+    "status": 301
+  },
+  {
+    "from": "/international-day-of-women-and-girls-in-science/",
+    "to": "/news/international-day-of-women-and-girls-in-science/",
+    "status": 301
+  },
+  {
+    "from": "/job-dashboard/",
+    "to": "/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/lab-list/",
+    "to": "/atlas/labs/",
+    "status": 301
+  },
+  {
+    "from": "/login-page/",
+    "to": "/membership/",
+    "status": 301
+  },
+  {
+    "from": "/mec-category/conference/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/member-portal/",
+    "to": "/membership/",
+    "status": 301
+  },
+  {
+    "from": "/mission-vision/",
+    "to": "/about/",
+    "status": 301
+  },
+  {
+    "from": "/monitoring-the-german-political-landscape-for-synthetic-biology-gasb-community-presents-its-demands/",
+    "to": "/news/monitoring-the-german-political-landscape-for-synthetic-biology-gasb-community-presents-its-demands/",
+    "status": 301
+  },
+  {
+    "from": "/news/page/2/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/news/page/3/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/past-conferences/",
+    "to": "/activities/conferences/",
+    "status": 301
+  },
+  {
+    "from": "/pflanzen-der-zukunft/",
+    "to": "/news/pflanzen-der-zukunft/",
+    "status": 301
+  },
+  {
+    "from": "/pflanzenschutz-und-gentechnik/",
+    "to": "/news/pflanzenschutz-und-gentechnik/",
+    "status": 301
+  },
+  {
+    "from": "/politics/",
+    "to": "/activities/politics/",
+    "status": 301
+  },
+  {
+    "from": "/sciencewatch-partys/",
+    "to": "/activities/",
+    "status": 301
+  },
+  {
+    "from": "/shop/",
+    "to": "/membership/",
+    "status": 301
+  },
+  {
+    "from": "/startups-and-industry/",
+    "to": "/activities/",
+    "status": 301
+  },
+  {
+    "from": "/synbio-calendar/",
+    "to": "/events/",
+    "status": 301
+  },
+  {
+    "from": "/synbio-jobs/",
+    "to": "/jobs/",
+    "status": 301
+  },
+  {
+    "from": "/synbio-labs/",
+    "to": "/atlas/labs/",
+    "status": 301
+  },
+  {
+    "from": "/synbio-masteratlas/",
+    "to": "/atlas/masters/",
+    "status": 301
+  },
+  {
+    "from": "/synbio-trifft-nachhaltigkeit/",
+    "to": "/news/synbio-trifft-nachhaltigkeit/",
+    "status": 301
+  },
+  {
+    "from": "/synbioworld-cafe/",
+    "to": "/activities/",
+    "status": 301
+  },
+  {
+    "from": "/tag/bottom-up/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/conference/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/conference/page/2/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/conference/page/3/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/darmstadt/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/de/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/europe/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/france/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/gasb/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/gcsb/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/germany/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/lausanne/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/mammalian-synthetic-biology/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/munich/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/switzerland/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/synbio-world-cafe/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/synbio/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/synthetic-biology/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/synthetic-biology/page/2/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/us/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/tag/workshop/",
+    "to": "/news/",
+    "status": 301
+  },
+  {
+    "from": "/test-2/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/the-synbioreactor-2025/",
+    "to": "/news/the-synbioreactor-2025/",
+    "status": 301
+  },
+  {
+    "from": "/the-tech-tour-bio-based-industries-2025-investment-programme-returns-connecting-capital-with-circular-innovation-in-wuppertal/",
+    "to": "/news/the-tech-tour-bio-based-industries-2025-investment-programme-returns-connecting-capital-with-circular-innovation-in-wuppertal/",
+    "status": 301
+  },
+  {
+    "from": "/under-construction/",
+    "to": "/",
+    "status": 301
+  },
+  {
+    "from": "/wahlpruefsteine2021/",
+    "to": "/activities/politics/",
+    "status": 301
+  },
+  {
+    "from": "/wahlprufsteine-2024/",
+    "to": "/news/wahlprufsteine-2024/",
+    "status": 301
+  },
+  {
+    "from": "/what-is-synbio/",
+    "to": "/synbio/",
+    "status": 301
+  }
+]

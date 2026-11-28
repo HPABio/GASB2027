@@ -1,0 +1,18 @@
+---
+import Mark from "./Mark.astro";
+interface Props {
+  class?: string;
+  inverted?: boolean;
+  showName?: boolean;
+  name?: string;
+}
+const { class: className, inverted = false, showName = true, name = "German Association for Synthetic Biology" } = Astro.props;
+---
+<span class:list={["inline-flex items-center gap-3", className]}>
+  <Mark class="h-9 w-auto shrink-0 dark:hidden" variant={inverted ? "mono" : "gradient"} />
+  <Mark class="hidden h-9 w-auto shrink-0 text-[#f2c6dd] dark:block" variant="mono" />
+  <span class="flex flex-col leading-none">
+    <span class:list={["text-[1.55rem] font-[250] tracking-[0.04em]", inverted ? "text-white" : "text-aubergine dark:text-white"]}>GASB</span>
+    {showName && <span class="mt-1 hidden max-w-[11rem] text-[0.62rem] leading-tight font-medium text-muted-foreground sm:block">{name}</span>}
+  </span>
+</span>

@@ -1,0 +1,45 @@
+---
+import type { Post, Category } from "@gasb/content/types";
+import { formatDate, loc, localePath, type Locale } from "@/i18n";
+interface Props {
+  post: Post;
+  locale: Locale;
+  categories: Category[];
+  layout?: "card" | "row";
+  headingLevel?: "h2" | "h3";
+}
+const { post, locale, categories, layout = "card", headingLevel: H = "h3" } = Astro.props;
+const href = localePath(locale, `/news/${post.slug}/`);
+const cats = post.categories.map((c) => categories.find((x) => x.slug === c)).filter(Boolean).map((c) => loc(c!.name, locale));
+---
+{layout === "card" ? (
+  <article class="group relative flex flex-col">
+    <div class="box-frame aspect-[16/10] bg-mist">
+      {post.image ? (
+        <img src={post.image.src} alt="" width={post.image.width} height={post.image.height} loading="lazy" decoding="async" class="size-full object-cover transition-transform duration-500 group-hover:scale-[1.02] motion-reduce:transition-none" />
+      ) : (
+        <div class="flex size-full items-center justify-center bg-brand-gradient opacity-90"><span class="strand text-white/70"><i /><i /><i /><i /></span></div>
+      )}
+    </div>
+    <div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
+      <time datetime={post.date}>{formatDate(post.date, locale)}</time>
+      {cats.length > 0 && <span class="text-primary">{cats.join(", ")}</span>}
+    </div>
+    <H class="heading-3 mt-1.5 text-balance">
+      <a href={href} class="after:absolute after:inset-0 group-hover:text-primary">{loc(post.title, locale)}</a>
+    </H>
+    <p class="mt-2 line-clamp-3 text-[0.98rem] leading-relaxed text-muted-foreground">{loc(post.excerpt, locale)}</p>
+  </article>
+) : (
+  <article class="group relative grid grid-cols-[6.5rem_1fr] gap-4 sm:grid-cols-[9rem_1fr]">
+    <div class="box-frame aspect-[4/3] bg-mist">
+      {post.image ? <img src={post.image.src} alt="" width={post.image.width} height={post.image.height} loading="lazy" decoding="async" class="size-full object-cover" /> : <div class="size-full bg-brand-gradient" />}
+    </div>
+    <div>
+      <time datetime={post.date} class="text-sm text-muted-foreground">{formatDate(post.date, locale)}</time>
+      <H class="mt-1 text-[1.08rem] leading-snug font-semibold text-balance">
+        <a href={href} class="after:absolute after:inset-0 group-hover:text-primary">{loc(post.title, locale)}</a>
+      </H>
+    </div>
+  </article>
+)}

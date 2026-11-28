@@ -1,0 +1,409 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/albert-sans/wght.css";
+@import "@fontsource-variable/albert-sans/wght-italic.css";
+@import "@fontsource-variable/jetbrains-mono/wght.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ tokens
+   Brand: magenta → berry → plum → aubergine, sampled from the GASB mark. */
+:root {
+  --magenta: #bb056b;
+  --berry: #a0095d;
+  --plum: #740f47;
+  --aubergine: #311a25;
+  --ink: #24121c;
+  --mist: #f8f3f6;
+  --blush: #f6e7ef;
+
+  --background: #ffffff;
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--magenta);
+  --primary-foreground: #ffffff;
+  --secondary: var(--mist);
+  --secondary-foreground: #4a1533;
+  --muted: var(--mist);
+  --muted-foreground: #6b5562;
+  --accent: var(--blush);
+  --accent-foreground: var(--plum);
+  --destructive: #b42318;
+  --border: #eadde4;
+  --input: #dfcdd7;
+  --ring: var(--magenta);
+  --link: var(--magenta);
+  --surface-strong: var(--aubergine);
+  --surface-strong-foreground: #f6edf2;
+
+  /* categorical data colours (charts/guide only): harmonised with the brand */
+  --cat-1: #bb056b;
+  --cat-2: #1f7a74;
+  --cat-3: #b7791f;
+  --cat-4: #3d4fa8;
+  --cat-5: #740f47;
+  --cat-6: #5b6470;
+
+  --radius: 0.5rem;
+  --slant: 13.5deg;
+  --header-h: 4.25rem;
+}
+
+.dark {
+  --background: #160a11;
+  --foreground: #f6edf2;
+  --card: #1e0e17;
+  --card-foreground: #f6edf2;
+  --popover: #1e0e17;
+  --popover-foreground: #f6edf2;
+  --primary: #e2479a;
+  --primary-foreground: #1a0711;
+  --secondary: #2a1521;
+  --secondary-foreground: #f6d3e5;
+  --muted: #241220;
+  --muted-foreground: #c3a9b7;
+  --accent: #36182a;
+  --accent-foreground: #f6d3e5;
+  --destructive: #f0715f;
+  --border: #3a2230;
+  --input: #4a2c3d;
+  --ring: #e2479a;
+  --link: #ee6aae;
+  --mist: #1e0e17;
+  --blush: #2c1322;
+  --surface-strong: #0d060a;
+  --surface-strong-foreground: #f6edf2;
+  --cat-1: #e2479a;
+  --cat-2: #4fb3aa;
+  --cat-3: #e0a548;
+  --cat-4: #8c9bf0;
+  --cat-5: #c0709c;
+  --cat-6: #a1a9b4;
+}
+
+@theme inline {
+  --font-sans: "Albert Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-link: var(--link);
+  --color-strong: var(--surface-strong);
+  --color-strong-foreground: var(--surface-strong-foreground);
+
+  --color-magenta: var(--magenta);
+  --color-berry: var(--berry);
+  --color-plum: var(--plum);
+  --color-aubergine: var(--aubergine);
+  --color-ink: var(--ink);
+  --color-mist: var(--mist);
+  --color-blush: var(--blush);
+  --color-cat-1: var(--cat-1);
+  --color-cat-2: var(--cat-2);
+  --color-cat-3: var(--cat-3);
+  --color-cat-4: var(--cat-4);
+  --color-cat-5: var(--cat-5);
+  --color-cat-6: var(--cat-6);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-box: 4.5%;
+
+  /* type scale — major third on an 18px body */
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.65;
+  --text-lead: 1.375rem;
+  --text-lead--line-height: 1.5;
+
+  --animate-helix-in: helix-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes helix-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px) skewY(-13.5deg) scaleY(0.4);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ------------------------------------------------------------------ base */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: calc(var(--header-h) + 1rem);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  :lang(de) {
+    hyphens: auto;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    hyphens: manual;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--magenta) 22%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* ------------------------------------------------------------------ type roles */
+@layer components {
+  .display-1 {
+    font-weight: 300;
+    font-size: clamp(2.6rem, 1.4rem + 5vw, 5.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+  }
+  .display-2 {
+    font-weight: 300;
+    font-size: clamp(2.2rem, 1.4rem + 3vw, 4.25rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+  .heading-1 {
+    font-weight: 350;
+    font-size: clamp(2rem, 1.5rem + 2vw, 3.4rem);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+  }
+  .heading-2 {
+    font-weight: 450;
+    font-size: clamp(1.6rem, 1.3rem + 1.1vw, 2.2rem);
+    line-height: 1.15;
+    letter-spacing: -0.018em;
+  }
+  .heading-3 {
+    font-weight: 600;
+    font-size: 1.375rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+  .lead {
+    font-size: var(--text-lead);
+    line-height: 1.5;
+    color: var(--muted-foreground);
+    max-width: 62ch;
+  }
+  .container-page {
+    width: 100%;
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+  }
+  .container-prose {
+    width: 100%;
+    max-width: 46rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 1.5rem);
+  }
+
+  /* link style used in body copy */
+  .link {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    text-decoration-color: color-mix(in oklab, currentColor 45%, transparent);
+    transition: text-decoration-color 150ms;
+  }
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* the "GASB box": media frames share the mark's proportions */
+  .box-frame {
+    border-radius: clamp(10px, 4.5%, 28px);
+    overflow: hidden;
+  }
+
+  /* strand divider: the four slanted bands of the mark, used as a section signature */
+  .strand {
+    display: inline-flex;
+    gap: 5px;
+    height: 14px;
+    align-items: center;
+  }
+  .strand > i {
+    display: block;
+    width: 26px;
+    height: 7px;
+    background: currentColor;
+    transform: skewY(var(--slant));
+  }
+
+  /* ---------------------------------------------------------------- prose */
+  .prose-gasb {
+    font-size: var(--text-body);
+    line-height: 1.7;
+    color: var(--foreground);
+    max-width: 70ch;
+  }
+  .prose-gasb > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-gasb h2 {
+    font-weight: 500;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    margin-top: 2.2em;
+  }
+  .prose-gasb h3 {
+    font-weight: 600;
+    font-size: 1.3rem;
+    line-height: 1.3;
+    margin-top: 1.8em;
+  }
+  .prose-gasb h4,
+  .prose-gasb h5,
+  .prose-gasb h6 {
+    font-weight: 650;
+    font-size: 1.075rem;
+    margin-top: 1.6em;
+  }
+  .prose-gasb h2 + *,
+  .prose-gasb h3 + *,
+  .prose-gasb h4 + * {
+    margin-top: 0.6em;
+  }
+  .prose-gasb a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    overflow-wrap: anywhere;
+  }
+  .prose-gasb strong {
+    font-weight: 650;
+  }
+  .prose-gasb ul,
+  .prose-gasb ol {
+    padding-left: 1.25em;
+  }
+  .prose-gasb ul {
+    list-style: none;
+  }
+  .prose-gasb ul > li {
+    position: relative;
+  }
+  .prose-gasb ul > li::before {
+    content: "";
+    position: absolute;
+    left: -1.05em;
+    top: 0.72em;
+    width: 0.55em;
+    height: 0.22em;
+    background: var(--magenta);
+    transform: skewY(var(--slant));
+  }
+  .prose-gasb ol {
+    list-style: decimal;
+  }
+  .prose-gasb li + li {
+    margin-top: 0.4em;
+  }
+  .prose-gasb blockquote {
+    border-left: 3px solid var(--magenta);
+    padding-left: 1.1em;
+    color: var(--muted-foreground);
+    font-style: italic;
+  }
+  .prose-gasb img {
+    border-radius: 12px;
+    height: auto;
+    max-width: 100%;
+  }
+  .prose-gasb hr {
+    border: 0;
+    height: 1px;
+    background: var(--border);
+    margin-block: 2.5em;
+  }
+  .prose-gasb table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95em;
+  }
+  .prose-gasb th,
+  .prose-gasb td {
+    text-align: left;
+    padding: 0.55em 0.75em;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .prose-gasb code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--muted);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .bg-brand-gradient {
+    background-image: linear-gradient(45deg, #4f1335 0%, #8e0b55 55%, #c4046f 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

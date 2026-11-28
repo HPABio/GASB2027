@@ -1,0 +1,34 @@
+---
+import type { Person } from "@gasb/content/types";
+import RichText from "@/components/RichText.astro";
+import { loc, t, type Locale } from "@/i18n";
+import { Mail, Globe } from "@lucide/astro";
+import SocialIcon from "./SocialIcon.astro";
+interface Props {
+  person: Person;
+  locale: Locale;
+  size?: "lg" | "md";
+}
+const { person: p, locale, size = "md" } = Astro.props;
+const initials = p.name.split(/\s+/).map((s) => s[0]).slice(0, 2).join("");
+---
+<article class="group flex flex-col">
+  <div class:list={["box-frame relative aspect-square bg-mist", size === "lg" ? "max-w-[18rem]" : "max-w-[14rem]"]}>
+    {p.photo ? (
+      <img src={p.photo.src} alt={t(locale, "common.photo", { name: p.name })} width={p.photo.width} height={p.photo.height} loading="lazy" decoding="async" class="size-full object-cover" />
+    ) : (
+      <div class="flex size-full items-center justify-center bg-brand-gradient text-4xl font-light text-white">{initials}</div>
+    )}
+  </div>
+  <h3 class:list={["mt-4 font-semibold leading-snug", size === "lg" ? "text-xl" : "text-lg"]}>{p.name}</h3>
+  {p.role && <p class="mt-0.5 font-medium text-primary">{loc(p.role, locale)}</p>}
+  {p.affiliation && <p class="mt-0.5 text-[0.95rem] text-muted-foreground">{p.affiliation}</p>}
+  {p.bio && size === "lg" && <RichText value={loc(p.bio, locale)} locale={locale} class="mt-3 text-[0.98rem] leading-relaxed text-muted-foreground [&_p]:text-[0.98rem]" />}
+  {(p.email || p.linkedin || p.website) && (
+    <ul class="mt-3 flex gap-1.5">
+      {p.email && <li><a href={`mailto:${p.email}`} class="inline-flex size-9 items-center justify-center rounded-md border hover:border-primary hover:text-primary" aria-label={`${t(locale, "common.email")}: ${p.name}`}><Mail class="size-4" /></a></li>}
+      {p.linkedin && <li><a href={p.linkedin} target="_blank" rel="noopener" class="inline-flex size-9 items-center justify-center rounded-md border hover:border-primary hover:text-primary" aria-label={`LinkedIn: ${p.name}`}><SocialIcon platform="linkedin" class="size-4" /></a></li>}
+      {p.website && <li><a href={p.website} target="_blank" rel="noopener" class="inline-flex size-9 items-center justify-center rounded-md border hover:border-primary hover:text-primary" aria-label={`${t(locale, "common.website")}: ${p.name}`}><Globe class="size-4" /></a></li>}
+    </ul>
+  )}
+</article>

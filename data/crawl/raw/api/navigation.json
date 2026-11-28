@@ -1,0 +1,65 @@
+[
+  {
+    "id": 245936,
+    "date": "2024-10-26T12:27:17",
+    "date_gmt": "2024-10-26T12:27:17",
+    "guid": {
+      "rendered": "https://gasb.de/mobile-hauptmenu/"
+    },
+    "modified": "2024-10-26T12:27:17",
+    "modified_gmt": "2024-10-26T12:27:17",
+    "slug": "mobile-hauptmenu",
+    "status": "publish",
+    "type": "wp_navigation",
+    "link": "https://gasb.de/mobile-hauptmenu/",
+    "title": {
+      "rendered": "Mobile Hauptmenü"
+    },
+    "content": {
+      "rendered": "<li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/member-portal/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Member Portal</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/become-a-member/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Become a Member</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/what-is-synbio/\" title=\"\"><span class=\"wp-block-navigation-item__label\">What is Synbio?</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/mission-vision/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Mission u0026#038; Vision</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/gasb-team/\" title=\"\"><span class=\"wp-block-navigation-item__label\">GASB Team</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/advisory-board/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Advisory Board</span></a></li><li class=\"wp-block-navigation-item has-child menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-submenu\"><a class=\"wp-block-navigation-item__content\" href=\"https://gasb.de/activities-events/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Activities u0026#038; Events</span></a><ul class=\"wp-block-navigation__submenu-container menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-submenu\"><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/past-conferences/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Past Conferences</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-custom menu-item-object-custom wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/under-construction/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Biosecurity u0026 Biosafety</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/gasb-meets-oekoprog/\" title=\"\"><span class=\"wp-block-navigation-item__label\">GASB meets ÖkoProg</span></a></li></ul></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/synbio-labs/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Labs</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/synbio-calendar/\" title=\"\"><span class=\"wp-block-navigation-item__label\">Calendar</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\"  href=\"https://gasb.de/synbio-jobs/\" title=\"\"><span class=\"wp-block-navigation-item__label\">SynBio Jobs</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-custom menu-item-object-custom wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\" href=\"https://gcsb2024.de/\" title=\"\" target=\"_blank\" rel=\"noopener\"><span class=\"wp-block-navigation-item__label\">GCSB 2024</span></a></li><li class=\"wp-block-navigation-item menu-item menu-item-type-post_type menu-item-object-page wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\" href=\"https://gasb.de/news/\" title=\"\"><span class=\"wp-block-navigation-item__label\">News</span></a></li><li class=\"wp-block-navigation-item trp-language-switcher-container menu-item menu-item-type-post_type menu-item-object-language_switcher wp-block-navigation-link\"><a class=\"wp-block-navigation-item__content\" href=\"https://gasb.de/wp-json/wp-block-editor/v1/navigation-fallback?_embed=trueu0026#038;_locale=user\" title=\"\"><span class=\"wp-block-navigation-item__label\">u003cspan data-no-translationu003eu003cimg class=u0022trp-flag-imageu0022 src=u0022https://gasb.de/wp-content/plugins/translatepress-multilingual/assets/images/flags/de_DE.pngu0022 width=u002218u0022 height=u002212u0022 alt=u0022de_DEu0022 title=u0022Deutschu0022u003eu003cspan class=u0022trp-ls-language-nameu0022u003eDEu003c/spanu003eu003c/spanu003e</span></a></li>",
+      "protected": false
+    },
+    "template": "",
+    "wpcf_dashboard": "<div class=\"woocommerce\"><div class=\"woocommerce-info\">Please log in first? <a class=\"wpneoShowLogin\" href=\"#\">Click here to login</a></div><div class=\"wpneo_login_form_div\" style=\"display: none;\"><form name=\"loginform\" id=\"loginform\" action=\"https://gasb.de/wp-login.php\" method=\"post\"><p class=\"login-username\">\n\t\t\t\t<label for=\"user_login\">Username or Email Address</label>\n\t\t\t\t<input type=\"text\" name=\"log\" id=\"user_login\" autocomplete=\"username\" class=\"input\" value=\"\" size=\"20\" />\n\t\t\t</p><p class=\"login-password\">\n\t\t\t\t<label for=\"user_pass\">Password</label>\n\t\t\t\t<input type=\"password\" name=\"pwd\" id=\"user_pass\" autocomplete=\"current-password\" spellcheck=\"false\" class=\"input\" value=\"\" size=\"20\" />\n\t\t\t</p><p class=\"login-remember\"><label><input name=\"rememberme\" type=\"checkbox\" id=\"rememberme\" value=\"forever\" /> Remember Me</label></p><p class=\"login-submit\">\n\t\t\t\t<input type=\"submit\" name=\"wp-submit\" id=\"wp-submit\" class=\"button button-primary\" value=\"Log In\" />\n\t\t\t\t<input type=\"hidden\" name=\"redirect_to\" value=\"https://gasb.de/wp-json/wp/v2/navigation?per_page=100&#038;page=1&#038;\" />\n\t\t\t</p></form></div></div>",
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/navigation/245936",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/navigation"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/types/wp_navigation"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://gasb.de/wp-json/wp/v2/navigation/245936/revisions"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/media?parent=245936"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

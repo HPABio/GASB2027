@@ -1,0 +1,278 @@
+{
+  "name": "GASB",
+  "legalName": "GASB German Association for Synthetic Biology e.V.",
+  "germanName": "Deutsche Gesellschaft für Synthetische Biologie e.V.",
+  "description": "German Association for Synthetic Biology",
+  "url": "https://gasb.de",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "defaultLanguage": "en",
+  "timezone": "",
+  "logo": "https://gasb.de/wp-content/uploads/2021/06/GASB.gif",
+  "favicon": "https://gasb.de/wp-content/uploads/2021/05/cropped-GASB-Favicon-192x192.png",
+  "fonts": [
+    "Poppins",
+    "Gothic A1",
+    "Lato",
+    "Abel"
+  ],
+  "navigation": {
+    "main": [
+      {
+        "label": "About Us",
+        "href": "https://gasb.de/",
+        "children": [
+          {
+            "label": "Mission & Vision",
+            "href": "https://gasb.de/mission-vision/"
+          },
+          {
+            "label": "What is Synbio?",
+            "href": "https://gasb.de/what-is-synbio/"
+          },
+          {
+            "label": "GASB Team",
+            "href": "https://gasb.de/gasb-team/"
+          },
+          {
+            "label": "Advisory Board",
+            "href": "https://gasb.de/advisory-board/"
+          }
+        ]
+      },
+      {
+        "label": "Activities & Events",
+        "href": "https://gasb.de/activities-events/",
+        "children": [
+          {
+            "label": "Past Conferences",
+            "href": "https://gasb.de/past-conferences/"
+          },
+          {
+            "label": "GASB meets ÖkoProg",
+            "href": "https://gasb.de/gasb-meets-oekoprog/"
+          },
+          {
+            "label": "SynBioReactor",
+            "href": "https://synbioreactor.de/"
+          }
+        ]
+      },
+      {
+        "label": "Synbio Masteratlas",
+        "href": "https://gasb.de/synbio-masteratlas/"
+      },
+      {
+        "label": "Labs",
+        "href": "https://gasb.de/synbio-labs/"
+      },
+      {
+        "label": "News",
+        "href": "https://gasb.de/news/",
+        "children": [
+          {
+            "label": "SynBio Jobs",
+            "href": "https://gasb.de/synbio-jobs/"
+          },
+          {
+            "label": "Calendar",
+            "href": "https://gasb.de/synbio-calendar/"
+          }
+        ]
+      }
+    ],
+    "utility": [
+      {
+        "label": "Member Portal",
+        "href": "https://gasb.de/member-portal/"
+      },
+      {
+        "label": "Become a Member",
+        "href": "https://gasb.de/become-a-member/"
+      },
+      {
+        "label": "DE",
+        "href": "https://gasb.de/de/"
+      }
+    ],
+    "mobile": [
+      {
+        "label": "Member Portal",
+        "href": "https://gasb.de/member-portal/"
+      },
+      {
+        "label": "Become a Member",
+        "href": "https://gasb.de/become-a-member/"
+      },
+      {
+        "label": "What is Synbio?",
+        "href": "https://gasb.de/what-is-synbio/"
+      },
+      {
+        "label": "Mission & Vision",
+        "href": "https://gasb.de/mission-vision/"
+      },
+      {
+        "label": "GASB Team",
+        "href": "https://gasb.de/gasb-team/"
+      },
+      {
+        "label": "Advisory Board",
+        "href": "https://gasb.de/advisory-board/"
+      },
+      {
+        "label": "Activities & Events",
+        "href": "https://gasb.de/activities-events/",
+        "children": [
+          {
+            "label": "Past Conferences",
+            "href": "https://gasb.de/past-conferences/"
+          },
+          {
+            "label": "Biosecurity & Biosafety",
+            "href": "https://gasb.de/under-construction/"
+          },
+          {
+            "label": "GASB meets ÖkoProg",
+            "href": "https://gasb.de/gasb-meets-oekoprog/"
+          }
+        ]
+      },
+      {
+        "label": "Labs",
+        "href": "https://gasb.de/synbio-labs/"
+      },
+      {
+        "label": "Calendar",
+        "href": "https://gasb.de/synbio-calendar/"
+      },
+      {
+        "label": "SynBio Jobs",
+        "href": "https://gasb.de/synbio-jobs/"
+      },
+      {
+        "label": "GCSB 2024",
+        "href": "https://gcsb2024.de/"
+      },
+      {
+        "label": "News",
+        "href": "https://gasb.de/news/"
+      },
+      {
+        "label": "DE",
+        "href": "https://gasb.de/de/"
+      },
+      {
+        "label": "SynBioReactor",
+        "href": "https://gasb.de/?page_id=245214"
+      },
+      {
+        "label": "Lab List",
+        "href": "https://gasb.de/lab-list/"
+      },
+      {
+        "label": "Datenschutzerklärung",
+        "href": "https://gasb.de/datenschutz/"
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "Copyright 2023, GASB German Association for Synthetic Biology e.V.",
+    "links": [
+      {
+        "label": "Datenschutz",
+        "href": "https://gasb.de/datenschutz"
+      },
+      {
+        "label": "Contact",
+        "href": "https://gasb.de/contact-us/"
+      },
+      {
+        "label": "Public Terms",
+        "href": "https://gasb.de/datenschutz"
+      },
+      {
+        "label": "Impressum",
+        "href": "https://gasb.de/impressum/"
+      },
+      {
+        "label": "DSGVO",
+        "href": "https://gasb.de/dsgvo/"
+      }
+    ]
+  },
+  "social": [
+    "https://twitter.com/gasb_synbio",
+    "https://www.linkedin.com/company/gasb/",
+    "https://www.instagram.com/gasb_synbio/",
+    "https://www.facebook.com/gasbsynbio/",
+    "https://www.linkedin.com/company/gasb/?originalSubdomain=de"
+  ],
+  "heroVideo": "https://gasb.de/wp-content/uploads/2024/03/Dna-6973-1.mp4",
+  "contact": {
+    "markdown": "# **Contact Us**\n\nGerman Association for Synthetic Biology (GASB)\n\n# **How To REach Out to us  \n**\n\nGet in touch and let us know how we can help.\n\nIf you have any request and you are not sure who you have to adress, please contact us via the general info mail account below.  \n\nOtherwise, check out the [GASB Team](https://gasb.de/gasb-team/) and find a direct contact to adress your request!\n\n### CONTACT FORM\n\n## Contact Us\n\n[](mailto:info@ga-sb.de)\n\n#### [info@ga-sb.de](mailto:info@ga-sb.de)\n\n[](https://twitter.com/gasb_synbio)\n\n#### [@gasb\\_synbio](https://twitter.com/gasb_synbio)\n\n-   [Follow](https://www.linkedin.com/company/gasb/?originalSubdomain=de \"Follow on LinkedIn\")\n-   [Follow](https://www.instagram.com/gasb_synbio/ \"Follow on Instagram\")\n-   [Follow](https://www.facebook.com/gasbsynbio/ \"Follow on Facebook\")\n\n## GASB e.V.  \n\nKarl-von-Frisch-Str. 14, 35043 Marburg\n\nVR 5383 (Amtsgericht Marburg)",
+    "blocks": [
+      {
+        "type": "richText",
+        "markdown": "# **Contact Us**"
+      },
+      {
+        "type": "richText",
+        "markdown": "German Association for Synthetic Biology (GASB)"
+      },
+      {
+        "type": "richText",
+        "markdown": "# **How To REach Out to us  \n**"
+      },
+      {
+        "type": "richText",
+        "markdown": "Get in touch and let us know how we can help.\n\nIf you have any request and you are not sure who you have to adress, please contact us via the general info mail account below.  \n\nOtherwise, check out the [GASB Team](https://gasb.de/gasb-team/) and find a direct contact to adress your request!"
+      },
+      {
+        "type": "richText",
+        "markdown": "### CONTACT FORM"
+      },
+      {
+        "type": "richText",
+        "markdown": "## Contact Us"
+      },
+      {
+        "type": "blurb",
+        "title": "info@ga-sb.de",
+        "href": "mailto:info@ga-sb.de"
+      },
+      {
+        "type": "blurb",
+        "title": "@gasb_synbio",
+        "href": "https://twitter.com/gasb_synbio"
+      },
+      {
+        "type": "social",
+        "links": [
+          {
+            "network": "LinkedIn",
+            "href": "https://www.linkedin.com/company/gasb/?originalSubdomain=de"
+          },
+          {
+            "network": "Instagram",
+            "href": "https://www.instagram.com/gasb_synbio/"
+          },
+          {
+            "network": "Facebook",
+            "href": "https://www.facebook.com/gasbsynbio/"
+          }
+        ]
+      },
+      {
+        "type": "richText",
+        "markdown": "## GASB e.V."
+      },
+      {
+        "type": "richText",
+        "markdown": "Karl-von-Frisch-Str. 14, 35043 Marburg\n\nVR 5383 (Amtsgericht Marburg)"
+      }
+    ]
+  }
+}

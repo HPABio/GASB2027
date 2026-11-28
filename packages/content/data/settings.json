@@ -1,0 +1,116 @@
+{
+  "name": "GASB",
+  "legalName": "German Association for Synthetic Biology – GASB e.V.",
+  "germanName": "Deutsche Gesellschaft für Synthetische Biologie e.V.",
+  "tagline": {
+    "en": "German Association for Synthetic Biology",
+    "de": "Deutsche Gesellschaft für Synthetische Biologie"
+  },
+  "description": {
+    "en": "GASB is the non-profit association for synthetic biology in Germany. We connect students, researchers, founders and industry, organise conferences, take part in political debate and explain synthetic biology to everyone curious about it.",
+    "de": "Die GASB ist der gemeinnützige Verein für Synthetische Biologie in Deutschland. Wir vernetzen Studierende, Forschende, Gründer:innen und Industrie, organisieren Konferenzen, beteiligen uns an der politischen Debatte und erklären Synthetische Biologie allen, die neugierig sind."
+  },
+  "email": "info@ga-sb.de",
+  "address": {
+    "street": "Karl-von-Frisch-Str. 14",
+    "postalCode": "35043",
+    "city": "Marburg",
+    "country": {
+      "en": "Germany",
+      "de": "Deutschland"
+    }
+  },
+  "register": {
+    "court": "Amtsgericht Marburg",
+    "number": "VR 5383",
+    "taxNumber": "03125000774"
+  },
+  "board": [
+    {
+      "name": "Florian Hänsel",
+      "role": {
+        "en": "President",
+        "de": "Präsident"
+      }
+    },
+    {
+      "name": "Dominic Schirmer",
+      "role": {
+        "en": "Vice President",
+        "de": "Vizepräsident"
+      }
+    },
+    {
+      "name": "Benedikt Wiebach",
+      "role": {
+        "en": "Treasurer",
+        "de": "Schatzmeister"
+      }
+    },
+    {
+      "name": "Lena Maria Hümmler",
+      "role": {
+        "en": "Board member",
+        "de": "Vorstandsmitglied"
+      }
+    },
+    {
+      "name": "Nikita Edel",
+      "role": {
+        "en": "Board member",
+        "de": "Vorstandsmitglied"
+      }
+    }
+  ],
+  "editorial": [
+    "Florian Hänsel",
+    "Dominic Schirmer",
+    "Benedikt Wiebach",
+    "Michael Spädt"
+  ],
+  "social": [
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/company/gasb/",
+      "handle": "GASB"
+    },
+    {
+      "platform": "instagram",
+      "url": "https://www.instagram.com/gasb_synbio/",
+      "handle": "@gasb_synbio"
+    },
+    {
+      "platform": "x",
+      "url": "https://twitter.com/gasb_synbio",
+      "handle": "@gasb_synbio"
+    },
+    {
+      "platform": "facebook",
+      "url": "https://www.facebook.com/gasbsynbio/",
+      "handle": "gasbsynbio"
+    }
+  ],
+  "memberPortalUrl": "https://gasb.webling.eu/portal#/",
+  "membershipFormUrl": "https://gasb.webling.eu/forms/memberform/dd47ef8b2bd2897ca1f4",
+  "statutes": {
+    "href": "/files/GASB-Satzung-2026.pdf",
+    "label": {
+      "en": "GASB statutes (2026, German)",
+      "de": "GASB-Satzung (2026)"
+    }
+  },
+  "sepaForm": {
+    "href": "/files/GASB_Lastschriftmandat.pdf",
+    "label": {
+      "en": "SEPA direct debit mandate",
+      "de": "SEPA-Lastschriftmandat"
+    }
+  },
+  "announcement": {
+    "enabled": false,
+    "text": {
+      "en": "",
+      "de": ""
+    }
+  }
+}

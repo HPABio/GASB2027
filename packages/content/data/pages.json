@@ -1,0 +1,631 @@
+[
+  {
+    "slug": "about",
+    "title": {
+      "en": "Mission and vision",
+      "de": "Mission und Vision"
+    },
+    "intro": {
+      "en": "Our mission is what we do as GASB: our tasks, the means to an end. Our vision is the future we are trying to steer towards.",
+      "de": "Unsere Mission ist das, was wir als GASB tun: unsere Aufgaben, die Mittel zum Zweck. Unsere Vision ist die Zukunft, auf die wir hinarbeiten."
+    },
+    "blocks": [
+      {
+        "type": "richText",
+        "body": {
+          "en": "## Mission\n\nAs the German Association for Synthetic Biology, we serve as the platform for the German synbio community and as a moderator between its many parties. GASB is open to everyone interested in synthetic biology: from students to professionals, from academic labs to industry, from scientists to enthusiasts.\n\n## Vision\n\nWe believe synthetic biology will be one of the key disciplines of the 21st century, and we want to be the association for this young field in Germany. We foster responsible research and applications, and the dialogue about them in society and politics.",
+          "de": "## Mission\n\nAls Deutsche Gesellschaft für Synthetische Biologie sind wir die Plattform der deutschen SynBio-Community und vermitteln zwischen ihren vielen Akteuren. Die GASB steht allen offen, die sich für Synthetische Biologie interessieren: von Studierenden bis zu Berufstätigen, von Forschungslaboren bis zur Industrie, von Wissenschaftler:innen bis zu Enthusiast:innen.\n\n## Vision\n\nWir sind überzeugt, dass die Synthetische Biologie eine der Schlüsseldisziplinen des 21. Jahrhunderts wird, und wir wollen der Verband für dieses junge Forschungsfeld in Deutschland sein. Wir fördern verantwortungsvolle Forschung und Anwendungen und den Dialog darüber in Gesellschaft und Politik."
+        }
+      },
+      {
+        "type": "features",
+        "heading": {
+          "en": "Five things we work on",
+          "de": "Fünf Dinge, an denen wir arbeiten"
+        },
+        "items": [
+          {
+            "icon": "flask",
+            "title": {
+              "en": "Strengthen academic research",
+              "de": "Die akademische Forschung stärken"
+            },
+            "body": {
+              "en": "Academic research is the core of synthetic biology. We showcase synbio research done in Germany and bring researchers together at conferences where ideas and collaborations start.",
+              "de": "Akademische Forschung ist der Kern der Synthetischen Biologie. Wir machen SynBio-Forschung aus Deutschland sichtbar und bringen Forschende auf Konferenzen zusammen, auf denen Ideen und Kooperationen entstehen."
+            },
+            "href": "/activities/conferences/"
+          },
+          {
+            "icon": "factory",
+            "title": {
+              "en": "Grow the synbio industry",
+              "de": "Die SynBio-Industrie aufbauen"
+            },
+            "body": {
+              "en": "Germany’s synbio industry is still young. With the SynBioReactor (formerly the SynBio World Café) we connect founders, companies and investors so that synbio products reach everyday life faster.",
+              "de": "Die SynBio-Industrie in Deutschland ist noch jung. Mit dem SynBioReactor (früher SynBio World Café) vernetzen wir Gründer:innen, Unternehmen und Investor:innen, damit SynBio-Produkte schneller im Alltag ankommen."
+            },
+            "href": "/activities/"
+          },
+          {
+            "icon": "landmark",
+            "title": {
+              "en": "Start a political conversation",
+              "de": "Eine politische Debatte anstoßen"
+            },
+            "body": {
+              "en": "Elected officials need to understand what synthetic biology can do. We represent the needs of the synbio community in politics and moderate the debate.",
+              "de": "Politiker:innen müssen verstehen, was Synthetische Biologie leisten kann. Wir vertreten die Anliegen der SynBio-Community in der Politik und moderieren die Debatte."
+            },
+            "href": "/activities/politics/"
+          },
+          {
+            "icon": "users",
+            "title": {
+              "en": "Bring synbio to the public",
+              "de": "SynBio in die Öffentlichkeit bringen"
+            },
+            "body": {
+              "en": "New technologies meet scepticism. We think discussion and education work best, so we run events for the public and for students to make synthetic biology understandable.",
+              "de": "Neue Technologien stoßen auf Skepsis. Wir setzen auf Diskussion und Bildung und veranstalten Formate für die Öffentlichkeit und für Schüler:innen, die Synthetische Biologie verständlich machen."
+            },
+            "href": "/synbio/"
+          },
+          {
+            "icon": "shield",
+            "title": {
+              "en": "Raise awareness for safety and security",
+              "de": "Bewusstsein für Sicherheit schaffen"
+            },
+            "body": {
+              "en": "Powerful technologies need careful thought. We start discussions about biosafety and dual use inside the community and with the public, and we hold panels on these topics.",
+              "de": "Mächtige Technologien brauchen sorgfältiges Nachdenken. Wir stoßen Diskussionen über Biosicherheit und Dual Use in der Community und mit der Öffentlichkeit an und veranstalten Podien dazu."
+            },
+            "href": "/synbio/safety-and-ethics/"
+          }
+        ]
+      }
+    ],
+    "legacyUrl": "https://gasb.de/mission-vision/"
+  },
+  {
+    "slug": "activities",
+    "title": {
+      "en": "Activities and events",
+      "de": "Aktivitäten und Veranstaltungen"
+    },
+    "intro": {
+      "en": "Everything GASB does is organised by volunteers. These are our recurring formats, from scientific conferences to panel debates and film nights.",
+      "de": "Alles, was die GASB macht, organisieren Ehrenamtliche. Das sind unsere wiederkehrenden Formate, von wissenschaftlichen Konferenzen bis zu Podiumsdiskussionen und Filmabenden."
+    },
+    "blocks": [
+      {
+        "type": "formats",
+        "items": [
+          {
+            "title": {
+              "en": "GASB conference and GCSB",
+              "de": "GASB-Konferenz und GCSB"
+            },
+            "body": {
+              "en": "Our annual conference covers the newest synbio research with keynotes from leading experts, talks by young scientists and poster sessions. GASB also co-organises the German Conference on Synthetic Biology (GCSB) with DECHEMA and partner societies.",
+              "de": "Unsere Jahreskonferenz zeigt die neueste SynBio-Forschung mit Keynotes führender Expert:innen, Vorträgen junger Wissenschaftler:innen und Postersessions. Außerdem organisiert die GASB die German Conference on Synthetic Biology (GCSB) mit DECHEMA und Partnergesellschaften."
+            },
+            "logoUrl": "https://gasb.de/wp-content/uploads/2021/12/GASB-Conference-Logo-general.png",
+            "href": "/activities/conferences/",
+            "cta": {
+              "en": "Conference archive",
+              "de": "Konferenzarchiv"
+            },
+            "logo": {
+              "src": "/media/2021/12/GASB-Conference-Logo-general-w800.webp",
+              "width": 599,
+              "height": 315,
+              "alt": {
+                "en": "GASB conference and GCSB",
+                "de": "GASB-Konferenz und GCSB"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "SynBioReactor",
+              "de": "SynBioReactor"
+            },
+            "body": {
+              "en": "The SynBioReactor is the successor of our SynBio World Café: a hub for entrepreneurs, start-ups and investors. The programme is built around connecting people, for collaboration, knowledge exchange and investment.",
+              "de": "Der SynBioReactor ist der Nachfolger unseres SynBio World Café: ein Treffpunkt für Gründer:innen, Start-ups und Investor:innen. Das Programm dreht sich darum, Menschen zu verbinden, für Kooperationen, Wissensaustausch und Investitionen."
+            },
+            "logoUrl": "https://gasb.de/wp-content/uploads/2024/11/SBR2025-Logo.png",
+            "href": "https://synbioreactor.de/",
+            "cta": {
+              "en": "Visit synbioreactor.de",
+              "de": "Zu synbioreactor.de"
+            },
+            "logo": {
+              "src": "/media/2024/11/SBR2025-Logo-w800.webp",
+              "width": 800,
+              "height": 274,
+              "alt": {
+                "en": "SynBioReactor"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "GASB meets ÖkoProg",
+              "de": "GASB meets ÖkoProg"
+            },
+            "body": {
+              "en": "What does politics think about a progressive bioeconomy, and what role can synthetic biology play in sustainable agriculture? In panel discussions with politicians, scientists and experts, run with the Öko-Progressives Netzwerk e.V., we debate these questions in the open.",
+              "de": "Was denkt die Politik über eine progressive Bioökonomie, und welche Rolle kann Synthetische Biologie in einer nachhaltigen Landwirtschaft spielen? In Podiumsdiskussionen mit Politik, Wissenschaft und Fachleuten, gemeinsam mit dem Öko-Progressiven Netzwerk e.V., diskutieren wir diese Fragen öffentlich."
+            },
+            "logoUrl": "https://gasb.de/wp-content/uploads/2021/09/GASB-meets-Ökoprog-Logo-schwarz.png",
+            "href": "/news/?category=oekoprog",
+            "cta": {
+              "en": "Past discussions",
+              "de": "Vergangene Diskussionen"
+            },
+            "logo": {
+              "src": "/media/2021/09/GASB-meets-Oekoprog-Logo-schwarz-w800.webp",
+              "width": 800,
+              "height": 644,
+              "alt": {
+                "en": "Öko-Progressives Netzwerk"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Science Watch Parties",
+              "de": "Science Watch Parties"
+            },
+            "body": {
+              "en": "How much truth is behind a glowing mouse? Together with the Haus der Wissenschaft we watched the series Biohackers with experts from the field and talked about what is real and what is science fiction.",
+              "de": "Wie viel Wahrheit steckt in einer leuchtenden Maus? Gemeinsam mit dem Haus der Wissenschaft haben wir die Serie Biohackers mit Fachleuten geschaut und darüber gesprochen, was echt ist und was Science-Fiction."
+            },
+            "logoUrl": "https://gasb.de/wp-content/uploads/2021/07/Science-Watch-Parties-Halbtransparent.png",
+            "logo": {
+              "src": "/media/2021/07/Science-Watch-Parties-Halbtransparent-w800.webp",
+              "width": 800,
+              "height": 756,
+              "alt": {
+                "en": "Science Watch Parties",
+                "de": "Science Watch Parties"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "iGEM",
+              "de": "iGEM"
+            },
+            "body": {
+              "en": "Many GASB members have competed in iGEM, the international synthetic biology competition, as team members, leaders or advisors. We support German iGEM teams and meet them at meetups, such as the German iGEM Meetup 2018 we hosted with iGEM Marburg.",
+              "de": "Viele GASB-Mitglieder haben an iGEM teilgenommen, dem internationalen Wettbewerb für Synthetische Biologie, als Teammitglieder, Leitungen oder Betreuende. Wir unterstützen deutsche iGEM-Teams und treffen sie bei Meetups, etwa beim German iGEM Meetup 2018, das wir mit iGEM Marburg ausgerichtet haben."
+            },
+            "logoUrl": "https://gasb.de/wp-content/uploads/2021/11/IGEM_logo_2500x2500.png",
+            "href": "https://igem.org/",
+            "cta": {
+              "en": "Visit igem.org",
+              "de": "Zu igem.org"
+            },
+            "logo": {
+              "src": "/media/2021/11/IGEM_logo_2500x2500-w800.webp",
+              "width": 800,
+              "height": 800,
+              "alt": {
+                "en": "iGEM",
+                "de": "iGEM"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "legacyUrl": "https://gasb.de/activities-events/"
+  },
+  {
+    "slug": "politics",
+    "title": {
+      "en": "Politics",
+      "de": "Politik"
+    },
+    "intro": {
+      "en": "Good rules for synthetic biology need people who understand it. We ask parties where they stand, survey our community and bring the results into the political debate.",
+      "de": "Gute Regeln für die Synthetische Biologie brauchen Menschen, die sie verstehen. Wir fragen Parteien nach ihren Positionen, befragen unsere Community und bringen die Ergebnisse in die politische Debatte."
+    },
+    "blocks": [
+      {
+        "type": "postList",
+        "heading": {
+          "en": "Statements and analysis",
+          "de": "Statements und Analysen"
+        },
+        "category": "politics",
+        "limit": 6
+      },
+      {
+        "type": "positions",
+        "heading": {
+          "en": "Election questions 2021: where the parties stand",
+          "de": "Wahlprüfsteine 2021: Wo die Parteien stehen"
+        },
+        "intro": {
+          "en": "Before the 2021 federal election we sent six questions on synthetic biology to the parties. Their answers are shown as they sent them, in German.",
+          "de": "Vor der Bundestagswahl 2021 haben wir den Parteien sechs Fragen zur Synthetischen Biologie gestellt. Die Antworten sind so wiedergegeben, wie sie uns erreicht haben."
+        },
+        "source": {
+          "en": "Answers as submitted by the parties in 2021.",
+          "de": "Antworten wie 2021 von den Parteien eingereicht."
+        },
+        "questions": [
+          {
+            "title": {
+              "en": "Synthetische Biologie als Schlüsseltechnologie",
+              "de": "Synthetische Biologie als Schlüsseltechnologie"
+            },
+            "question": {
+              "en": "Die Vereinigten Staaten und China haben die Biotechnologie und im speziellen die Synthetischen Biologie als Schlüsseltechnologie der Zukunft identifiziert. Stimmt ihre Partei mit dieser Analyse überein und wenn ja, was sind die konkreten Pläne ihrer Partei um auf diesem Gebiet aufzuholen?",
+              "de": "Die Vereinigten Staaten und China haben die Biotechnologie und im speziellen die Synthetischen Biologie als Schlüsseltechnologie der Zukunft identifiziert. Stimmt ihre Partei mit dieser Analyse überein und wenn ja, was sind die konkreten Pläne ihrer Partei um auf diesem Gebiet aufzuholen?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "Wenn Biowissenschaften und Informationstechnologien zusammenwirken, kann das bedeutende Innovationen hervorbringen: neue Behandlungsmöglichkeiten in der personalisierten Medizin oder visionäre Projekte in der IT, wie die digitale Datenspeicherung in DNA oder den 3D-Druck von biologischem Gewebe. Um den Transfer von der Forschung in die Anwendung zu beschleunigen, wollen CDU und CSU ein Bio-IT- Forschungszentrum aufbauen. Es soll Software, Methoden und Datenbestände in Deutschland und Europa miteinander verbinden und die Forschung auf internationalem Niveau vorantreiben. Im Bio-IT-Zentrum werden Grundlagenforschung, anwendungsnahe Technologieentwicklung und Wirtschaft zusammenarbeiten und so Bio-IT-relevante Cluster bilden, die über erhebliches Industrie-Knowhow verfügen.",
+                  "de": "Wenn Biowissenschaften und Informationstechnologien zusammenwirken, kann das bedeutende Innovationen hervorbringen: neue Behandlungsmöglichkeiten in der personalisierten Medizin oder visionäre Projekte in der IT, wie die digitale Datenspeicherung in DNA oder den 3D-Druck von biologischem Gewebe. Um den Transfer von der Forschung in die Anwendung zu beschleunigen, wollen CDU und CSU ein Bio-IT- Forschungszentrum aufbauen. Es soll Software, Methoden und Datenbestände in Deutschland und Europa miteinander verbinden und die Forschung auf internationalem Niveau vorantreiben. Im Bio-IT-Zentrum werden Grundlagenforschung, anwendungsnahe Technologieentwicklung und Wirtschaft zusammenarbeiten und so Bio-IT-relevante Cluster bilden, die über erhebliches Industrie-Knowhow verfügen."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Wir GRÜNE bekräftigen die Aussage auf der GABS-Homepage: Die synthetische Biologie steckt noch in den Kinderschuhen und kann großes Entwicklungspotential in unterschiedlichen Anwendungsbereichen entfalten. Bezogen auf Anwendungen in der Umwelt stimmen wir mit dem „Frontiers“-Bericht des Umweltprogramms der Vereinten Nationen (UNEP) von 2018/19 überein, der die synthetische Biologie als ein „Emerging Issue of Environmental Concern“ identifiziert. Damit Freisetzungen, Unfälle oder Missbrauch nicht zu irreversiblen Umweltschäden und geopolitischen Bedrohungen führen können, fordert die UNEP klare Regulierungen und Forschungsrichtlinien. Dass synthetische Organismen unter die Definition von „Living Modified Organisms“ in der Biodiversitätskonvention fallen und damit dem Vorsorgeprinzip und weiteren Sicherheitsmaßnahmen der Mitgliedstaaten unterliegen, schafft gute Voraussetzungen für eine sichere, gesellschaftlich breit anerkannte und die Potentiale ausnutzende Forschung und ggf. Markteinführung.",
+                  "de": "Wir GRÜNE bekräftigen die Aussage auf der GABS-Homepage: Die synthetische Biologie steckt noch in den Kinderschuhen und kann großes Entwicklungspotential in unterschiedlichen Anwendungsbereichen entfalten. Bezogen auf Anwendungen in der Umwelt stimmen wir mit dem „Frontiers“-Bericht des Umweltprogramms der Vereinten Nationen (UNEP) von 2018/19 überein, der die synthetische Biologie als ein „Emerging Issue of Environmental Concern“ identifiziert. Damit Freisetzungen, Unfälle oder Missbrauch nicht zu irreversiblen Umweltschäden und geopolitischen Bedrohungen führen können, fordert die UNEP klare Regulierungen und Forschungsrichtlinien. Dass synthetische Organismen unter die Definition von „Living Modified Organisms“ in der Biodiversitätskonvention fallen und damit dem Vorsorgeprinzip und weiteren Sicherheitsmaßnahmen der Mitgliedstaaten unterliegen, schafft gute Voraussetzungen für eine sichere, gesellschaftlich breit anerkannte und die Potentiale ausnutzende Forschung und ggf. Markteinführung."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Wir Freie Demokraten wollen die Chancen der Biotechnologie stärker nutzen. Die Biotechnologie ist eine Schlüsseltechnologie des 21. Jahrhunderts zur Lösung verschiedener gesellschaftlicher Herausforderungen. Ihre Anwendungsbereiche sind vielfältig: Medizin (rote Biotechnologie), Pflanzenzüchtung beziehungsweise Landwirtschaft (grüne Biotechnologie) und Industrie (weiße Biotechnologie). Nicht zuletzt die Genschere „CRISPR-Cas9“ eröffnet völlig neue Möglichkeiten, da sie die Bearbeitung von DNA-Bausteinen in höchster Präzision ermöglicht. Mit Chancen und Risiken neuer Entwicklungen der Biotechnologie wollen wir offen und transparent umgehen. Wir lehnen pauschalisierende Verbote ab und fordern stattdessen eine faktenbasierte, ergebnisoffene Bewertung neuer Technologien. Mit einer Biotechnologie-Agenda wollen wir eine Grundlage für den Einsatz der Biotechnologie schaffen.",
+                  "de": "Wir Freie Demokraten wollen die Chancen der Biotechnologie stärker nutzen. Die Biotechnologie ist eine Schlüsseltechnologie des 21. Jahrhunderts zur Lösung verschiedener gesellschaftlicher Herausforderungen. Ihre Anwendungsbereiche sind vielfältig: Medizin (rote Biotechnologie), Pflanzenzüchtung beziehungsweise Landwirtschaft (grüne Biotechnologie) und Industrie (weiße Biotechnologie). Nicht zuletzt die Genschere „CRISPR-Cas9“ eröffnet völlig neue Möglichkeiten, da sie die Bearbeitung von DNA-Bausteinen in höchster Präzision ermöglicht. Mit Chancen und Risiken neuer Entwicklungen der Biotechnologie wollen wir offen und transparent umgehen. Wir lehnen pauschalisierende Verbote ab und fordern stattdessen eine faktenbasierte, ergebnisoffene Bewertung neuer Technologien. Mit einer Biotechnologie-Agenda wollen wir eine Grundlage für den Einsatz der Biotechnologie schaffen."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "Grundsätzlich begrüßt DIE LINKE neue technologische Entwicklungen. Insbesondere in den Frühphasen, wenn es um Grundlagenforschung und um erste Schritte Richtung Anwendung geht, sollte Technologieoffenheit geboten sein. In welchem Umfang öffentliche Förderung richtig ist, kann jeweils nur nach Potenzialabschätzung (z. B. Schlüsseltechnologie) entschieden werden. In den späteren Phasen marktnaher Entwicklung ist von den daran arbeitenden Unternehmen gegenüber der Politik nachzuweisen, dass ihre Produkte nicht nur unternehmerisch interessant, sondern auch gesellschaftlich nützlich sind oder zumindest zu werden versprechen. Soweit es um Arzneimittelforschung geht, wollen wir, dass die Ergebnisse der mit öffentlichen Mitteln geförderten Forschung im Rahmen des Equitable Licensing (der sozialverträglichen Patentverwertung) zu sozialen Konditionen an ärmere Länder und Generikaproduzenten abgegeben werden. Produktentwicklungspartnerschaften sind nachhaltig und in voller Breite des Krankheitsspektrums zu unterstutzen. Die Kompetenzen der WHO in diesem Bereich wollen wir ausweiten.",
+                  "de": "Grundsätzlich begrüßt DIE LINKE neue technologische Entwicklungen. Insbesondere in den Frühphasen, wenn es um Grundlagenforschung und um erste Schritte Richtung Anwendung geht, sollte Technologieoffenheit geboten sein. In welchem Umfang öffentliche Förderung richtig ist, kann jeweils nur nach Potenzialabschätzung (z. B. Schlüsseltechnologie) entschieden werden. In den späteren Phasen marktnaher Entwicklung ist von den daran arbeitenden Unternehmen gegenüber der Politik nachzuweisen, dass ihre Produkte nicht nur unternehmerisch interessant, sondern auch gesellschaftlich nützlich sind oder zumindest zu werden versprechen. Soweit es um Arzneimittelforschung geht, wollen wir, dass die Ergebnisse der mit öffentlichen Mitteln geförderten Forschung im Rahmen des Equitable Licensing (der sozialverträglichen Patentverwertung) zu sozialen Konditionen an ärmere Länder und Generikaproduzenten abgegeben werden. Produktentwicklungspartnerschaften sind nachhaltig und in voller Breite des Krankheitsspektrums zu unterstutzen. Die Kompetenzen der WHO in diesem Bereich wollen wir ausweiten."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Ja. Die Partei „Die Humanisten“ fordert einen verantwortungsvollen Umgang mit biotechnologischen Verfahren auf der Grundlage wissenschaftlicher Erkenntnisse. Die irrationale Verweigerungshaltung der großen deutschen Parteien beim Thema Gentechnik lehnen wir ab, weil Deutschland dadurch trotz exzellenter Forschung global den Anschluss verliert. Die Politisierung der Gentechnik hat dazu geführt, dass diese hauptsächlich als gefährliche Technologie wahrgenommen wird, und nicht als zukunftsweisendes Werkzeug.\n\nDaher brauchen wir bessere Informationswege und moderne Formate für die Wissenschaftskommunikation, um möglichst viele Menschen zu erreichen. Wir fordern, dass Forschung, Entwicklung und Produktion in Deutschland stärker gefördert werden. Bei der Sicherheitsbewertung sollte nicht die verwendete Technik im Vordergrund stehen, sondern das Produkt und dessen Veränderung. Zudem sollte das Gentechnikrecht auf EU-Ebene an den aktuellen Stand der Wissenschaft angepasst werden, und nicht auf ideologisch motivierter Angstmacherei basieren. So sollten moderne Genome Editing-Verfahren, bei denen nur kleine Modifikationen vorgenommen werden, d.h. Deletionen, Insertionen oder Basenaustausche, gleichbehandelt werden wie klassische Mutagenese und von einer Regulierung nach Richtlinie 2001/18/EG ausgenommen werden.",
+                  "de": "Ja. Die Partei „Die Humanisten“ fordert einen verantwortungsvollen Umgang mit biotechnologischen Verfahren auf der Grundlage wissenschaftlicher Erkenntnisse. Die irrationale Verweigerungshaltung der großen deutschen Parteien beim Thema Gentechnik lehnen wir ab, weil Deutschland dadurch trotz exzellenter Forschung global den Anschluss verliert. Die Politisierung der Gentechnik hat dazu geführt, dass diese hauptsächlich als gefährliche Technologie wahrgenommen wird, und nicht als zukunftsweisendes Werkzeug.\n\nDaher brauchen wir bessere Informationswege und moderne Formate für die Wissenschaftskommunikation, um möglichst viele Menschen zu erreichen. Wir fordern, dass Forschung, Entwicklung und Produktion in Deutschland stärker gefördert werden. Bei der Sicherheitsbewertung sollte nicht die verwendete Technik im Vordergrund stehen, sondern das Produkt und dessen Veränderung. Zudem sollte das Gentechnikrecht auf EU-Ebene an den aktuellen Stand der Wissenschaft angepasst werden, und nicht auf ideologisch motivierter Angstmacherei basieren. So sollten moderne Genome Editing-Verfahren, bei denen nur kleine Modifikationen vorgenommen werden, d.h. Deletionen, Insertionen oder Basenaustausche, gleichbehandelt werden wie klassische Mutagenese und von einer Regulierung nach Richtlinie 2001/18/EG ausgenommen werden."
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Synthetische Biologie in der Nahrungsmittelproduktion",
+              "de": "Synthetische Biologie in der Nahrungsmittelproduktion"
+            },
+            "question": {
+              "en": "Synthetische Biologie könnte zukünftig einen wichtigen Beitrag zu einer CO2 neutralen Kreislaufwirtschaft leisten. Befürworten Sie z.B. den Einsatz von gentechnischen Methoden zur Pflanzenzüchtung (z.B. CRISPR-Cas) um die Nahrungsmittelproduktion der Zukunft klimaneutraler zu gestalten?",
+              "de": "Synthetische Biologie könnte zukünftig einen wichtigen Beitrag zu einer CO2 neutralen Kreislaufwirtschaft leisten. Befürworten Sie z.B. den Einsatz von gentechnischen Methoden zur Pflanzenzüchtung (z.B. CRISPR-Cas) um die Nahrungsmittelproduktion der Zukunft klimaneutraler zu gestalten?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "Digitalisierung und neue molekularbiologische Züchtungstechnologien können die Landwirtschaft umweltfreundlicher und wettbewerbsfähiger machen, Ernten stabil halten bei weniger Pflanzenschutzmitteleinsatz und geringerem Wasserverbrauch im Klimawandel. Es geht auch um unsere Verantwortung in der Welt. Daher wollen CDU und CSU einen verantwortungsvollen, auf klaren Regeln basierenden Einsatz der neuen Züchtungstechnologien ermöglichen. Dementsprechend setzen wir uns für eine Modernisierung des europäischen Rechtsrahmens ein.",
+                  "de": "Digitalisierung und neue molekularbiologische Züchtungstechnologien können die Landwirtschaft umweltfreundlicher und wettbewerbsfähiger machen, Ernten stabil halten bei weniger Pflanzenschutzmitteleinsatz und geringerem Wasserverbrauch im Klimawandel. Es geht auch um unsere Verantwortung in der Welt. Daher wollen CDU und CSU einen verantwortungsvollen, auf klaren Regeln basierenden Einsatz der neuen Züchtungstechnologien ermöglichen. Dementsprechend setzen wir uns für eine Modernisierung des europäischen Rechtsrahmens ein."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Um die Nahrungsmittelproduktion in Zukunft klimaneutraler zu gestalten, sehen wir GRÜNE deutlich direktere und vielversprechendere Methoden als den Einsatz neuer Gentechnik in der Pflanzenzüchtung. Wir schließen uns den Empfehlungen der Thinktanks Öko-Institut e.V., Wuppertal Institut für Klima Umwelt Energie und Agora Energiewende an, dass dazu in erster Linie Viehbestände sowie der Düngemitteleinsatz reduziert und Moore wiedervernässt werden müssen. Gentechnische Methoden in der Pflanzenzüchtung haben bisher in erster Linie zu erhöhtem Pestizidbedarf bei Mais und Soja geführt und zu einem monokulturellen Anbau von PFutterpflanzen, der die klimaschädliche industrielle Tierhaltung am Laufen hält. Laut Joint Research Centre der EU-Kommission hat die Mehrzahl der mit neuen Verfahren erzeugten gentechnisch veränderten Pflanzen im vorkommerziellen Stadium eine Herbizidtoleranz als Merkmal.",
+                  "de": "Um die Nahrungsmittelproduktion in Zukunft klimaneutraler zu gestalten, sehen wir GRÜNE deutlich direktere und vielversprechendere Methoden als den Einsatz neuer Gentechnik in der Pflanzenzüchtung. Wir schließen uns den Empfehlungen der Thinktanks Öko-Institut e.V., Wuppertal Institut für Klima Umwelt Energie und Agora Energiewende an, dass dazu in erster Linie Viehbestände sowie der Düngemitteleinsatz reduziert und Moore wiedervernässt werden müssen. Gentechnische Methoden in der Pflanzenzüchtung haben bisher in erster Linie zu erhöhtem Pestizidbedarf bei Mais und Soja geführt und zu einem monokulturellen Anbau von PFutterpflanzen, der die klimaschädliche industrielle Tierhaltung am Laufen hält. Laut Joint Research Centre der EU-Kommission hat die Mehrzahl der mit neuen Verfahren erzeugten gentechnisch veränderten Pflanzen im vorkommerziellen Stadium eine Herbizidtoleranz als Merkmal."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Für uns Freie Demokraten sind Innovationen der Schlüssel und die Basis für unser wirtschaftliches Wachstum und unseren Wohlstand. Gleichermaßen sind wir gezwungen auf Klimaveränderungen vorbereitet zu sein. Gerade die Landwirtschaft benötigt das richtige Werkzeug auch in Zukunft sichere Erträge erzielen zu können und gleichzeitig so nachhaltig wie möglich zu wirtschaften. Grüne Gentechnik eröffnet neue Möglichkeiten, um Böden zu schonen, Biodiversität zu fördern und die Effizienz des Betriebsmitteleinsatzes zu erhöhen. Daher ist der Einsatz von sogenannten neuen Züchtungsmethoden zur Pflanzenzüchtung (wie etwa CRISPR-Cas), um die Nahrungsmittelproduktion der Zukunft klimaneutraler zu gestalten, ein wichtiger Baustein.",
+                  "de": "Für uns Freie Demokraten sind Innovationen der Schlüssel und die Basis für unser wirtschaftliches Wachstum und unseren Wohlstand. Gleichermaßen sind wir gezwungen auf Klimaveränderungen vorbereitet zu sein. Gerade die Landwirtschaft benötigt das richtige Werkzeug auch in Zukunft sichere Erträge erzielen zu können und gleichzeitig so nachhaltig wie möglich zu wirtschaften. Grüne Gentechnik eröffnet neue Möglichkeiten, um Böden zu schonen, Biodiversität zu fördern und die Effizienz des Betriebsmitteleinsatzes zu erhöhen. Daher ist der Einsatz von sogenannten neuen Züchtungsmethoden zur Pflanzenzüchtung (wie etwa CRISPR-Cas), um die Nahrungsmittelproduktion der Zukunft klimaneutraler zu gestalten, ein wichtiger Baustein."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "Nein. Wir betrachten diesen Weg als eine Ablenkung von der notwendigen Änderung des Landwirtschaftssystems. Es gibt bislang keine Nachweise für klimapositive Effekte durch die sogenannten “Neuen Züchtungstechniken”, nur Versprechungen, die von einer kapitalstarken Finanz- und Technologielobby aufgrund des großen Potentials der Hoffnung genährt werden. Genveränderte Organismen in Ökosystemen bleiben unberechenbar und können immensen Schaden anrichten.",
+                  "de": "Nein. Wir betrachten diesen Weg als eine Ablenkung von der notwendigen Änderung des Landwirtschaftssystems. Es gibt bislang keine Nachweise für klimapositive Effekte durch die sogenannten “Neuen Züchtungstechniken”, nur Versprechungen, die von einer kapitalstarken Finanz- und Technologielobby aufgrund des großen Potentials der Hoffnung genährt werden. Genveränderte Organismen in Ökosystemen bleiben unberechenbar und können immensen Schaden anrichten."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Ja. Klassische Gentechnik, moderne Genomeditierungsverfahren und Synthetische Biologie können einen wichtigen Beitrag zur Bewältigung des Klimawandels und der Ernährung der Weltbevölkerung leisten. Forschung und Entwicklung in der Pflanzenzüchtung sollten nicht durch ideologisch motivierte Vorbehalte ausbremst werden. Unter Verwendung moderner Genomeditierungsverfahren konnten bereits viele Pflanzen an neue klimatische Bedingungen angepasst werden. Durch schnellere und effizientere Photosynthese, beispielsweise, kann es gelingen, den Ertrag von Nutzpflanzen, wie z. B. Soja, Reis und Kartoffeln, zu steigern. Darüber hinaus ist auch die Forschung an einer Trockenheitsresistenz als Anpassung an den Klimawandel von zentraler Bedeutung, wofür die CRISPR-Cas-Technologie schon erfolgreich eingesetzt wurde. Neue gentechnische Verfahren können in der Pflanzenzüchtung jedoch auch dafür verwendet werden, um Lebensmittel für Verbraucher zu optimieren, z. B. durch veränderte Fettsäurezusammensetzung. Wir können viel erreichen, wenn wir Wissenschaft, Forschung und Technologien offen und positiv gegenüber stehen.",
+                  "de": "Ja. Klassische Gentechnik, moderne Genomeditierungsverfahren und Synthetische Biologie können einen wichtigen Beitrag zur Bewältigung des Klimawandels und der Ernährung der Weltbevölkerung leisten. Forschung und Entwicklung in der Pflanzenzüchtung sollten nicht durch ideologisch motivierte Vorbehalte ausbremst werden. Unter Verwendung moderner Genomeditierungsverfahren konnten bereits viele Pflanzen an neue klimatische Bedingungen angepasst werden. Durch schnellere und effizientere Photosynthese, beispielsweise, kann es gelingen, den Ertrag von Nutzpflanzen, wie z. B. Soja, Reis und Kartoffeln, zu steigern. Darüber hinaus ist auch die Forschung an einer Trockenheitsresistenz als Anpassung an den Klimawandel von zentraler Bedeutung, wofür die CRISPR-Cas-Technologie schon erfolgreich eingesetzt wurde. Neue gentechnische Verfahren können in der Pflanzenzüchtung jedoch auch dafür verwendet werden, um Lebensmittel für Verbraucher zu optimieren, z. B. durch veränderte Fettsäurezusammensetzung. Wir können viel erreichen, wenn wir Wissenschaft, Forschung und Technologien offen und positiv gegenüber stehen."
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Gentechnik in der Forschung",
+              "de": "Gentechnik in der Forschung"
+            },
+            "question": {
+              "en": "Befürwortet Ihre Partei die Freisetzung von gentechnisch veränderten Organismen zu Forschungszwecken?",
+              "de": "Befürwortet Ihre Partei die Freisetzung von gentechnisch veränderten Organismen zu Forschungszwecken?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "Angesichts der Dynamik der wissenschaftlich-technischen Entwicklung sowie der Regulierungsunterschiede in verschiedenen Weltregionen sprechen wir uns für eine intensivere Befassung mit der Risikoregulierung einer möglichen Freisetzung von gentechnisch veränderten Organismen (GVO) zu Forschungszwecken aus. Insbesondere sollten weniger mit Risiken belastete neue genomische Verfahren anders behandelt werden als GVO. Hier sollte ein neues Gesetz die notwendige Klarheit schaffen und der Forschung den notwendigen Spielraum für die neue Züchtungstechnik geben.",
+                  "de": "Angesichts der Dynamik der wissenschaftlich-technischen Entwicklung sowie der Regulierungsunterschiede in verschiedenen Weltregionen sprechen wir uns für eine intensivere Befassung mit der Risikoregulierung einer möglichen Freisetzung von gentechnisch veränderten Organismen (GVO) zu Forschungszwecken aus. Insbesondere sollten weniger mit Risiken belastete neue genomische Verfahren anders behandelt werden als GVO. Hier sollte ein neues Gesetz die notwendige Klarheit schaffen und der Forschung den notwendigen Spielraum für die neue Züchtungstechnik geben."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Während die Gentechnik im geschlossenen System großen Fortschritt bsp. in der Medizin ermöglicht hat, stehen wir GRÜNE der Freisetzung von gentechnisch veränderten Organismen generell sehr zurückhaltend gegenüber. Freisetzungen sind potentiell irreversibel. Deutschlands (Versuch-)Äcker sind derzeit gentechnikfrei. Bevor eine gentechnisch veränderte Pflanze freigesetzt wird, sollte sie umfangreichen Tests im Labor bzw. Gewächshaus unterzogen werden. Im Falle neuer Freisetzungsanträge sieht das Gentechnikgesetz im Sinne des Vorsorgeprinzips eine ausführliche Vorab-Evaluierung etwaiger Risiken vor. Dieses Vorgehen wollen wir beibehalten. Ebenso ist weiterhin für die Beobachtung möglicher unerwünschter Auswirkungen auf Umwelt und Gesundheit sowie um Transparenz zu schaffen und Koexistenz mit der gentechnikfreien Erzeugung zu ermöglichen, ein öffentlich zugängliches Standortregister notwendig.",
+                  "de": "Während die Gentechnik im geschlossenen System großen Fortschritt bsp. in der Medizin ermöglicht hat, stehen wir GRÜNE der Freisetzung von gentechnisch veränderten Organismen generell sehr zurückhaltend gegenüber. Freisetzungen sind potentiell irreversibel. Deutschlands (Versuch-)Äcker sind derzeit gentechnikfrei. Bevor eine gentechnisch veränderte Pflanze freigesetzt wird, sollte sie umfangreichen Tests im Labor bzw. Gewächshaus unterzogen werden. Im Falle neuer Freisetzungsanträge sieht das Gentechnikgesetz im Sinne des Vorsorgeprinzips eine ausführliche Vorab-Evaluierung etwaiger Risiken vor. Dieses Vorgehen wollen wir beibehalten. Ebenso ist weiterhin für die Beobachtung möglicher unerwünschter Auswirkungen auf Umwelt und Gesundheit sowie um Transparenz zu schaffen und Koexistenz mit der gentechnikfreien Erzeugung zu ermöglichen, ein öffentlich zugängliches Standortregister notwendig."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Mit intelligenter und Ideologie freier Politik können wir Umweltproblemen die Stirn bieten. Moderne Agrartechnologien können die Ernährung von Milliarden Menschen bei gleichzeitiger Verringerung der Umweltbelastung sichern. Neue Züchtungstechniken wie das Genome Editing liefern bereits heute vielversprechende Antworten auf veränderte Umweltbedingungen.\n\nNach dem Erfolg bei der Impfstoff-Entwicklung des Unternehmens BioNTech hat die Fraktion der Freien Demokraten im Deutschen Bundestag ein Aktionsprogramm für den Gentechnologie-Standort Deutschland vorgelegt, in dem es um bessere steuerliche Anreize, Konzepte für Wagniskapital, Gesetzesanpassungen an den jeweiligen Stand der Forschung und eine Stärkung der Akzeptanz für dieses Forschungsfeld geht. Darüber hinaus fordern wir eine grundsätzliche Überarbeitung des EU-Gentechnikrechts, nach der in einem neuen, abgestuften Risikoklassifizierungsverfahren sämtliche Pflanzenzüchtungsverfahren, ausgehend von klassischen Züchtungsverfahren bis hin zu modernen Genome-Editing-Verfahren (z. B. SDN, ODM- Technologien oder Insertion artfremder Gene), zu berücksichtigen sind. Das deutsche Gentechnikrecht wollen wir entsprechend anpassen. Diese Überarbeitung muss die bisherige, auf dem Wissensstand der 1990er Jahre stammende Gesetzgebung ablösen (vgl. [„Chancen neuer Züchtungsmethoden erkennen – Für ein technologieoffenes Gentechnikrecht“ BT-Drs.- 19/10166](https://dserver.bundestag.de/btd/19/101/1910166.pdf)).",
+                  "de": "Mit intelligenter und Ideologie freier Politik können wir Umweltproblemen die Stirn bieten. Moderne Agrartechnologien können die Ernährung von Milliarden Menschen bei gleichzeitiger Verringerung der Umweltbelastung sichern. Neue Züchtungstechniken wie das Genome Editing liefern bereits heute vielversprechende Antworten auf veränderte Umweltbedingungen.\n\nNach dem Erfolg bei der Impfstoff-Entwicklung des Unternehmens BioNTech hat die Fraktion der Freien Demokraten im Deutschen Bundestag ein Aktionsprogramm für den Gentechnologie-Standort Deutschland vorgelegt, in dem es um bessere steuerliche Anreize, Konzepte für Wagniskapital, Gesetzesanpassungen an den jeweiligen Stand der Forschung und eine Stärkung der Akzeptanz für dieses Forschungsfeld geht. Darüber hinaus fordern wir eine grundsätzliche Überarbeitung des EU-Gentechnikrechts, nach der in einem neuen, abgestuften Risikoklassifizierungsverfahren sämtliche Pflanzenzüchtungsverfahren, ausgehend von klassischen Züchtungsverfahren bis hin zu modernen Genome-Editing-Verfahren (z. B. SDN, ODM- Technologien oder Insertion artfremder Gene), zu berücksichtigen sind. Das deutsche Gentechnikrecht wollen wir entsprechend anpassen. Diese Überarbeitung muss die bisherige, auf dem Wissensstand der 1990er Jahre stammende Gesetzgebung ablösen (vgl. [„Chancen neuer Züchtungsmethoden erkennen – Für ein technologieoffenes Gentechnikrecht“ BT-Drs.- 19/10166](https://dserver.bundestag.de/btd/19/101/1910166.pdf))."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "Nein, solange nicht eine an Sicherheit grenzenden Wahrscheinlichkeit attestiert werden kann, die eine unvorhergesehene Verteilung oder Einflussnahme auf andere Ökosysteme ausschließt. Der Fokus sollte auf bodenschonender, vielfältiger und regional orientierter Ernährungsproduktion liegen.",
+                  "de": "Nein, solange nicht eine an Sicherheit grenzenden Wahrscheinlichkeit attestiert werden kann, die eine unvorhergesehene Verteilung oder Einflussnahme auf andere Ökosysteme ausschließt. Der Fokus sollte auf bodenschonender, vielfältiger und regional orientierter Ernährungsproduktion liegen."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Gentechnisch veränderte Organismen bieten viele Möglichkeiten, um dringenden gesellschaftlichen Problemen, wie dem Klimawandel und der Ernährung der Weltbevölkerungen, zu begegnen. Sowohl bei der Entwicklung, als auch für die Bewertung modifizierter Organismen, sind Freisetzungen in die Umwelt notwendig. Nur so lassen sich Forschungsergebnisse unter realen Bedingungen gewinnen. Da Freisetzungen von gentechnisch veränderten Organismen in ein öffentliches Register eingetragen werden müssen, kam es in der Vergangenheit immer wieder zu Zerstörungen der Versuchsfelder, weshalb Freisetzungen zu Forschungszwecken praktisch nicht mehr stattfinden können. Wir fordern zum Schutz dieser Forschungsvorhaben eine Anonymisierung der Freisetzungsvorhaben.",
+                  "de": "Gentechnisch veränderte Organismen bieten viele Möglichkeiten, um dringenden gesellschaftlichen Problemen, wie dem Klimawandel und der Ernährung der Weltbevölkerungen, zu begegnen. Sowohl bei der Entwicklung, als auch für die Bewertung modifizierter Organismen, sind Freisetzungen in die Umwelt notwendig. Nur so lassen sich Forschungsergebnisse unter realen Bedingungen gewinnen. Da Freisetzungen von gentechnisch veränderten Organismen in ein öffentliches Register eingetragen werden müssen, kam es in der Vergangenheit immer wieder zu Zerstörungen der Versuchsfelder, weshalb Freisetzungen zu Forschungszwecken praktisch nicht mehr stattfinden können. Wir fordern zum Schutz dieser Forschungsvorhaben eine Anonymisierung der Freisetzungsvorhaben."
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Bildung",
+              "de": "Bildung"
+            },
+            "question": {
+              "en": "Künstliche Intelligenz,  Quanten- und Batterietechnologien werden bereits im Rahmen des MINT Aktionsfahrplans des BMBFs gefördert. Inwieweit wollen Sie biotechnologische und synthetisch biologische Bildungsprojekte (z.B. im Rahmen solcher Programme des BMBFs) in Zukunft einbringen und fördern?",
+              "de": "Künstliche Intelligenz,  Quanten- und Batterietechnologien werden bereits im Rahmen des MINT Aktionsfahrplans des BMBFs gefördert. Inwieweit wollen Sie biotechnologische und synthetisch biologische Bildungsprojekte (z.B. im Rahmen solcher Programme des BMBFs) in Zukunft einbringen und fördern?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "CDU und CSU sprechen sich dafür aus, die Bio-IT als multidisziplinäres Querschnittsthema in der Innovationsförderung zu verankern. Dazu sollte die „Agenda von der Biologie zur Innovation“ klarer und umfassender in Richtung Bio-IT definiert und als eigenständige Strategie umgesetzt werden. Aufgrund ihrer hohen gesellschaftlichen und ökonomischen Relevanz sollten Bio-IT-Innovationen zu einem Kernbestandteil einer weiterentwickelten Hightech-Strategie werden.",
+                  "de": "CDU und CSU sprechen sich dafür aus, die Bio-IT als multidisziplinäres Querschnittsthema in der Innovationsförderung zu verankern. Dazu sollte die „Agenda von der Biologie zur Innovation“ klarer und umfassender in Richtung Bio-IT definiert und als eigenständige Strategie umgesetzt werden. Aufgrund ihrer hohen gesellschaftlichen und ökonomischen Relevanz sollten Bio-IT-Innovationen zu einem Kernbestandteil einer weiterentwickelten Hightech-Strategie werden."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Wir GRÜNE unterstützen MINT-Bildung auf allen Ebenen und möchten dabei insbesondere auch unter dem Aspekt der Geschlechtergerechtigkeit überkommene Rollenstereotype abbauen und mehr Frauen für mathematisch-technische Berufe begeistern. Bildungsprojekte aus dem Bereich Biotechnologie können dabei eine wichtige Rolle spielen und sollten auch im Kontext einer Gesamtstrategie für eine Bildung für nachhaltige Entwicklung insbesondere dort gestärkt werden, wo sie innovative Ansätze für einen nachhaltigen Ressourceneinsatz voranbringen. Gemeinsam mit den Ländern wollen wir sowohl MINT-Bildung als auch Bildung für Nachhaltige Entwicklung flächendeckend stärken. Dies kann grundsätzlich sowohl im Rahmen von Bundes- und Länderprogrammen als auch im Kontext des schulischen Unterrichts erfolgen.",
+                  "de": "Wir GRÜNE unterstützen MINT-Bildung auf allen Ebenen und möchten dabei insbesondere auch unter dem Aspekt der Geschlechtergerechtigkeit überkommene Rollenstereotype abbauen und mehr Frauen für mathematisch-technische Berufe begeistern. Bildungsprojekte aus dem Bereich Biotechnologie können dabei eine wichtige Rolle spielen und sollten auch im Kontext einer Gesamtstrategie für eine Bildung für nachhaltige Entwicklung insbesondere dort gestärkt werden, wo sie innovative Ansätze für einen nachhaltigen Ressourceneinsatz voranbringen. Gemeinsam mit den Ländern wollen wir sowohl MINT-Bildung als auch Bildung für Nachhaltige Entwicklung flächendeckend stärken. Dies kann grundsätzlich sowohl im Rahmen von Bundes- und Länderprogrammen als auch im Kontext des schulischen Unterrichts erfolgen."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Moderne Hochschulen und beste Forschungsbedingungen sind die Grundlage für Innovation und Fortschritt in unserem Land und weltweit. Sie öffnen neue Chancen für unsere Gesellschaft und für die Bekämpfung globaler Herausforderungen. Wir wollen für eine moderne Forschungspolitik sorgen, die Chancen in neuen Technologien sieht und mit Gefahren verantwortungsvoll umgeht.\n\nDamit aus jungen Forschern aufgeweckte Erwachsene werden, die etwa in Ingenieursberufen biotechnologische Innovationen aktiv mitgestalten, fordern wir eine MINT-Offensive. Kinder müssen eine frühzeitige MINT-Bildung erhalten. Daher fordern wir verpflichtende, qualitativ hochwertige und bundesweite Qualitäts- und Bildungsstandards in der frühkindlichen MINT-Bildung. Pädagoginnen und Pädagogen müssen für experimentelles und forschendes Lernen in Kitas ausgebildet werden. Mit modernen Makerspaces in Schulen ermöglichen wir allen Jugendlichen bessere Zukunftschancen. Auch fordern wir ein gezieltes Maßnahmenpaket für die Förderung von Mädchen und Frauen im MINT-Bereich.\n\nUm die Stärke Deutschlands in den für die Biotechnologie zunehmend wichtiger werdenden Technikwissenschaften auszuspielen und mit lebenswissenschaftlichen und IT-relevanten Kompetenzen zu verknüpfen, wollen wir Ausbildungs-und Studienangebote an die neuen biotechnologischen Forschungs-und Wirtschaftsfelder anpassen. Hierzu hat die Fraktion der Freien Demokraten im Deutschen Bundestag eine Initiative eingebracht (vgl. [„Aus BioNTech-Erfolg lernen – Aktionsprogramm für den Gentechnik-Standort Deutschland vorlegen“ BT-Drs.- 19/24365](https://dserver.bundestag.de/btd/19/243/1924365.pdf)).",
+                  "de": "Moderne Hochschulen und beste Forschungsbedingungen sind die Grundlage für Innovation und Fortschritt in unserem Land und weltweit. Sie öffnen neue Chancen für unsere Gesellschaft und für die Bekämpfung globaler Herausforderungen. Wir wollen für eine moderne Forschungspolitik sorgen, die Chancen in neuen Technologien sieht und mit Gefahren verantwortungsvoll umgeht.\n\nDamit aus jungen Forschern aufgeweckte Erwachsene werden, die etwa in Ingenieursberufen biotechnologische Innovationen aktiv mitgestalten, fordern wir eine MINT-Offensive. Kinder müssen eine frühzeitige MINT-Bildung erhalten. Daher fordern wir verpflichtende, qualitativ hochwertige und bundesweite Qualitäts- und Bildungsstandards in der frühkindlichen MINT-Bildung. Pädagoginnen und Pädagogen müssen für experimentelles und forschendes Lernen in Kitas ausgebildet werden. Mit modernen Makerspaces in Schulen ermöglichen wir allen Jugendlichen bessere Zukunftschancen. Auch fordern wir ein gezieltes Maßnahmenpaket für die Förderung von Mädchen und Frauen im MINT-Bereich.\n\nUm die Stärke Deutschlands in den für die Biotechnologie zunehmend wichtiger werdenden Technikwissenschaften auszuspielen und mit lebenswissenschaftlichen und IT-relevanten Kompetenzen zu verknüpfen, wollen wir Ausbildungs-und Studienangebote an die neuen biotechnologischen Forschungs-und Wirtschaftsfelder anpassen. Hierzu hat die Fraktion der Freien Demokraten im Deutschen Bundestag eine Initiative eingebracht (vgl. [„Aus BioNTech-Erfolg lernen – Aktionsprogramm für den Gentechnik-Standort Deutschland vorlegen“ BT-Drs.- 19/24365](https://dserver.bundestag.de/btd/19/243/1924365.pdf))."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "DIE LINKE will in der kommenden Legislaturperiode auch die Zukunft der Biotechnologien und synthetischen Biologie fördern. Für uns ist es von zentraler Bedeutung, dass Forschungsförderung am Gemeinwohl ausgerichtet ist. Biotechnologische Innovationen und synthetische Biologie bieten ein enormes Potenzial für unsere Gesellschaft, das durch zielgerichtete Förderung entfaltet werden sollte. Für DIE LINKE ist es zudem wichtig, dass bereits früh die bioethischen Fragestellungen in Förderprojekten mitbedacht werden. Wir wollen dazu die organisierte Zivilgesellschaft als Förderpartner mehr in Forschungsprojekte miteinbeziehen und Öffentlichkeit für Fragen mit gesellschaftlicher Relevanz herstellen, damit Entscheidungen nicht allein aufgrund wirtschaftlicher Nützlichkeitserwägungen getroffen werden. Für DIE LINKE gilt es allerdings nicht nur, die projektebezogene und damit oft anwendungsorientierte Forschung zu stärken, sondern auch die Grundlagenforschung auszubauen. Deswegen wollen wir den seit einigen Jahrzehnten begonnenen Trend der Ausweitung von Drittmittel- und Auftragsforschung zu Ungunsten der Grundfinanzierung von Hochschulen und Wissenschaftseinrichtungen umkehren. Wissenschaft sollte dank auskömmlicher Grundfinanzierung interessengeleitet stattfinden können und nicht auf Drittmittel angewiesen sein.",
+                  "de": "DIE LINKE will in der kommenden Legislaturperiode auch die Zukunft der Biotechnologien und synthetischen Biologie fördern. Für uns ist es von zentraler Bedeutung, dass Forschungsförderung am Gemeinwohl ausgerichtet ist. Biotechnologische Innovationen und synthetische Biologie bieten ein enormes Potenzial für unsere Gesellschaft, das durch zielgerichtete Förderung entfaltet werden sollte. Für DIE LINKE ist es zudem wichtig, dass bereits früh die bioethischen Fragestellungen in Förderprojekten mitbedacht werden. Wir wollen dazu die organisierte Zivilgesellschaft als Förderpartner mehr in Forschungsprojekte miteinbeziehen und Öffentlichkeit für Fragen mit gesellschaftlicher Relevanz herstellen, damit Entscheidungen nicht allein aufgrund wirtschaftlicher Nützlichkeitserwägungen getroffen werden. Für DIE LINKE gilt es allerdings nicht nur, die projektebezogene und damit oft anwendungsorientierte Forschung zu stärken, sondern auch die Grundlagenforschung auszubauen. Deswegen wollen wir den seit einigen Jahrzehnten begonnenen Trend der Ausweitung von Drittmittel- und Auftragsforschung zu Ungunsten der Grundfinanzierung von Hochschulen und Wissenschaftseinrichtungen umkehren. Wissenschaft sollte dank auskömmlicher Grundfinanzierung interessengeleitet stattfinden können und nicht auf Drittmittel angewiesen sein."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Ein wichtiger Schlüssel für die Vermittlung von Bildung im Bereich „Synthetische Biologie“ liegt im interdisziplinären Lernen. Der Forschungsbereich bringt Wissen und Technologie aus den Bereichen Biotechnologie, Molekularbiologie, Biochemie, Medizin und Informationstechnik zusammen. Diese Schnittstellen müssen bereits im interdisziplinären Lehren und Lernen adressiert werden. Vor allem in der Schulausbildung, in der Wissen nach wie vor stark kategorisiert vermittelt wird, kann der Grundstein für Forschungsinteresse und zum Verständnis für wissenschaftliches Arbeiten gelegt werden. Hierfür sollte die Kooperation zwischen Schulen und Universitäten verbessert werden und fächerübergreifende Projektwochen und Praktika in diesen Bereichen gefördert werden.",
+                  "de": "Ein wichtiger Schlüssel für die Vermittlung von Bildung im Bereich „Synthetische Biologie“ liegt im interdisziplinären Lernen. Der Forschungsbereich bringt Wissen und Technologie aus den Bereichen Biotechnologie, Molekularbiologie, Biochemie, Medizin und Informationstechnik zusammen. Diese Schnittstellen müssen bereits im interdisziplinären Lehren und Lernen adressiert werden. Vor allem in der Schulausbildung, in der Wissen nach wie vor stark kategorisiert vermittelt wird, kann der Grundstein für Forschungsinteresse und zum Verständnis für wissenschaftliches Arbeiten gelegt werden. Hierfür sollte die Kooperation zwischen Schulen und Universitäten verbessert werden und fächerübergreifende Projektwochen und Praktika in diesen Bereichen gefördert werden."
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Startup Förderung",
+              "de": "Startup Förderung"
+            },
+            "question": {
+              "en": "Startups im Bereich der Synthetischen Biologie sind mit großem technologischem Risiko verbunden und benötigen lange Investitionen durch Risikokapital. Wie wollen Sie die Unternehmensgründung von Firmen mit hohem technologischem Risiko fördern?",
+              "de": "Startups im Bereich der Synthetischen Biologie sind mit großem technologischem Risiko verbunden und benötigen lange Investitionen durch Risikokapital. Wie wollen Sie die Unternehmensgründung von Firmen mit hohem technologischem Risiko fördern?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "Damit Firmen mit hohem technologischem Risiko leichter Risikokapital erhalten können, werden CDU und CSU die steuerlichen und administrativen Hürden für die Niederlassung großer Venture Capital Fonds in Deutschland abbauen. Gleichzeitig wollen wir die Anlagebedingungen für Versicherungsunternehmen und Pensionsfonds so verändern, dass sie sich stärker in Wagniskapital- und Beteiligungsfinanzierung engagieren können.Unser Ziel ist, dass Beteiligungen an Startups erst dann besteuert werden, wenn aus den Beteiligungen Gewinne erzielt oder die Anteile veräußert werden. Wir wollen auch die Praktikabilität der Übertragung von Anteilen an Mitarbeiterinnen und Mitarbeiter deutlich verbessern. Dafür wollen wir eine eigene Anteilsklasse schaffen. Für die Weltspitze braucht es kluge und innovative Köpfe aus dem In- und Ausland. Die Beteiligung am Unternehmen ist in vielen Startups ein wichtiger Teil der Mitarbeiterbindung.  \nDarüber hinaus setzen wir uns dafür ein, dass die Europäische Union die Rahmenbedingungen für den Digitalen Binnenmarkt weiter verbessert und Netzwerke schafft, um jungen Unternehmen die Skalierung ihrer Geschäftsmodelle zu erleichtern.",
+                  "de": "Damit Firmen mit hohem technologischem Risiko leichter Risikokapital erhalten können, werden CDU und CSU die steuerlichen und administrativen Hürden für die Niederlassung großer Venture Capital Fonds in Deutschland abbauen. Gleichzeitig wollen wir die Anlagebedingungen für Versicherungsunternehmen und Pensionsfonds so verändern, dass sie sich stärker in Wagniskapital- und Beteiligungsfinanzierung engagieren können.Unser Ziel ist, dass Beteiligungen an Startups erst dann besteuert werden, wenn aus den Beteiligungen Gewinne erzielt oder die Anteile veräußert werden. Wir wollen auch die Praktikabilität der Übertragung von Anteilen an Mitarbeiterinnen und Mitarbeiter deutlich verbessern. Dafür wollen wir eine eigene Anteilsklasse schaffen. Für die Weltspitze braucht es kluge und innovative Köpfe aus dem In- und Ausland. Die Beteiligung am Unternehmen ist in vielen Startups ein wichtiger Teil der Mitarbeiterbindung.  \nDarüber hinaus setzen wir uns dafür ein, dass die Europäische Union die Rahmenbedingungen für den Digitalen Binnenmarkt weiter verbessert und Netzwerke schafft, um jungen Unternehmen die Skalierung ihrer Geschäftsmodelle zu erleichtern."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Fördermöglichkeiten und Netzwerke für Start-ups und junge Unternehmen auf nationaler und europäischer Ebene können den Unterschied zwischen einer guten Idee auf dem Flipchart und einem weltweit erfolgreichen Unternehmen ausmachen. Ein staatlicher Wagniskapitalfonds kann helfen, diesen Gründer\\*innen dauerhaft eine Heimat zu geben. Wir GRÜNE fordern, noch mehr und noch schneller zu investieren. Dieser Zukunftsfonds soll ein Vielfaches an privaten Geldern hebeln. Gleichzeitig sollte auch ein funktionierender Sekundärmarkt für Direktinvestitionen und Anteile an Wagniskapitalfonds aufgebaut werden, etwa durch eine Co-Investing-Plattform. Wir wollen auch Ausgründungen in der Wissenschaft besser fördern. Damit mehr Zeit für das Eigentliche bleibt, befreien wir Gründungen in den ersten zwei Jahren weitgehend von Melde- und Berichtspflichten und bieten Information, Beratung und Anmeldung aus einer Hand an (One-Stop-Shop).",
+                  "de": "Fördermöglichkeiten und Netzwerke für Start-ups und junge Unternehmen auf nationaler und europäischer Ebene können den Unterschied zwischen einer guten Idee auf dem Flipchart und einem weltweit erfolgreichen Unternehmen ausmachen. Ein staatlicher Wagniskapitalfonds kann helfen, diesen Gründer\\*innen dauerhaft eine Heimat zu geben. Wir GRÜNE fordern, noch mehr und noch schneller zu investieren. Dieser Zukunftsfonds soll ein Vielfaches an privaten Geldern hebeln. Gleichzeitig sollte auch ein funktionierender Sekundärmarkt für Direktinvestitionen und Anteile an Wagniskapitalfonds aufgebaut werden, etwa durch eine Co-Investing-Plattform. Wir wollen auch Ausgründungen in der Wissenschaft besser fördern. Damit mehr Zeit für das Eigentliche bleibt, befreien wir Gründungen in den ersten zwei Jahren weitgehend von Melde- und Berichtspflichten und bieten Information, Beratung und Anmeldung aus einer Hand an (One-Stop-Shop)."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Wir Freie Demokraten wollen Forschung und Entwicklung steuerlich stärker fördern. Deutschland kann nur dann dauerhaft Wohlstand und soziale Sicherheit gewährleisten, wenn die Unternehmen innovative Produkte und Dienstleistungen entwickeln. Das Steuerrecht muss dazu einen Beitrag leisten, indem es die Rahmenbedingungen für die Bereitstellung von Wagniskapital verbessert. Dadurch schaffen wir bessere Bedingungen für Start-ups und geben Innovationen eine Chance. Gerade die Coronakrise hat gezeigt, dass der stete Wandel der Wirtschaft neue Ideen und Wege erfordert. So muss Deutschland bei der Digitalisierung aufholen. Deshalb brauchen wir ein Steuerrecht, das innovative Unternehmen unterstützt.\n\nDarüber hinaus wollen wir den Zukunftsfonds (Dachfonds) zur Start-up-Finanzierung deutlich ausbauen. Anstatt nur mehr staatliche Mittel bereitzustellen, wollen wir für privates Kapital die Investition in Wagniskapital attraktiver gestalten. Der Dachfonds baut eine Brücke, um die derzeitigen Hindernisse, wie zu hohe Eigenkapitalanforderungen oder zu kleine Investitionssummen, zu überwinden. Der Dachfonds steht institutionellen Investorinnen und Investoren, „Family Offices“ und erfahrenen Privatanlegerinnen und Privatanlegern offen. Er sammelt Geld ein und investiert es hauptsächlich in deutsche Venture-Capital-Fonds. Zugleich profitieren die Bürgerinnen und Bürger über ihre Altersvorsorge von den hiesigen Gründungserfolgen.",
+                  "de": "Wir Freie Demokraten wollen Forschung und Entwicklung steuerlich stärker fördern. Deutschland kann nur dann dauerhaft Wohlstand und soziale Sicherheit gewährleisten, wenn die Unternehmen innovative Produkte und Dienstleistungen entwickeln. Das Steuerrecht muss dazu einen Beitrag leisten, indem es die Rahmenbedingungen für die Bereitstellung von Wagniskapital verbessert. Dadurch schaffen wir bessere Bedingungen für Start-ups und geben Innovationen eine Chance. Gerade die Coronakrise hat gezeigt, dass der stete Wandel der Wirtschaft neue Ideen und Wege erfordert. So muss Deutschland bei der Digitalisierung aufholen. Deshalb brauchen wir ein Steuerrecht, das innovative Unternehmen unterstützt.\n\nDarüber hinaus wollen wir den Zukunftsfonds (Dachfonds) zur Start-up-Finanzierung deutlich ausbauen. Anstatt nur mehr staatliche Mittel bereitzustellen, wollen wir für privates Kapital die Investition in Wagniskapital attraktiver gestalten. Der Dachfonds baut eine Brücke, um die derzeitigen Hindernisse, wie zu hohe Eigenkapitalanforderungen oder zu kleine Investitionssummen, zu überwinden. Der Dachfonds steht institutionellen Investorinnen und Investoren, „Family Offices“ und erfahrenen Privatanlegerinnen und Privatanlegern offen. Er sammelt Geld ein und investiert es hauptsächlich in deutsche Venture-Capital-Fonds. Zugleich profitieren die Bürgerinnen und Bürger über ihre Altersvorsorge von den hiesigen Gründungserfolgen."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "DIE LINKE setzt auf öffentliche Förderung, wie das technologie- und branchenoffene ZIM-Förderprogramm und macht sich für eine Weiterentwicklung stark. Falsch ist aus unserer Sicht, dass die öffentliche FuE-Förderung zu sehr auf den Bedarf der exportorientierten Großunternehmen ausgerichtet ist. Wir fordern eine deutlich stärkere KMU-Orientierung. Außerdem sollten Programme öffentlicher Förderbanken wie der KfW sich stärker den marktnahen Innovationsstufen zuwenden. Wagniskapitalmodelle erachten wir als wenig zielführend. Hier besteht die Tendenz, dass Risiken über staatliche Investments vergemeinschaftet und Gewinne privatisiert werden, z.B. über die Gebührenstruktur und ungleiche Verteilung. Wenn überhaupt, dann kommen nur sehr bestimmte Innovationen für Wagniskapital in Frage. Hier sind Vorkehrungen für die breite Verteilung von Gewinnen zu schaffen, aber auch Anreize für längerfristige Beteiligungen, damit die Innovation erfolgreich umgesetzt werden kann.",
+                  "de": "DIE LINKE setzt auf öffentliche Förderung, wie das technologie- und branchenoffene ZIM-Förderprogramm und macht sich für eine Weiterentwicklung stark. Falsch ist aus unserer Sicht, dass die öffentliche FuE-Förderung zu sehr auf den Bedarf der exportorientierten Großunternehmen ausgerichtet ist. Wir fordern eine deutlich stärkere KMU-Orientierung. Außerdem sollten Programme öffentlicher Förderbanken wie der KfW sich stärker den marktnahen Innovationsstufen zuwenden. Wagniskapitalmodelle erachten wir als wenig zielführend. Hier besteht die Tendenz, dass Risiken über staatliche Investments vergemeinschaftet und Gewinne privatisiert werden, z.B. über die Gebührenstruktur und ungleiche Verteilung. Wenn überhaupt, dann kommen nur sehr bestimmte Innovationen für Wagniskapital in Frage. Hier sind Vorkehrungen für die breite Verteilung von Gewinnen zu schaffen, aber auch Anreize für längerfristige Beteiligungen, damit die Innovation erfolgreich umgesetzt werden kann."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Gründer, Unternehmer und Start-ups spielen eine wichtige Rolle in einer erfolgreichen Gesellschaft. Sie beleben die Wirtschaft mit neuen Ideen und Produkten, fordern etablierte Strukturen und Konzerne heraus, schaffen neue Märkte und Arbeitsplätze. Mit Intelligenz, Kreativität, Ehrgeiz und Mut tragen sie zum Wohlstand der Gesellschaft bei.\n\nWir wollen innovatives Unternehmertum unterstützen. Das erreichen wir durch finanzielle Förderung, Erleichterung von Investitionen, Reduzierung von Bürokratie und soziale Absicherung mittels eines universellen Grundeinkommens. Zudem wollen wir umfangreich in Bildung und Forschung investieren sowie die notwendige Infrastruktur bereitstellen.\n\nDeutschland soll das Land der Innovationen und Technologien, das Land der Pioniere und der Erfinder, das Land des Wissens und des Fortschritts sein.\n\nEine spezielle Förderung von Unternehmensgründungen mit hohem technologischen Risiko fordern wir jedoch nicht. Alle innovativen Start-ups sollen gleichermaßen Chancen auf Unterstützung erhalten. Zudem hat es sich gezeigt, dass private Geldgeber durchaus bereit sind, viel Kapital in diese Art von Unternehmen zu investieren. Wichtig ist, dass den kreativen Gründern keine Steine in den Weg gelegt werden oder etwa das Forschungsfeld selbst zu strikt reguliert wird.",
+                  "de": "Gründer, Unternehmer und Start-ups spielen eine wichtige Rolle in einer erfolgreichen Gesellschaft. Sie beleben die Wirtschaft mit neuen Ideen und Produkten, fordern etablierte Strukturen und Konzerne heraus, schaffen neue Märkte und Arbeitsplätze. Mit Intelligenz, Kreativität, Ehrgeiz und Mut tragen sie zum Wohlstand der Gesellschaft bei.\n\nWir wollen innovatives Unternehmertum unterstützen. Das erreichen wir durch finanzielle Förderung, Erleichterung von Investitionen, Reduzierung von Bürokratie und soziale Absicherung mittels eines universellen Grundeinkommens. Zudem wollen wir umfangreich in Bildung und Forschung investieren sowie die notwendige Infrastruktur bereitstellen.\n\nDeutschland soll das Land der Innovationen und Technologien, das Land der Pioniere und der Erfinder, das Land des Wissens und des Fortschritts sein.\n\nEine spezielle Förderung von Unternehmensgründungen mit hohem technologischen Risiko fordern wir jedoch nicht. Alle innovativen Start-ups sollen gleichermaßen Chancen auf Unterstützung erhalten. Zudem hat es sich gezeigt, dass private Geldgeber durchaus bereit sind, viel Kapital in diese Art von Unternehmen zu investieren. Wichtig ist, dass den kreativen Gründern keine Steine in den Weg gelegt werden oder etwa das Forschungsfeld selbst zu strikt reguliert wird."
+                }
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Nachwuchsförderung",
+              "de": "Nachwuchsförderung"
+            },
+            "question": {
+              "en": "Inwieweit wollen Sie den Forschungsstandort Deutschland im Bereich Biotechnologie und Synthetischer Biologie für Spitzenforscher attraktiver gestalten?",
+              "de": "Inwieweit wollen Sie den Forschungsstandort Deutschland im Bereich Biotechnologie und Synthetischer Biologie für Spitzenforscher attraktiver gestalten?"
+            },
+            "answers": [
+              {
+                "party": "CDU/CSU",
+                "answer": {
+                  "en": "CDU und CSU werden die Programme zur gezielten Ansprache und Gewinnung von herausragenden internationalen Wissenschaftlerinnen und Wissenschaftlern weiter ausbauen. Wir unterstützen den Vorschlag auf europäischer Ebene, ein neues Tech-Visums- Programm für hochqualifizierte Fachkräfte aufzusetzen, um die besten Köpfe der Welt einfacher nach Europa zu holen.  \nInternationalen Wissenschaftlerinnen und Wissenschaftlern wollen wir insbesondere nach der Promotion bessere Karriere- und Bleibeperspektiven in Deutschland bieten. Dazu müssen wir auch den Mut haben, bestehende Strukturen zu ändern und mehr Flexibilität zu ermöglichen als bisher. Herausragende Spitzenwissenschaftler und Innovationsträger wollen wir in unserem Land mit attraktiven Bedingungen halten. Exzellente Forscherinnen und Forscher müssen über Senior Research-Programme die Möglichkeit haben – unabhängig von Ruhestandsgrenzen – ihr Potenzial in Deutschland weiter zur Geltung zu bringen.",
+                  "de": "CDU und CSU werden die Programme zur gezielten Ansprache und Gewinnung von herausragenden internationalen Wissenschaftlerinnen und Wissenschaftlern weiter ausbauen. Wir unterstützen den Vorschlag auf europäischer Ebene, ein neues Tech-Visums- Programm für hochqualifizierte Fachkräfte aufzusetzen, um die besten Köpfe der Welt einfacher nach Europa zu holen.  \nInternationalen Wissenschaftlerinnen und Wissenschaftlern wollen wir insbesondere nach der Promotion bessere Karriere- und Bleibeperspektiven in Deutschland bieten. Dazu müssen wir auch den Mut haben, bestehende Strukturen zu ändern und mehr Flexibilität zu ermöglichen als bisher. Herausragende Spitzenwissenschaftler und Innovationsträger wollen wir in unserem Land mit attraktiven Bedingungen halten. Exzellente Forscherinnen und Forscher müssen über Senior Research-Programme die Möglichkeit haben – unabhängig von Ruhestandsgrenzen – ihr Potenzial in Deutschland weiter zur Geltung zu bringen."
+                }
+              },
+              {
+                "party": "SPD",
+                "answer": {
+                  "en": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor.",
+                  "de": "Zur Zeit liegt uns noch keine Antwort dieser Partei vor."
+                }
+              },
+              {
+                "party": "Die Grünen",
+                "answer": {
+                  "en": "Wir GRÜNE starten in der nächsten Legislaturperiode eine Investitionsoffensive – auch in Spitzenforschung zur modernsten Biotechnologie. Den Hightech-Standort Deutschland auszubauen, heißt auch, die dringend benötigten Talente anzuziehen. In der Forschung bedeutet das, für Spitzenwissenschaftler\\*innen auch Spitzengehälter zu zahlen. Außerdem wollen wir die Arbeitsbedingungen in der Wissenschaft insgesamt verbessern, indem wir mehr unbefristete Stellen schaffen und alternative Berufswege zur Professur einführen. Attraktiv sind auch europäische Forschungsnetzwerke wie das European Molecular Biology Laboratory (EMBL). Diese sollen in großer institutioneller und finanzieller Freiheit und Flexibilität zu globalen Innovationsleuchttürmen auf ihrem Gebiet werden und weltweit die besten Talente anziehen. Die Standorte sind dabei in einem wettbewerblichen Verfahren nach wissenschaftlichen Kriterien auszuwählen.",
+                  "de": "Wir GRÜNE starten in der nächsten Legislaturperiode eine Investitionsoffensive – auch in Spitzenforschung zur modernsten Biotechnologie. Den Hightech-Standort Deutschland auszubauen, heißt auch, die dringend benötigten Talente anzuziehen. In der Forschung bedeutet das, für Spitzenwissenschaftler\\*innen auch Spitzengehälter zu zahlen. Außerdem wollen wir die Arbeitsbedingungen in der Wissenschaft insgesamt verbessern, indem wir mehr unbefristete Stellen schaffen und alternative Berufswege zur Professur einführen. Attraktiv sind auch europäische Forschungsnetzwerke wie das European Molecular Biology Laboratory (EMBL). Diese sollen in großer institutioneller und finanzieller Freiheit und Flexibilität zu globalen Innovationsleuchttürmen auf ihrem Gebiet werden und weltweit die besten Talente anziehen. Die Standorte sind dabei in einem wettbewerblichen Verfahren nach wissenschaftlichen Kriterien auszuwählen."
+                }
+              },
+              {
+                "party": "FDP",
+                "answer": {
+                  "en": "Nach dem Erfolg bei der Impfstoff-Entwicklung des Unternehmens BioNTech hat die Fraktion der Freien Demokraten im Deutschen Bundestag ein Aktionsprogramm für den Gentechnologie-Standort Deutschland vorgelegt, in dem es um bessere steuerliche Anreize, Konzepte für Wagniskapital, Gesetzesanpassungen an den jeweiligen Stand der Forschung und eine Stärkung der Akzeptanz für dieses Forschungsfeld geht (vgl. [„Aus BioNTech-Erfolg lernen – Aktionsprogramm für den Gentechnik-Standort Deutschland vorlegen“ BT-Drs.-19/24365](https://www.fdpbt.de/sites/default/files/2020-11/1924365.pdf)).\n\nGerade in einer Krise sehen wir, wie exzellente Forschung Menschenleben retten kann. Zuletzt haben große Firmen Forschungsbereiche nach Asien und Nordamerika verlegt. In der Folge hat Deutschland seine Biotech-Kompetenz stark eingebüßt. Deswegen brauchen wir eine ehrliche Stärken-Schwächen-Analyse zu Deutschlands Biotech-Forschung, eine massive Förderung in den strategisch wichtigen Bereichen sowie einen Dachfonds für Biotech-Ausgründungen in der universitären und außeruniversitären Forschung. Ebenso muss eine Zusammenarbeit von Pharmafirmen und Biotech-Gründungen mit öffentlichen Forschungseinrichtungen und Universitäten stärker gefördert werden. Dabei sollte es um handfeste Gründerförderung gehen, nicht nur politische Forschungskultur. Vor allem Wagniskapital ist wichtig, damit Biotech-Gründer keine Bogen um Deutschland machen oder gar das Land verlassen.\n\nZudem wollen wir Freie Demokraten eine Nationale Agentur für wissenschaftliches Talent. Sie soll als subsidiär genutzte Serviceagentur sowohl auf aktuelle Trends in der Wissenschaft achten als auch Hochschulen mit modernsten Methoden der Personalrekrutierung bei der Gewinnung der klügsten Köpfe unterstützen. Denn der Innovationsstandort Deutschland steht in einem scharfen internationalen Wettbewerb – beispielsweise auf dem Feld der künstlichen Intelligenz. Wir wollen Deutschland für die Besten in Wissenschaft und Forschung attraktiv machen.",
+                  "de": "Nach dem Erfolg bei der Impfstoff-Entwicklung des Unternehmens BioNTech hat die Fraktion der Freien Demokraten im Deutschen Bundestag ein Aktionsprogramm für den Gentechnologie-Standort Deutschland vorgelegt, in dem es um bessere steuerliche Anreize, Konzepte für Wagniskapital, Gesetzesanpassungen an den jeweiligen Stand der Forschung und eine Stärkung der Akzeptanz für dieses Forschungsfeld geht (vgl. [„Aus BioNTech-Erfolg lernen – Aktionsprogramm für den Gentechnik-Standort Deutschland vorlegen“ BT-Drs.-19/24365](https://www.fdpbt.de/sites/default/files/2020-11/1924365.pdf)).\n\nGerade in einer Krise sehen wir, wie exzellente Forschung Menschenleben retten kann. Zuletzt haben große Firmen Forschungsbereiche nach Asien und Nordamerika verlegt. In der Folge hat Deutschland seine Biotech-Kompetenz stark eingebüßt. Deswegen brauchen wir eine ehrliche Stärken-Schwächen-Analyse zu Deutschlands Biotech-Forschung, eine massive Förderung in den strategisch wichtigen Bereichen sowie einen Dachfonds für Biotech-Ausgründungen in der universitären und außeruniversitären Forschung. Ebenso muss eine Zusammenarbeit von Pharmafirmen und Biotech-Gründungen mit öffentlichen Forschungseinrichtungen und Universitäten stärker gefördert werden. Dabei sollte es um handfeste Gründerförderung gehen, nicht nur politische Forschungskultur. Vor allem Wagniskapital ist wichtig, damit Biotech-Gründer keine Bogen um Deutschland machen oder gar das Land verlassen.\n\nZudem wollen wir Freie Demokraten eine Nationale Agentur für wissenschaftliches Talent. Sie soll als subsidiär genutzte Serviceagentur sowohl auf aktuelle Trends in der Wissenschaft achten als auch Hochschulen mit modernsten Methoden der Personalrekrutierung bei der Gewinnung der klügsten Köpfe unterstützen. Denn der Innovationsstandort Deutschland steht in einem scharfen internationalen Wettbewerb – beispielsweise auf dem Feld der künstlichen Intelligenz. Wir wollen Deutschland für die Besten in Wissenschaft und Forschung attraktiv machen."
+                }
+              },
+              {
+                "party": "Die Linke",
+                "answer": {
+                  "en": "DIE LINKE möchte den Forschungsstandort durch attraktive Arbeitsbedingungen und eine grundfinanzierte Forschung stärken. Für viele Forschende sind verlässliche und langfristige Beschäftigungsperspektiven wichtig. Wir wollen daher das Sonderbefristungsrecht der Wissenschaft aufheben und unterhalb der Professur durch besser finanzierte Hochschulen mehr Dauerstellen im Mittelbau schaffen. Das hält junge Talente in Deutschland und zieht ausländische Studierende und Promovierende an. Für DIE LINKE ist es daher wichtig, die Gebührenfreiheit und die Qualität unserer Hochschulen in der Breite zu erhalten und auszubauen. Um die anwendungsorientierte Forschung zu stärken, wollen wir Fachhochschulen und Hochschulen für angewandte Wissenschaften das Promotionsrecht verleihen und ihren Mittelbau deutlich vergrößern. Wir versprechen uns davon auch Impulse in die regionale KMU-Landschaft. Außerdem wollen wir die Zusammenarbeit von Hochschulen und außeruniversitären Forschungseinrichtungen weiter fördern und ausbauen.",
+                  "de": "DIE LINKE möchte den Forschungsstandort durch attraktive Arbeitsbedingungen und eine grundfinanzierte Forschung stärken. Für viele Forschende sind verlässliche und langfristige Beschäftigungsperspektiven wichtig. Wir wollen daher das Sonderbefristungsrecht der Wissenschaft aufheben und unterhalb der Professur durch besser finanzierte Hochschulen mehr Dauerstellen im Mittelbau schaffen. Das hält junge Talente in Deutschland und zieht ausländische Studierende und Promovierende an. Für DIE LINKE ist es daher wichtig, die Gebührenfreiheit und die Qualität unserer Hochschulen in der Breite zu erhalten und auszubauen. Um die anwendungsorientierte Forschung zu stärken, wollen wir Fachhochschulen und Hochschulen für angewandte Wissenschaften das Promotionsrecht verleihen und ihren Mittelbau deutlich vergrößern. Wir versprechen uns davon auch Impulse in die regionale KMU-Landschaft. Außerdem wollen wir die Zusammenarbeit von Hochschulen und außeruniversitären Forschungseinrichtungen weiter fördern und ausbauen."
+                }
+              },
+              {
+                "party": "Die Humanisten",
+                "answer": {
+                  "en": "Deutschland sollte für Spitzenforscher aller Forschungsrichtungen attraktiv sein. Dies kann durch finanzielle Förderung und die Schaffung eines forschungsfreundlichen Umfelds an den entsprechenden Instituten erreicht werden.",
+                  "de": "Deutschland sollte für Spitzenforscher aller Forschungsrichtungen attraktiv sein. Dies kann durch finanzielle Förderung und die Schaffung eines forschungsfreundlichen Umfelds an den entsprechenden Instituten erreicht werden."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legacyUrl": "https://gasb.de/wahlpruefsteine2021/"
+  },
+  {
+    "slug": "imprint",
+    "title": {
+      "en": "Imprint",
+      "de": "Impressum"
+    },
+    "blocks": [
+      {
+        "type": "richText",
+        "body": {
+          "en": "Responsible for this website is the “German Association for Synthetic Biology – GASB e.V.”\n\n## Board\n\nFlorian Hänsel (President) \nDominic Schirmer (Vice President) \nBenedikt Wiebach (Treasurer) \nLena Maria Hümmler \nNikita Edel\n\nRegister court: Amtsgericht Marburg, register number VR 5383, tax number 03125000774\n\n## Contact\n\nGASB e.V. \nKarl-von-Frisch-Str. 14 \n35043 Marburg \nGermany\n\nEmail: [info@ga-sb.de](mailto:info@ga-sb.de)\n\nResponsible for content according to § 18 (2) MStV: Florian Hänsel, Dominic Schirmer and Benedikt Wiebach.\n\n## Editorial team\n\nUnless stated otherwise: Florian Hänsel, Dominic Schirmer, Benedikt Wiebach, Michael Spädt.\n\n## Terms of use\n\nCopying or distributing individual contents or complete pages without permission is not allowed. Copies and downloads for personal, private and non-commercial use are permitted.\n\n## Liability for links\n\nDespite careful checks we accept no liability for the content of external links. The operators of linked pages are solely responsible for their content. We have no influence on the content and design of these pages, including later changes, or on whether their operators comply with data protection law.",
+          "de": "Verantwortlich für den Internetauftritt ist die „German Association for Synthetic Biology – GASB e.V.“\n\n## Vorstand\n\nFlorian Hänsel (Präsident) \nDominic Schirmer (Vizepräsident) \nBenedikt Wiebach (Schatzmeister) \nLena Maria Hümmler \nNikita Edel\n\nRegistergericht: Amtsgericht Marburg, Registernummer VR 5383, StNr. 03125000774\n\n## Kontakt\n\nGASB e.V. \nKarl-von-Frisch-Str. 14 \n35043 Marburg\n\nE-Mail: [info@ga-sb.de](mailto:info@ga-sb.de)\n\nInhaltlich verantwortlich gemäß § 18 Abs. 2 MStV: Florian Hänsel, Dominic Schirmer und Benedikt Wiebach.\n\n## Redaktion\n\nDie Gesamtredaktion liegt, soweit nicht anders angegeben, bei Florian Hänsel, Dominic Schirmer, Benedikt Wiebach und Michael Spädt.\n\n## Nutzungshinweise\n\nDie unerlaubte Vervielfältigung oder Weitergabe einzelner Inhalte oder kompletter Seiten ist nicht gestattet. Erlaubt ist lediglich die Herstellung von Kopien und Downloads für den persönlichen, privaten und nicht kommerziellen Gebrauch.\n\n## Haftung für Links\n\nTrotz sorgfältiger inhaltlicher Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich. Auf Inhalt und Gestaltung dieser Seiten, auch auf spätere Änderungen, sowie auf die Einhaltung des Datenschutzrechts durch ihre Betreiber haben wir keinen Einfluss."
+        }
+      }
+    ],
+    "legacyUrl": "https://gasb.de/impressum/"
+  },
+  {
+    "slug": "privacy",
+    "title": {
+      "en": "Privacy policy",
+      "de": "Datenschutzerklärung"
+    },
+    "intro": {
+      "en": "Our privacy policy is published in German, which is the legally binding version.",
+      "de": "Hier informieren wir darüber, wie wir personenbezogene Daten verarbeiten."
+    },
+    "blocks": [
+      {
+        "type": "richText",
+        "body": {
+          "en": "**Stand: 28. November 2026** · [English version below](#english) · Maßgeblich ist die deutsche Fassung.\n\n## Datenschutzerklärung der GASB – German Association for Synthetic Biology e.V.\n\nHier informieren wir nach Art. 13 und 14 DSGVO darüber, welche personenbezogenen Daten wir verarbeiten, wenn Sie unsere Website gasb.de besuchen, Mitglied werden, an unseren Angeboten teilnehmen oder mit unserer LinkedIn-Seite interagieren. Für den SynBioReactor Summit gelten ergänzend die [Datenschutzhinweise auf synbioreactor.de](https://synbioreactor.de/public-terms).\n\n### 1\\. Verantwortlicher\n\n**GASB – German Association for Synthetic Biology e.V.** \nNeue Kasseler Straße 12i, 35039 Marburg, Deutschland \nVereinsregister: Amtsgericht Marburg, VR 5383 \nVertreten durch den Vorstand: Florian Hänsel (Vorsitzender), Dominic Schirmer (stellv. Vorsitzender), Benedikt Wiebach (Schatzmeister) \nE-Mail für Datenschutzanfragen: [steering@ga-sb.de](mailto:steering@ga-sb.de)\n\nEinen Datenschutzbeauftragten haben wir nicht benannt, da wir hierzu nach Art. 37 DSGVO und § 38 BDSG nicht verpflichtet sind.\n\n### 2\\. Überblick: Verarbeitungen, Zwecke, Rechtsgrundlagen, Speicherdauer\n\n| # | Verarbeitung | Daten | Zweck | Rechtsgrundlage | Speicherdauer |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Aufruf der Website (Server-Logs) | IP-Adresse, Datum/Uhrzeit, aufgerufene Seite, Referrer, Browser, Betriebssystem | Auslieferung der Website, Stabilität, Abwehr von Angriffen | Art. 6 Abs. 1 lit. f DSGVO | 7 Tage, danach Löschung |\n| 2 | Technisch notwendige Cookies und lokale Speicherung | Sitzungs-ID, Login-Status, Spracheinstellung, Ihre Cookie-Auswahl | Login, Sprachwahl, Speicherung Ihrer Einwilligungsentscheidung | § 25 Abs. 2 Nr. 2 TDDDG; Art. 6 Abs. 1 lit. f DSGVO | Sitzungsende bzw. bis 12 Monate |\n| 3 | Reichweitenmessung (Matomo, Jetpack Stats) | gekürzte IP-Adresse, Seitenaufrufe, Verweildauer, Geräteinformationen | Statistik zur Verbesserung unseres Angebots | Einwilligung, § 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO | 2 Wochen (Matomo); im Übrigen bis zum Widerruf Ihrer Einwilligung |\n| 4 | Besucherstatistik ohne Cookies (WP Statistics) | anonymisierte IP-Adresse, Seitenaufrufe, Browsertyp | Aggregierte Nutzungsstatistik auf unserem eigenen Server | Art. 6 Abs. 1 lit. f DSGVO | 12 Monate |\n| 5 | Kontaktformulare und E-Mail | Name, E-Mail-Adresse, Inhalt Ihrer Nachricht | Bearbeitung Ihrer Anfrage | Art. 6 Abs. 1 lit. b oder f DSGVO | 6 Monate nach Abschluss der Anfrage, sofern keine Aufbewahrungspflicht |\n| 6 | Mitgliedschaft und Mitgliederbereich | Anrede, Name, Geburtsdatum, Institution, Land, Adresse, E-Mail, Beitragskategorie, Zahlungsart, Beitrittsdatum, Mitgliedsnummer, Login-Daten; freiwillig: Titel, Telefon, Bankverbindung; ggf. Nachweise für Ermäßigungen | Verwaltung der Mitgliedschaft, Beitragseinzug, Mitgliederkommunikation, Zugang zum Mitgliederbereich | Art. 6 Abs. 1 lit. b DSGVO (Mitgliedschaft nach Satzung) | Bis zum Ende der Mitgliedschaft; Ermäßigungsnachweise bis zum Ende des Beitragsjahres |\n| 7 | Buchhaltung, Beiträge, Spenden | Zahlungs- und Rechnungsdaten, SEPA-Mandate, Zuwendungsbestätigungen | Gesetzliche Buchführung und Steuerpflichten | Art. 6 Abs. 1 lit. c DSGVO i. V. m. § 147 AO | 8 Jahre (Buchungsbelege) bzw. 10 Jahre (Bücher, Jahresabschlüsse) |\n| 8 | Veranstaltungen und Tickets | Name, E-Mail, Organisation, ggf. Rechnungsadresse und Ermäßigungsnachweise | Durchführung der Veranstaltung, Teilnahmebescheinigungen | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach der Veranstaltung; Rechnungsdaten siehe Nr. 7 |\n| 9 | Stellenbörse (SynBio Jobs) | Name und Kontaktdaten der Inserierenden, Inhalt der Anzeige, Benutzerkonto | Veröffentlichung von Stellenanzeigen | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach Ablauf der Anzeige |\n| 10 | Crowdfunding-Kampagnen | Name und Kontaktdaten von Kampagnenverantwortlichen und Unterstützenden, Beträge | Durchführung der Kampagne | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach Kampagnenende; Zahlungsdaten siehe Nr. 7 |\n| 11 | Berichterstattung über Vereinsaktivitäten | Name, Funktion, Fotos | Öffentlichkeitsarbeit auf Website und Social Media | Art. 6 Abs. 1 lit. f DSGVO; bei Einzelporträts Einwilligung, Art. 6 Abs. 1 lit. a DSGVO | Bis Widerspruch bzw. Widerruf; Ergebnisse von Wahlen dauerhaft |\n| 12 | LinkedIn-Unternehmensseite | siehe Abschnitt 5 | Kommunikation mit unserer Community | Art. 6 Abs. 1 lit. f DSGVO | siehe Abschnitt 5 |\n| 13 | LinkedIn-Anwendung „GASB Community Hub“ | siehe Abschnitt 6 | Verwaltung unserer LinkedIn-Seite | Art. 6 Abs. 1 lit. f DSGVO | max. 48 Stunden (Aktivitäten) bzw. 24 Stunden (Profildaten) |\n| 14 | Spamschutz für Formulare (Google reCAPTCHA) | IP-Adresse, Browser- und Geräteinformationen, Interaktionen auf der Seite (z. B. Mausbewegungen, Verweildauer) | Schutz unserer Formulare vor Spam und automatisiertem Missbrauch | Einwilligung, § 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO; ohne Einwilligung erreichen Sie uns per E-Mail | Bei uns keine Speicherung; Speicherung durch Google nach dessen [Datenschutzerklärung](https://policies.google.com/privacy) |\n\nUnser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO) liegt jeweils im sicheren Betrieb unserer Website, in der Verfolgung unserer satzungsgemäßen Zwecke und in der Kommunikation mit Mitgliedern und Öffentlichkeit.\n\n### 3\\. Mitgliederdaten: Zugriff und Weitergabe\n\nAuf Mitgliederdaten haben nur Vorstandsmitglieder und Funktionsträger Zugriff, soweit sie diese für ihre Aufgabe benötigen und auf die Vertraulichkeit verpflichtet sind. Wir geben Mitgliederdaten nicht zu Werbezwecken an Dritte weiter. Eine Weitergabe erfolgt nur an Banken für den Beitragseinzug, an Dienstleister nach Abschnitt 4 und – auf Nachfrage – zur Bestätigung einer Mitgliedschaft, wenn daran eine Vergünstigung geknüpft ist (z. B. ermäßigte Konferenzteilnahme).\n\n### 4\\. Empfänger und Dienstleister\n\n| Empfänger | Aufgabe | Rolle / Drittland |\n| --- | --- | --- |\n| netcup GmbH, Karlsruhe | Hosting der Website und Datenbank | Auftragsverarbeiter, Deutschland |\n| Google Ireland Limited, Dublin (Google Workspace) | E-Mail-Kommunikation, ggf. Versand von Website-E-Mails | Auftragsverarbeiter; Übermittlung in die USA möglich (EU-U.S. Data Privacy Framework, Standardvertragsklauseln) |\n| Automattic Inc., San Francisco (Jetpack) | Sicherheit, Leistung, Statistik | Auftragsverarbeiter, USA (EU-U.S. Data Privacy Framework) |\n| InnoCraft Ltd, Wellington (Matomo Cloud) | Reichweitenmessung | Auftragsverarbeiter, Neuseeland (Angemessenheitsbeschluss) |\n| Google Ireland Limited, Dublin (reCAPTCHA) | Spamschutz für Formulare | Übermittlung in die USA möglich (EU-U.S. Data Privacy Framework) |\n| Ticket Tailor (Zimma Ltd), London | Ticketverkauf und Einlass | Auftragsverarbeiter, Vereinigtes Königreich (Angemessenheitsbeschluss) |\n| LinkedIn Ireland Unlimited Company, Dublin | Betrieb unserer Unternehmensseite und der API | gemeinsam Verantwortlicher (Seiten-Insights) bzw. eigener Verantwortlicher; Übermittlung in die USA möglich |\n| Kreditinstitute | Beitragseinzug, Zahlungsverkehr | eigene Verantwortliche |\n| Steuerberatung | Buchhaltung | eigener Verantwortlicher (Berufsgeheimnisträger) |\n\nÜbermittlungen in Länder außerhalb der EU/des EWR erfolgen nur auf Grundlage eines Angemessenheitsbeschlusses (Art. 45 DSGVO), etwa des EU-U.S. Data Privacy Framework bei zertifizierten Unternehmen, oder auf Grundlage von Standardvertragsklauseln (Art. 46 DSGVO).\n\n### 5\\. Unsere LinkedIn-Unternehmensseite\n\nWir betreiben eine Unternehmensseite auf LinkedIn. Wenn Sie die Seite besuchen, ihr folgen oder mit Beiträgen interagieren, verarbeitet LinkedIn Ihre Daten nach der [Datenschutzrichtlinie von LinkedIn](https://www.linkedin.com/legal/privacy-policy). Für die Seiten-Statistiken (Page Insights) sind wir mit der LinkedIn Ireland Unlimited Company gemeinsam verantwortlich (Art. 26 DSGVO). Die wesentlichen Inhalte der Vereinbarung finden Sie im [Page Insights Joint Controller Addendum](https://legal.linkedin.com/pages-joint-controller-addendum). Wir erhalten dabei nur zusammengefasste, nicht personenbezogene Statistiken. Ihre Rechte können Sie bei uns oder direkt bei LinkedIn geltend machen.\n\n### 6\\. LinkedIn-Anwendung „GASB Community Hub“\n\nZur Verwaltung unserer LinkedIn-Seite nutzen wir eine eigene Anwendung, die über die LinkedIn Community Management API angebunden ist. Darüber veröffentlichen wir Beiträge, beantworten Kommentare und werten die Reichweite unserer Beiträge aus, zum Beispiel für Veranstaltungen wie den SynBioReactor Summit.\n\n- **Daten:** Inhalte unserer Seite; Kommentare, Reaktionen und Erwähnungen zu unseren Beiträgen; die dazu angezeigten Profilangaben (Name, Profilbild, Headline); zusammengefasste Kennzahlen wie Impressionen und Reaktionen.\n- **Zugriff:** nur Administratorinnen und Administratoren unserer LinkedIn-Seite nach Anmeldung über LinkedIn.\n- **Speicherdauer:** Interaktionsdaten höchstens 48 Stunden, Profilangaben höchstens 24 Stunden; zusammengefasste Kennzahlen ohne Personenbezug länger.\n- **Keine weitere Nutzung:** Wir exportieren diese Daten nicht, geben sie nicht weiter, verknüpfen sie nicht mit anderen Daten und nutzen sie nicht für Werbung, Vertrieb, Recruiting oder Forschung.\n- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die Kommunikation mit Personen, die mit unserer Seite interagieren.\n\n### 7\\. Cookies und Einwilligungsverwaltung\n\nNicht notwendige Cookies und Statistik-Dienste setzen wir nur mit Ihrer Einwilligung ein. Ihre Auswahl können Sie jederzeit über die [Cookie-Einstellungen](#) ändern oder widerrufen. Der Widerruf gilt für die Zukunft.\n\n### 8\\. Pflicht zur Bereitstellung, automatisierte Entscheidungen\n\nDie Angabe der als Pflichtfelder gekennzeichneten Daten ist für Mitgliedschaft, Anmeldung oder Bestellung erforderlich; ohne sie können wir den Vertrag nicht abschließen. Darüber hinaus besteht keine Pflicht zur Bereitstellung. Eine automatisierte Entscheidungsfindung einschließlich Profiling nach Art. 22 DSGVO findet nicht statt.\n\n### 9\\. Ihre Rechte\n\nSie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Wenden Sie sich dazu an [steering@ga-sb.de](mailto:steering@ga-sb.de).\n\n**Widerspruchsrecht (Art. 21 DSGVO):** Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.**Beschwerderecht (Art. 77 DSGVO):** Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns zuständig ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, [datenschutz.hessen.de](https://datenschutz.hessen.de).\n\n### 10\\. Datensicherheit\n\nWir übertragen die Website verschlüsselt (TLS) und schützen gespeicherte Daten durch technische und organisatorische Maßnahmen nach Art. 32 DSGVO, insbesondere durch Zugriffsbeschränkungen, Rollen- und Rechtekonzepte, Sicherheits-Plugins und regelmäßige Backups.\n\n### 11\\. Änderungen\n\nWir passen diese Datenschutzerklärung an, wenn sich unsere Verarbeitungen oder die Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung.\n\n* * *\n\n## Privacy Policy of GASB – German Association for Synthetic Biology e.V. (English)\n\n**Last updated: 28 November 2026.** This English translation is provided for convenience; the German version above is legally binding. For the SynBioReactor Summit, the [privacy notice on synbioreactor.de](https://synbioreactor.de/public-terms) also applies.\n\n### 1\\. Controller\n\n**GASB – German Association for Synthetic Biology e.V.**, Neue Kasseler Straße 12i, 35039 Marburg, Germany · Register of associations: Amtsgericht Marburg, VR 5383 · Represented by the Executive Board: Florian Hänsel (Chair), Dominic Schirmer (Deputy Chair), Benedikt Wiebach (Treasurer) · Privacy contact: [steering@ga-sb.de](mailto:steering@ga-sb.de). We have not appointed a data protection officer, as we are not required to under Art. 37 GDPR and § 38 BDSG.\n\n### 2\\. Overview\n\n| # | Processing | Purpose | Legal basis | Retention |\n| --- | --- | --- | --- | --- |\n| 1 | Website access (server logs: IP address, time, page, referrer, browser) | Delivering the site, security | Art. 6(1)(f) GDPR | 7 days |\n| 2 | Strictly necessary cookies (session, login, language, consent choice) | Login, language, storing your consent | § 25(2) TDDDG; Art. 6(1)(f) GDPR | Session or up to 12 months |\n| 3 | Analytics (Matomo, Jetpack Stats) | Statistics to improve our website | Consent, § 25(1) TDDDG, Art. 6(1)(a) GDPR | 2 weeks (Matomo); otherwise until consent is withdrawn |\n| 4 | Cookieless statistics (WP Statistics, anonymised IP) | Aggregate usage statistics on our own server | Art. 6(1)(f) GDPR | 12 months |\n| 5 | Contact forms and email | Handling your request | Art. 6(1)(b) or (f) GDPR | 6 months after closing the request |\n| 6 | Membership and member area (master data, login, optional bank details, proof for reduced fees) | Managing membership, fees, member communication | Art. 6(1)(b) GDPR | Until membership ends |\n| 7 | Accounting, fees, donations | Statutory bookkeeping and tax duties | Art. 6(1)(c) GDPR with § 147 AO | 8 years (vouchers) / 10 years (books, annual accounts) |\n| 8 | Events and tickets | Running events, certificates of attendance | Art. 6(1)(b) GDPR | 6 months after the event |\n| 9 | Job board (SynBio Jobs) | Publishing job ads | Art. 6(1)(b) GDPR | 6 months after the ad expires |\n| 10 | Crowdfunding campaigns | Running the campaign | Art. 6(1)(b) GDPR | 6 months after the campaign ends |\n| 11 | Reporting on association activities (name, role, photos) | Public relations | Art. 6(1)(f) GDPR; consent for individual portraits | Until objection or withdrawal |\n| 12 | LinkedIn company page | Communicating with our community | Art. 6(1)(f) GDPR | See section 5 |\n| 13 | LinkedIn app “GASB Community Hub” | Managing our LinkedIn page | Art. 6(1)(f) GDPR | Max. 48 hours (activity) / 24 hours (profile data) |\n| 14 | Form spam protection (Google reCAPTCHA: IP address, browser and device data, on-page interaction) | Protecting our forms against spam and abuse | Consent, § 25(1) TDDDG, Art. 6(1)(a) GDPR; without consent, contact us by email | Not stored by us; stored by Google under its [privacy policy](https://policies.google.com/privacy) |\n\n### 3\\. Member data\n\nOnly board members and office holders who need member data for their role and are bound to confidentiality can access it. We never pass member data to third parties for advertising. We share it only with banks for fee collection, with the service providers listed in section 4 and, on request, to confirm a membership that entitles someone to a discount.\n\n### 4\\. Recipients and service providers\n\nnetcup GmbH, Karlsruhe (hosting, Germany); Google Ireland Limited (Google Workspace email; transfers to the USA possible under the EU-U.S. Data Privacy Framework and standard contractual clauses); Automattic Inc. (Jetpack, USA, Data Privacy Framework); InnoCraft Ltd (Matomo Cloud, New Zealand, adequacy decision); Google Ireland Limited (reCAPTCHA spam protection; transfers to the USA possible under the Data Privacy Framework); our tax advisor; Ticket Tailor (Zimma Ltd, UK, adequacy decision); LinkedIn Ireland Unlimited Company (joint controller for Page Insights); banks. Transfers outside the EU/EEA rely on an adequacy decision (Art. 45 GDPR) or standard contractual clauses (Art. 46 GDPR).\n\n### 5\\. Our LinkedIn company page\n\nWhen you visit, follow or interact with our LinkedIn page, LinkedIn processes your data under its [privacy policy](https://www.linkedin.com/legal/privacy-policy). For Page Insights we are joint controllers with LinkedIn Ireland Unlimited Company under Art. 26 GDPR ([Page Insights Joint Controller Addendum](https://legal.linkedin.com/pages-joint-controller-addendum)). We only receive aggregated statistics. You can exercise your rights with us or with LinkedIn.\n\n### 6\\. LinkedIn app “GASB Community Hub”\n\nWe manage our LinkedIn page with our own application connected through the LinkedIn Community Management API. We use it to publish posts, reply to comments and measure the reach of our posts, for example for the SynBioReactor Summit.\n\n- **Data:** our page content; comments, reactions and mentions on our posts; the profile details shown with them (name, profile photo, headline); aggregated metrics such as impressions and reactions.\n- **Access:** only admins of our LinkedIn page, after signing in with LinkedIn.\n- **Retention:** activity data for no more than 48 hours, profile data for no more than 24 hours; aggregated metrics without personal data longer.\n- **No other use:** we do not export, share or combine this data, and do not use it for advertising, sales, recruiting or research.\n- **Legal basis:** Art. 6(1)(f) GDPR, our legitimate interest in communicating with people who interact with our page.\n\n### 7\\. Cookies and consent\n\nWe only use non-essential cookies and analytics with your consent. You can change or withdraw your choice at any time in the [cookie settings](#). Withdrawal applies for the future.\n\n### 8\\. Obligation to provide data, automated decisions\n\nFields marked as mandatory are required for membership, registration or orders. There is no other obligation to provide data. We do not use automated decision-making or profiling under Art. 22 GDPR.\n\n### 9\\. Your rights\n\nYou have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18) and data portability (Art. 20), and you can withdraw consent at any time with effect for the future (Art. 7(3)). Contact [steering@ga-sb.de](mailto:steering@ga-sb.de).\n\n**Right to object (Art. 21 GDPR):** where we rely on Art. 6(1)(f) GDPR, you may object at any time on grounds relating to your particular situation. We will then stop processing unless we demonstrate compelling legitimate grounds or need the data for legal claims.**Right to lodge a complaint (Art. 77 GDPR):** the authority responsible for us is the Hessian Commissioner for Data Protection and Freedom of Information, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, [datenschutz.hessen.de](https://datenschutz.hessen.de).\n\n### 10\\. Security and changes\n\nWe encrypt the website connection (TLS) and protect stored data with technical and organisational measures under Art. 32 GDPR. We update this policy when our processing or the law changes; the version published here applies.",
+          "de": "**Stand: 28. November 2026** · [English version below](#english) · Maßgeblich ist die deutsche Fassung.\n\n## Datenschutzerklärung der GASB – German Association for Synthetic Biology e.V.\n\nHier informieren wir nach Art. 13 und 14 DSGVO darüber, welche personenbezogenen Daten wir verarbeiten, wenn Sie unsere Website gasb.de besuchen, Mitglied werden, an unseren Angeboten teilnehmen oder mit unserer LinkedIn-Seite interagieren. Für den SynBioReactor Summit gelten ergänzend die [Datenschutzhinweise auf synbioreactor.de](https://synbioreactor.de/public-terms).\n\n### 1\\. Verantwortlicher\n\n**GASB – German Association for Synthetic Biology e.V.** \nNeue Kasseler Straße 12i, 35039 Marburg, Deutschland \nVereinsregister: Amtsgericht Marburg, VR 5383 \nVertreten durch den Vorstand: Florian Hänsel (Vorsitzender), Dominic Schirmer (stellv. Vorsitzender), Benedikt Wiebach (Schatzmeister) \nE-Mail für Datenschutzanfragen: [steering@ga-sb.de](mailto:steering@ga-sb.de)\n\nEinen Datenschutzbeauftragten haben wir nicht benannt, da wir hierzu nach Art. 37 DSGVO und § 38 BDSG nicht verpflichtet sind.\n\n### 2\\. Überblick: Verarbeitungen, Zwecke, Rechtsgrundlagen, Speicherdauer\n\n| # | Verarbeitung | Daten | Zweck | Rechtsgrundlage | Speicherdauer |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Aufruf der Website (Server-Logs) | IP-Adresse, Datum/Uhrzeit, aufgerufene Seite, Referrer, Browser, Betriebssystem | Auslieferung der Website, Stabilität, Abwehr von Angriffen | Art. 6 Abs. 1 lit. f DSGVO | 7 Tage, danach Löschung |\n| 2 | Technisch notwendige Cookies und lokale Speicherung | Sitzungs-ID, Login-Status, Spracheinstellung, Ihre Cookie-Auswahl | Login, Sprachwahl, Speicherung Ihrer Einwilligungsentscheidung | § 25 Abs. 2 Nr. 2 TDDDG; Art. 6 Abs. 1 lit. f DSGVO | Sitzungsende bzw. bis 12 Monate |\n| 3 | Reichweitenmessung (Matomo, Jetpack Stats) | gekürzte IP-Adresse, Seitenaufrufe, Verweildauer, Geräteinformationen | Statistik zur Verbesserung unseres Angebots | Einwilligung, § 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO | 2 Wochen (Matomo); im Übrigen bis zum Widerruf Ihrer Einwilligung |\n| 4 | Besucherstatistik ohne Cookies (WP Statistics) | anonymisierte IP-Adresse, Seitenaufrufe, Browsertyp | Aggregierte Nutzungsstatistik auf unserem eigenen Server | Art. 6 Abs. 1 lit. f DSGVO | 12 Monate |\n| 5 | Kontaktformulare und E-Mail | Name, E-Mail-Adresse, Inhalt Ihrer Nachricht | Bearbeitung Ihrer Anfrage | Art. 6 Abs. 1 lit. b oder f DSGVO | 6 Monate nach Abschluss der Anfrage, sofern keine Aufbewahrungspflicht |\n| 6 | Mitgliedschaft und Mitgliederbereich | Anrede, Name, Geburtsdatum, Institution, Land, Adresse, E-Mail, Beitragskategorie, Zahlungsart, Beitrittsdatum, Mitgliedsnummer, Login-Daten; freiwillig: Titel, Telefon, Bankverbindung; ggf. Nachweise für Ermäßigungen | Verwaltung der Mitgliedschaft, Beitragseinzug, Mitgliederkommunikation, Zugang zum Mitgliederbereich | Art. 6 Abs. 1 lit. b DSGVO (Mitgliedschaft nach Satzung) | Bis zum Ende der Mitgliedschaft; Ermäßigungsnachweise bis zum Ende des Beitragsjahres |\n| 7 | Buchhaltung, Beiträge, Spenden | Zahlungs- und Rechnungsdaten, SEPA-Mandate, Zuwendungsbestätigungen | Gesetzliche Buchführung und Steuerpflichten | Art. 6 Abs. 1 lit. c DSGVO i. V. m. § 147 AO | 8 Jahre (Buchungsbelege) bzw. 10 Jahre (Bücher, Jahresabschlüsse) |\n| 8 | Veranstaltungen und Tickets | Name, E-Mail, Organisation, ggf. Rechnungsadresse und Ermäßigungsnachweise | Durchführung der Veranstaltung, Teilnahmebescheinigungen | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach der Veranstaltung; Rechnungsdaten siehe Nr. 7 |\n| 9 | Stellenbörse (SynBio Jobs) | Name und Kontaktdaten der Inserierenden, Inhalt der Anzeige, Benutzerkonto | Veröffentlichung von Stellenanzeigen | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach Ablauf der Anzeige |\n| 10 | Crowdfunding-Kampagnen | Name und Kontaktdaten von Kampagnenverantwortlichen und Unterstützenden, Beträge | Durchführung der Kampagne | Art. 6 Abs. 1 lit. b DSGVO | Bis 6 Monate nach Kampagnenende; Zahlungsdaten siehe Nr. 7 |\n| 11 | Berichterstattung über Vereinsaktivitäten | Name, Funktion, Fotos | Öffentlichkeitsarbeit auf Website und Social Media | Art. 6 Abs. 1 lit. f DSGVO; bei Einzelporträts Einwilligung, Art. 6 Abs. 1 lit. a DSGVO | Bis Widerspruch bzw. Widerruf; Ergebnisse von Wahlen dauerhaft |\n| 12 | LinkedIn-Unternehmensseite | siehe Abschnitt 5 | Kommunikation mit unserer Community | Art. 6 Abs. 1 lit. f DSGVO | siehe Abschnitt 5 |\n| 13 | LinkedIn-Anwendung „GASB Community Hub“ | siehe Abschnitt 6 | Verwaltung unserer LinkedIn-Seite | Art. 6 Abs. 1 lit. f DSGVO | max. 48 Stunden (Aktivitäten) bzw. 24 Stunden (Profildaten) |\n| 14 | Spamschutz für Formulare (Google reCAPTCHA) | IP-Adresse, Browser- und Geräteinformationen, Interaktionen auf der Seite (z. B. Mausbewegungen, Verweildauer) | Schutz unserer Formulare vor Spam und automatisiertem Missbrauch | Einwilligung, § 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO; ohne Einwilligung erreichen Sie uns per E-Mail | Bei uns keine Speicherung; Speicherung durch Google nach dessen [Datenschutzerklärung](https://policies.google.com/privacy) |\n\nUnser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO) liegt jeweils im sicheren Betrieb unserer Website, in der Verfolgung unserer satzungsgemäßen Zwecke und in der Kommunikation mit Mitgliedern und Öffentlichkeit.\n\n### 3\\. Mitgliederdaten: Zugriff und Weitergabe\n\nAuf Mitgliederdaten haben nur Vorstandsmitglieder und Funktionsträger Zugriff, soweit sie diese für ihre Aufgabe benötigen und auf die Vertraulichkeit verpflichtet sind. Wir geben Mitgliederdaten nicht zu Werbezwecken an Dritte weiter. Eine Weitergabe erfolgt nur an Banken für den Beitragseinzug, an Dienstleister nach Abschnitt 4 und – auf Nachfrage – zur Bestätigung einer Mitgliedschaft, wenn daran eine Vergünstigung geknüpft ist (z. B. ermäßigte Konferenzteilnahme).\n\n### 4\\. Empfänger und Dienstleister\n\n| Empfänger | Aufgabe | Rolle / Drittland |\n| --- | --- | --- |\n| netcup GmbH, Karlsruhe | Hosting der Website und Datenbank | Auftragsverarbeiter, Deutschland |\n| Google Ireland Limited, Dublin (Google Workspace) | E-Mail-Kommunikation, ggf. Versand von Website-E-Mails | Auftragsverarbeiter; Übermittlung in die USA möglich (EU-U.S. Data Privacy Framework, Standardvertragsklauseln) |\n| Automattic Inc., San Francisco (Jetpack) | Sicherheit, Leistung, Statistik | Auftragsverarbeiter, USA (EU-U.S. Data Privacy Framework) |\n| InnoCraft Ltd, Wellington (Matomo Cloud) | Reichweitenmessung | Auftragsverarbeiter, Neuseeland (Angemessenheitsbeschluss) |\n| Google Ireland Limited, Dublin (reCAPTCHA) | Spamschutz für Formulare | Übermittlung in die USA möglich (EU-U.S. Data Privacy Framework) |\n| Ticket Tailor (Zimma Ltd), London | Ticketverkauf und Einlass | Auftragsverarbeiter, Vereinigtes Königreich (Angemessenheitsbeschluss) |\n| LinkedIn Ireland Unlimited Company, Dublin | Betrieb unserer Unternehmensseite und der API | gemeinsam Verantwortlicher (Seiten-Insights) bzw. eigener Verantwortlicher; Übermittlung in die USA möglich |\n| Kreditinstitute | Beitragseinzug, Zahlungsverkehr | eigene Verantwortliche |\n| Steuerberatung | Buchhaltung | eigener Verantwortlicher (Berufsgeheimnisträger) |\n\nÜbermittlungen in Länder außerhalb der EU/des EWR erfolgen nur auf Grundlage eines Angemessenheitsbeschlusses (Art. 45 DSGVO), etwa des EU-U.S. Data Privacy Framework bei zertifizierten Unternehmen, oder auf Grundlage von Standardvertragsklauseln (Art. 46 DSGVO).\n\n### 5\\. Unsere LinkedIn-Unternehmensseite\n\nWir betreiben eine Unternehmensseite auf LinkedIn. Wenn Sie die Seite besuchen, ihr folgen oder mit Beiträgen interagieren, verarbeitet LinkedIn Ihre Daten nach der [Datenschutzrichtlinie von LinkedIn](https://www.linkedin.com/legal/privacy-policy). Für die Seiten-Statistiken (Page Insights) sind wir mit der LinkedIn Ireland Unlimited Company gemeinsam verantwortlich (Art. 26 DSGVO). Die wesentlichen Inhalte der Vereinbarung finden Sie im [Page Insights Joint Controller Addendum](https://legal.linkedin.com/pages-joint-controller-addendum). Wir erhalten dabei nur zusammengefasste, nicht personenbezogene Statistiken. Ihre Rechte können Sie bei uns oder direkt bei LinkedIn geltend machen.\n\n### 6\\. LinkedIn-Anwendung „GASB Community Hub“\n\nZur Verwaltung unserer LinkedIn-Seite nutzen wir eine eigene Anwendung, die über die LinkedIn Community Management API angebunden ist. Darüber veröffentlichen wir Beiträge, beantworten Kommentare und werten die Reichweite unserer Beiträge aus, zum Beispiel für Veranstaltungen wie den SynBioReactor Summit.\n\n- **Daten:** Inhalte unserer Seite; Kommentare, Reaktionen und Erwähnungen zu unseren Beiträgen; die dazu angezeigten Profilangaben (Name, Profilbild, Headline); zusammengefasste Kennzahlen wie Impressionen und Reaktionen.\n- **Zugriff:** nur Administratorinnen und Administratoren unserer LinkedIn-Seite nach Anmeldung über LinkedIn.\n- **Speicherdauer:** Interaktionsdaten höchstens 48 Stunden, Profilangaben höchstens 24 Stunden; zusammengefasste Kennzahlen ohne Personenbezug länger.\n- **Keine weitere Nutzung:** Wir exportieren diese Daten nicht, geben sie nicht weiter, verknüpfen sie nicht mit anderen Daten und nutzen sie nicht für Werbung, Vertrieb, Recruiting oder Forschung.\n- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die Kommunikation mit Personen, die mit unserer Seite interagieren.\n\n### 7\\. Cookies und Einwilligungsverwaltung\n\nNicht notwendige Cookies und Statistik-Dienste setzen wir nur mit Ihrer Einwilligung ein. Ihre Auswahl können Sie jederzeit über die [Cookie-Einstellungen](#) ändern oder widerrufen. Der Widerruf gilt für die Zukunft.\n\n### 8\\. Pflicht zur Bereitstellung, automatisierte Entscheidungen\n\nDie Angabe der als Pflichtfelder gekennzeichneten Daten ist für Mitgliedschaft, Anmeldung oder Bestellung erforderlich; ohne sie können wir den Vertrag nicht abschließen. Darüber hinaus besteht keine Pflicht zur Bereitstellung. Eine automatisierte Entscheidungsfindung einschließlich Profiling nach Art. 22 DSGVO findet nicht statt.\n\n### 9\\. Ihre Rechte\n\nSie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3). Wenden Sie sich dazu an [steering@ga-sb.de](mailto:steering@ga-sb.de).\n\n**Widerspruchsrecht (Art. 21 DSGVO):** Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.**Beschwerderecht (Art. 77 DSGVO):** Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns zuständig ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, [datenschutz.hessen.de](https://datenschutz.hessen.de).\n\n### 10\\. Datensicherheit\n\nWir übertragen die Website verschlüsselt (TLS) und schützen gespeicherte Daten durch technische und organisatorische Maßnahmen nach Art. 32 DSGVO, insbesondere durch Zugriffsbeschränkungen, Rollen- und Rechtekonzepte, Sicherheits-Plugins und regelmäßige Backups.\n\n### 11\\. Änderungen\n\nWir passen diese Datenschutzerklärung an, wenn sich unsere Verarbeitungen oder die Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung.\n\n* * *\n\n## Privacy Policy of GASB – German Association for Synthetic Biology e.V. (English)\n\n**Last updated: 28 November 2026.** This English translation is provided for convenience; the German version above is legally binding. For the SynBioReactor Summit, the [privacy notice on synbioreactor.de](https://synbioreactor.de/public-terms) also applies.\n\n### 1\\. Controller\n\n**GASB – German Association for Synthetic Biology e.V.**, Neue Kasseler Straße 12i, 35039 Marburg, Germany · Register of associations: Amtsgericht Marburg, VR 5383 · Represented by the Executive Board: Florian Hänsel (Chair), Dominic Schirmer (Deputy Chair), Benedikt Wiebach (Treasurer) · Privacy contact: [steering@ga-sb.de](mailto:steering@ga-sb.de). We have not appointed a data protection officer, as we are not required to under Art. 37 GDPR and § 38 BDSG.\n\n### 2\\. Overview\n\n| # | Processing | Purpose | Legal basis | Retention |\n| --- | --- | --- | --- | --- |\n| 1 | Website access (server logs: IP address, time, page, referrer, browser) | Delivering the site, security | Art. 6(1)(f) GDPR | 7 days |\n| 2 | Strictly necessary cookies (session, login, language, consent choice) | Login, language, storing your consent | § 25(2) TDDDG; Art. 6(1)(f) GDPR | Session or up to 12 months |\n| 3 | Analytics (Matomo, Jetpack Stats) | Statistics to improve our website | Consent, § 25(1) TDDDG, Art. 6(1)(a) GDPR | 2 weeks (Matomo); otherwise until consent is withdrawn |\n| 4 | Cookieless statistics (WP Statistics, anonymised IP) | Aggregate usage statistics on our own server | Art. 6(1)(f) GDPR | 12 months |\n| 5 | Contact forms and email | Handling your request | Art. 6(1)(b) or (f) GDPR | 6 months after closing the request |\n| 6 | Membership and member area (master data, login, optional bank details, proof for reduced fees) | Managing membership, fees, member communication | Art. 6(1)(b) GDPR | Until membership ends |\n| 7 | Accounting, fees, donations | Statutory bookkeeping and tax duties | Art. 6(1)(c) GDPR with § 147 AO | 8 years (vouchers) / 10 years (books, annual accounts) |\n| 8 | Events and tickets | Running events, certificates of attendance | Art. 6(1)(b) GDPR | 6 months after the event |\n| 9 | Job board (SynBio Jobs) | Publishing job ads | Art. 6(1)(b) GDPR | 6 months after the ad expires |\n| 10 | Crowdfunding campaigns | Running the campaign | Art. 6(1)(b) GDPR | 6 months after the campaign ends |\n| 11 | Reporting on association activities (name, role, photos) | Public relations | Art. 6(1)(f) GDPR; consent for individual portraits | Until objection or withdrawal |\n| 12 | LinkedIn company page | Communicating with our community | Art. 6(1)(f) GDPR | See section 5 |\n| 13 | LinkedIn app “GASB Community Hub” | Managing our LinkedIn page | Art. 6(1)(f) GDPR | Max. 48 hours (activity) / 24 hours (profile data) |\n| 14 | Form spam protection (Google reCAPTCHA: IP address, browser and device data, on-page interaction) | Protecting our forms against spam and abuse | Consent, § 25(1) TDDDG, Art. 6(1)(a) GDPR; without consent, contact us by email | Not stored by us; stored by Google under its [privacy policy](https://policies.google.com/privacy) |\n\n### 3\\. Member data\n\nOnly board members and office holders who need member data for their role and are bound to confidentiality can access it. We never pass member data to third parties for advertising. We share it only with banks for fee collection, with the service providers listed in section 4 and, on request, to confirm a membership that entitles someone to a discount.\n\n### 4\\. Recipients and service providers\n\nnetcup GmbH, Karlsruhe (hosting, Germany); Google Ireland Limited (Google Workspace email; transfers to the USA possible under the EU-U.S. Data Privacy Framework and standard contractual clauses); Automattic Inc. (Jetpack, USA, Data Privacy Framework); InnoCraft Ltd (Matomo Cloud, New Zealand, adequacy decision); Google Ireland Limited (reCAPTCHA spam protection; transfers to the USA possible under the Data Privacy Framework); our tax advisor; Ticket Tailor (Zimma Ltd, UK, adequacy decision); LinkedIn Ireland Unlimited Company (joint controller for Page Insights); banks. Transfers outside the EU/EEA rely on an adequacy decision (Art. 45 GDPR) or standard contractual clauses (Art. 46 GDPR).\n\n### 5\\. Our LinkedIn company page\n\nWhen you visit, follow or interact with our LinkedIn page, LinkedIn processes your data under its [privacy policy](https://www.linkedin.com/legal/privacy-policy). For Page Insights we are joint controllers with LinkedIn Ireland Unlimited Company under Art. 26 GDPR ([Page Insights Joint Controller Addendum](https://legal.linkedin.com/pages-joint-controller-addendum)). We only receive aggregated statistics. You can exercise your rights with us or with LinkedIn.\n\n### 6\\. LinkedIn app “GASB Community Hub”\n\nWe manage our LinkedIn page with our own application connected through the LinkedIn Community Management API. We use it to publish posts, reply to comments and measure the reach of our posts, for example for the SynBioReactor Summit.\n\n- **Data:** our page content; comments, reactions and mentions on our posts; the profile details shown with them (name, profile photo, headline); aggregated metrics such as impressions and reactions.\n- **Access:** only admins of our LinkedIn page, after signing in with LinkedIn.\n- **Retention:** activity data for no more than 48 hours, profile data for no more than 24 hours; aggregated metrics without personal data longer.\n- **No other use:** we do not export, share or combine this data, and do not use it for advertising, sales, recruiting or research.\n- **Legal basis:** Art. 6(1)(f) GDPR, our legitimate interest in communicating with people who interact with our page.\n\n### 7\\. Cookies and consent\n\nWe only use non-essential cookies and analytics with your consent. You can change or withdraw your choice at any time in the [cookie settings](#). Withdrawal applies for the future.\n\n### 8\\. Obligation to provide data, automated decisions\n\nFields marked as mandatory are required for membership, registration or orders. There is no other obligation to provide data. We do not use automated decision-making or profiling under Art. 22 GDPR.\n\n### 9\\. Your rights\n\nYou have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18) and data portability (Art. 20), and you can withdraw consent at any time with effect for the future (Art. 7(3)). Contact [steering@ga-sb.de](mailto:steering@ga-sb.de).\n\n**Right to object (Art. 21 GDPR):** where we rely on Art. 6(1)(f) GDPR, you may object at any time on grounds relating to your particular situation. We will then stop processing unless we demonstrate compelling legitimate grounds or need the data for legal claims.**Right to lodge a complaint (Art. 77 GDPR):** the authority responsible for us is the Hessian Commissioner for Data Protection and Freedom of Information, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, [datenschutz.hessen.de](https://datenschutz.hessen.de).\n\n### 10\\. Security and changes\n\nWe encrypt the website connection (TLS) and protect stored data with technical and organisational measures under Art. 32 GDPR. We update this policy when our processing or the law changes; the version published here applies."
+        }
+      }
+    ],
+    "legacyUrl": "https://gasb.de/datenschutz/"
+  }
+]

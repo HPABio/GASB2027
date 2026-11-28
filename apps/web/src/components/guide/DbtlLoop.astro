@@ -1,0 +1,39 @@
+---
+import { dbtlSteps } from "@/lib/dbtl";
+import type { Locale } from "@/i18n";
+interface Props { locale: Locale; class?: string }
+const { locale, class: cls } = Astro.props;
+const steps = dbtlSteps[locale];
+// four stations on a circle: top, right, bottom, left
+const C = 210, R = 150;
+const pos = [[C, C - R], [C + R, C], [C, C + R], [C - R, C]] as const;
+const arc = (a: number, b: number) => {
+  const ang = (i: number) => (-Math.PI / 2) + (i * Math.PI) / 2;
+  const s = ang(a) + 0.42, e = ang(b) - 0.42;
+  const p = (t: number) => [C + R * Math.cos(t), C + R * Math.sin(t)];
+  const [x1, y1] = p(s), [x2, y2] = p(e);
+  return `M${x1.toFixed(1)} ${y1.toFixed(1)} A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+};
+---
+<figure class={cls}>
+  <svg viewBox="0 0 420 420" class="h-auto w-full" role="img" aria-labelledby="dbtl-title">
+    <title id="dbtl-title">{steps.map((s) => s.name).join(" → ")}</title>
+    <defs>
+      <marker id="dbtl-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 10 5 0 10z" fill="#f2a3c9" />
+      </marker>
+    </defs>
+    <circle cx={C} cy={C} r={R} fill="none" stroke="rgba(255,255,255,.08)" stroke-width="38" />
+    {[0, 1, 2, 3].map((i) => <path d={arc(i, (i + 1) % 4)} fill="none" stroke="#f2a3c9" stroke-width="2" marker-end="url(#dbtl-arrow)" />)}
+    {steps.map((s, i) => (
+      <g transform={`translate(${pos[i][0]} ${pos[i][1]})`}>
+        <rect x="-54" y="-25" width="108" height="50" rx="10" fill="#4a1533" stroke="#c4046f" stroke-width="1.5" />
+        <text y="-3" text-anchor="middle" fill="#f2a3c9" class="text-[11px] font-semibold">{i + 1}</text>
+        <text y="14" text-anchor="middle" fill="#fff" class="text-[15px] font-semibold">{s.name}</text>
+      </g>
+    ))}
+    <text x={C} y={C - 6} text-anchor="middle" fill="rgba(255,255,255,.6)" class="text-[12px]">{locale === "de" ? "Der Engineering-" : "The engineering"}</text>
+    <text x={C} y={C + 12} text-anchor="middle" fill="rgba(255,255,255,.6)" class="text-[12px]">{locale === "de" ? "Kreislauf" : "cycle"}</text>
+  </svg>
+  <figcaption class="sr-only">{steps.map((s, i) => `${i + 1}. ${s.name}: ${s.short}.`).join(" ")}</figcaption>
+</figure>

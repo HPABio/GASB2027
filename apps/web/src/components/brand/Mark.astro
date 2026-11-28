@@ -1,0 +1,35 @@
+---
+import { MARK_VIEWBOX, markStripes, markTop, markBottom, markFrame } from "./mark-paths";
+interface Props {
+  class?: string;
+  variant?: "gradient" | "mono";
+  title?: string;
+}
+const { class: className, variant = "gradient", title } = Astro.props;
+const id = `gm-${Math.random().toString(36).slice(2, 8)}`;
+const paint = variant === "gradient" ? `url(#${id})` : "currentColor";
+---
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox={MARK_VIEWBOX}
+  class={className}
+  role={title ? "img" : undefined}
+  aria-hidden={title ? undefined : "true"}
+  aria-label={title}
+>
+  {variant === "gradient" && (
+    <defs>
+      <linearGradient id={id} gradientUnits="userSpaceOnUse" x1="0" y1="721" x2="530" y2="0">
+        <stop offset="0" stop-color="#4f1335" />
+        <stop offset=".55" stop-color="#8e0b55" />
+        <stop offset="1" stop-color="#c4046f" />
+      </linearGradient>
+    </defs>
+  )}
+  <rect {...markFrame} stroke-width={markFrame.strokeWidth} fill="none" stroke={paint} />
+  <g fill={paint}>
+    <path d={markTop} />
+    {markStripes.map((d) => <path d={d} />)}
+    <path d={markBottom} />
+  </g>
+</svg>

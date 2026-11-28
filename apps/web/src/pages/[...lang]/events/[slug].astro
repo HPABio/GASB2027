@@ -1,0 +1,66 @@
+---
+import Base from "@/layouts/Base.astro";
+import RichText from "@/components/RichText.astro";
+import { getContent, isUpcoming } from "@/lib/content";
+import { formatRange, loc, localePath, locales, t, type Locale } from "@/i18n";
+import { richTextToPlain } from "@/lib/richtext";
+import { CalendarDays, MapPin, ArrowUpRight, ArrowLeft, CalendarPlus } from "@lucide/astro";
+
+export async function getStaticPaths() {
+  const c = await getContent();
+  return locales.flatMap((locale) => c.events.map((event) => ({ params: { lang: locale === "en" ? undefined : locale, slug: event.slug }, props: { locale, event } })));
+}
+const { locale, event: e } = Astro.props as { locale: Locale; event: Awaited<ReturnType<typeof getContent>>["events"][number] };
+const title = loc(e.title, locale);
+const upcoming = isUpcoming(e);
+const where = [e.venue, e.city, e.country].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
+const kindLabel = t(locale, `events.kind.${e.kind}`);
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  name: title,
+  startDate: e.start,
+  endDate: e.end,
+  eventAttendanceMode: e.format === "online" ? "https://schema.org/OnlineEventAttendanceMode" : "https://schema.org/OfflineEventAttendanceMode",
+  eventStatus: "https://schema.org/EventScheduled",
+  location: e.format === "online" ? { "@type": "VirtualLocation", url: e.website } : { "@type": "Place", name: e.venue ?? e.city, address: where },
+  description: richTextToPlain(loc(e.summary, locale)),
+  url: e.website,
+};
+---
+<Base locale={locale} title={title} description={loc(e.summary, locale)} image={e.image?.src} jsonLd={jsonLd}>
+  <article>
+    <header class="border-b">
+      <div class="container-page pt-10 pb-12 md:pt-14">
+        <a href={localePath(locale, "/events/")} class="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground"><ArrowLeft class="size-4" aria-hidden="true" />{t(locale, "events.back")}</a>
+        <p class="mt-6 inline-flex rounded-full bg-accent px-3 py-1 text-sm font-semibold text-accent-foreground">{kindLabel}</p>
+        <h1 class="heading-1 mt-4 max-w-[24ch] text-aubergine dark:text-white">{title}</h1>
+        <dl class="mt-8 grid gap-4 sm:grid-cols-2 lg:max-w-3xl">
+          <div class="flex gap-3">
+            <CalendarDays class="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
+            <div><dt class="text-sm text-muted-foreground">{t(locale, "events.when")}</dt><dd class="font-semibold">{formatRange(e.start, e.end, locale)}{e.timeLabel && <span class="block font-normal text-muted-foreground">{e.timeLabel}</span>}</dd></div>
+          </div>
+          {(where || e.format === "online") && (
+            <div class="flex gap-3">
+              <MapPin class="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
+              <div><dt class="text-sm text-muted-foreground">{t(locale, "events.where")}</dt><dd class="font-semibold">{where || t(locale, "events.format.online")}</dd></div>
+            </div>
+          )}
+        </dl>
+        <div class="mt-8 flex flex-wrap gap-3">
+          {e.website && (
+            <a href={e.website.startsWith("/") ? localePath(locale, e.website) : e.website} target={e.website.startsWith("http") ? "_blank" : undefined} rel="noopener" class="inline-flex h-11 items-center gap-2 rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "events.website")}<ArrowUpRight class="size-4" aria-hidden="true" /></a>
+          )}
+          {upcoming && e.start && (
+            <a href={`/events/${e.slug}.ics`} download class="inline-flex h-11 items-center gap-2 rounded-md border border-foreground/20 px-5 font-semibold hover:border-primary hover:text-primary"><CalendarPlus class="size-4" aria-hidden="true" />{t(locale, "events.addToCalendar")}</a>
+          )}
+        </div>
+        {!upcoming && <p class="mt-6 text-sm text-muted-foreground">{t(locale, "events.finished")}</p>}
+      </div>
+    </header>
+    <div class="container-page grid gap-12 py-14 lg:grid-cols-[1fr_22rem]">
+      <RichText value={loc(e.body, locale)} locale={locale} />
+      {e.image && <img src={e.image.src} alt="" width={e.image.width} height={e.image.height} class="box-frame h-auto w-full self-start border" loading="lazy" />}
+    </div>
+  </article>
+</Base>

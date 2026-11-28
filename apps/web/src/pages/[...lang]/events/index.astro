@@ -1,0 +1,91 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import EventRow from "@/components/events/EventRow.astro";
+import { getContent, sortEvents } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { Search } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const { upcoming, past } = sortEvents(c.events);
+const years = [...new Set(past.map((e) => (e.start ?? "").slice(0, 4)))].filter(Boolean);
+const kinds = ["gasb", "partner", "community"] as const;
+const text = (e: (typeof c.events)[number]) => [loc(e.title, locale), e.city, e.country, e.venue].filter(Boolean).join(" ").toLowerCase();
+---
+<Base locale={locale} title={t(locale, "events.title")} description={t(locale, "events.intro")}>
+  <PageHeader locale={locale} title={t(locale, "events.title")} intro={t(locale, "events.intro")} crumbs={[{ label: t(locale, "nav.activities"), href: localePath(locale, "/activities/") }, { label: t(locale, "events.title"), href: localePath(locale, "/events/") }]} />
+
+  <div class="container-page py-12" data-events>
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div class="flex flex-wrap gap-2" role="group" aria-label={t(locale, "common.filter")}>
+        <button type="button" data-kind="all" aria-pressed="true" class="h-9 rounded-full border px-4 text-sm font-semibold aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background">{t(locale, "events.all")}</button>
+        {kinds.map((k) => (
+          <button type="button" data-kind={k} aria-pressed="false" class="h-9 rounded-full border px-4 text-sm font-semibold hover:border-foreground/40 aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background">{t(locale, `events.kind.${k}`)}</button>
+        ))}
+      </div>
+      <label class="relative block w-full md:w-72">
+        <span class="sr-only">{t(locale, "events.search")}</span>
+        <Search class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+        <input type="search" data-search placeholder={t(locale, "events.search")} class="h-10 w-full rounded-md border border-input bg-background pr-3 pl-9 text-[0.95rem] outline-none focus:border-primary" />
+      </label>
+    </div>
+    <p class="mt-4 text-sm text-muted-foreground" aria-live="polite" data-count></p>
+
+    <section class="mt-10" aria-labelledby="upcoming">
+      <h2 id="upcoming" class="heading-2">{t(locale, "events.upcoming")}</h2>
+      {upcoming.length === 0 ? (
+        <p class="mt-4 max-w-[60ch] rounded-xl border border-dashed p-6 text-muted-foreground">{t(locale, "events.none")}</p>
+      ) : (
+        <div class="mt-4 divide-y border-y">
+          {upcoming.map((e) => <div data-event data-kind={e.kind} data-text={text(e)}><EventRow event={e} locale={locale} /></div>)}
+        </div>
+      )}
+    </section>
+
+    <section class="mt-16" aria-labelledby="past">
+      <h2 id="past" class="heading-2">{t(locale, "events.past")}</h2>
+      {years.map((y) => (
+        <div class="mt-8" data-year>
+          <h3 class="text-sm font-semibold text-muted-foreground tabular">{y}</h3>
+          <div class="mt-2 divide-y border-y">
+            {past.filter((e) => e.start?.startsWith(y)).map((e) => <div data-event data-kind={e.kind} data-text={text(e)}><EventRow event={e} locale={locale} /></div>)}
+          </div>
+        </div>
+      ))}
+    </section>
+  </div>
+</Base>
+
+<script define:vars={{ countTpl: t(locale, "events.results") }}>
+  const root = document.querySelector("[data-events]");
+  if (root) {
+    let kind = "all";
+    let q = "";
+    const rows = [...root.querySelectorAll("[data-event]")];
+    const count = root.querySelector("[data-count]");
+    const apply = () => {
+      let n = 0;
+      for (const r of rows) {
+        const show = (kind === "all" || r.dataset.kind === kind) && (!q || r.dataset.text.includes(q));
+        r.hidden = !show;
+        if (show) n++;
+      }
+      root.querySelectorAll("[data-year]").forEach((y) => (y.hidden = ![...y.querySelectorAll("[data-event]")].some((r) => !r.hidden)));
+      count.textContent = kind === "all" && !q ? "" : countTpl.replace("{n}", n);
+    };
+    root.querySelectorAll("[data-kind]").forEach((b) => {
+      if (b.tagName !== "BUTTON") return;
+      b.addEventListener("click", () => {
+        kind = b.dataset.kind;
+        root.querySelectorAll("button[data-kind]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        apply();
+      });
+    });
+    root.querySelector("[data-search]").addEventListener("input", (e) => {
+      q = e.target.value.trim().toLowerCase();
+      apply();
+    });
+  }
+</script>

@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "politics",
+    "name": {
+      "en": "Politics",
+      "de": "Politik"
+    }
+  },
+  {
+    "slug": "events",
+    "name": {
+      "en": "Events",
+      "de": "Veranstaltungen"
+    }
+  },
+  {
+    "slug": "association",
+    "name": {
+      "en": "Association",
+      "de": "Verein"
+    }
+  },
+  {
+    "slug": "community",
+    "name": {
+      "en": "Community",
+      "de": "Community"
+    }
+  },
+  {
+    "slug": "oekoprog",
+    "name": {
+      "en": "GASB meets ÖkoProg",
+      "de": "GASB meets ÖkoProg"
+    }
+  }
+]

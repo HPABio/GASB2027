@@ -1,0 +1,36 @@
+---
+import { germanyMap, cityMarkers } from "@/lib/geo";
+import type { Lab, MasterProgram } from "@gasb/content/types";
+interface Props {
+  labs: Lab[];
+  programs: MasterProgram[];
+  class?: string;
+  label: string;
+  labelCities?: number;
+}
+const { labs, programs, class: cls, label, labelCities = 6 } = Astro.props;
+const frame = germanyMap(520, 700);
+const labMarkers = cityMarkers(labs, frame);
+const progMarkers = programs.map((p) => {
+  const [x, y] = frame.project(p.lng, p.lat);
+  return { x, y, p };
+});
+const labeled = new Set(labMarkers.slice(0, labelCities).map((m) => m.city));
+const r = (n: number) => 4 + Math.sqrt(n) * 4;
+---
+<svg viewBox={`0 0 ${frame.width} ${frame.height}`} class={cls} role="img" aria-label={label}>
+  <path d={frame.germany} class="fill-mist stroke-border" stroke-width="1.2" />
+  {labMarkers.map((m) => (
+    <g>
+      <circle cx={m.x} cy={m.y} r={r(m.count) + 5} class="fill-primary/12" />
+      <circle cx={m.x} cy={m.y} r={r(m.count)} class="fill-primary" />
+      {m.count > 1 && <text x={m.x} y={m.y + 4} text-anchor="middle" class="fill-white text-[11px] font-bold">{m.count}</text>}
+      {labeled.has(m.city) && (
+        <text x={m.x + r(m.count) + 7} y={m.y + 4} class="fill-foreground text-[13px] font-semibold" paint-order="stroke" stroke="var(--background)" stroke-width="4" stroke-linejoin="round">{m.city}</text>
+      )}
+    </g>
+  ))}
+  {progMarkers.map(({ x, y }) => (
+    <rect x={x - 6} y={y - 6} width="12" height="12" transform={`rotate(45 ${x} ${y})`} class="fill-background stroke-plum dark:stroke-[#f2c6dd]" stroke-width="2.5" />
+  ))}
+</svg>

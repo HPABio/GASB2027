@@ -1,0 +1,282 @@
+[
+  {
+    "id": 11,
+    "name": "Florian Hänsel",
+    "url": "",
+    "description": "",
+    "link": "https://gasb.de/author/uhaensel/",
+    "slug": "uhaensel",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/8dfd5bca31f87fbab60de64ade70db2d076536c92307cebe8673c6769a0b67a7?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/8dfd5bca31f87fbab60de64ade70db2d076536c92307cebe8673c6769a0b67a7?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/8dfd5bca31f87fbab60de64ade70db2d076536c92307cebe8673c6769a0b67a7?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "is_super_admin": false,
+    "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": "",
+      "launch_your_store_tour_hidden": "",
+      "coming_soon_banner_dismissed": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users/11",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "name": "GASB",
+    "url": "https://gasb.de",
+    "description": "",
+    "link": "https://gasb.de/author/gasb_steering/",
+    "slug": "gasb_steering",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/23f94e86feeedf61b6f2ed5b9a4ca82b4e7a1838254dca1b5ed7368f4a8b19fb?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/23f94e86feeedf61b6f2ed5b9a4ca82b4e7a1838254dca1b5ed7368f4a8b19fb?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/23f94e86feeedf61b6f2ed5b9a4ca82b4e7a1838254dca1b5ed7368f4a8b19fb?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "is_super_admin": true,
+    "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": "",
+      "launch_your_store_tour_hidden": "",
+      "coming_soon_banner_dismissed": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Michael Burgis",
+    "url": "https://gasb.de",
+    "description": "",
+    "link": "https://gasb.de/author/mburgis/",
+    "slug": "mburgis",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/4be9df78f2dcb7a48d88c0141a9196f21cbf22539359455bd1655d4f61eb7e08?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/4be9df78f2dcb7a48d88c0141a9196f21cbf22539359455bd1655d4f61eb7e08?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/4be9df78f2dcb7a48d88c0141a9196f21cbf22539359455bd1655d4f61eb7e08?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "is_super_admin": true,
+    "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "{\"products\":2,\"payments\":1}",
+      "help_panel_highlight_shown": "\"yes\"",
+      "android_app_banner_dismissed": "",
+      "launch_your_store_tour_hidden": "",
+      "coming_soon_banner_dismissed": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users/2",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "name": "Praarthanaa Jaisankar",
+    "url": "",
+    "description": "",
+    "link": "https://gasb.de/author/pjaisankar/",
+    "slug": "pjaisankar",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/8b09169a18d283ecc9500a8b90ac6950d409092c95905f7d4670b11aee13563f?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/8b09169a18d283ecc9500a8b90ac6950d409092c95905f7d4670b11aee13563f?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/8b09169a18d283ecc9500a8b90ac6950d409092c95905f7d4670b11aee13563f?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "is_super_admin": false,
+    "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": "",
+      "launch_your_store_tour_hidden": "",
+      "coming_soon_banner_dismissed": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users/18",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "name": "Tim Render",
+    "url": "",
+    "description": "",
+    "link": "https://gasb.de/author/trender/",
+    "slug": "trender",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/e8f543c1d2f67d0b00bd5a89e88a964b30921817f8b1c9be3ffa46e99807b514?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/e8f543c1d2f67d0b00bd5a89e88a964b30921817f8b1c9be3ffa46e99807b514?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/e8f543c1d2f67d0b00bd5a89e88a964b30921817f8b1c9be3ffa46e99807b514?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "is_super_admin": false,
+    "woocommerce_meta": {
+      "variable_product_tour_shown": "",
+      "activity_panel_inbox_last_read": "",
+      "activity_panel_reviews_last_read": "",
+      "categories_report_columns": "",
+      "coupons_report_columns": "",
+      "customers_report_columns": "",
+      "orders_report_columns": "",
+      "products_report_columns": "",
+      "revenue_report_columns": "",
+      "taxes_report_columns": "",
+      "variations_report_columns": "",
+      "dashboard_sections": "",
+      "dashboard_chart_type": "",
+      "dashboard_chart_interval": "",
+      "dashboard_leaderboard_rows": "",
+      "homepage_layout": "",
+      "homepage_stats": "",
+      "task_list_tracked_started_tasks": "",
+      "help_panel_highlight_shown": "",
+      "android_app_banner_dismissed": "",
+      "launch_your_store_tour_hidden": "",
+      "coming_soon_banner_dismissed": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users/14",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  }
+]

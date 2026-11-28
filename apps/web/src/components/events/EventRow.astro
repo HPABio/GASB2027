@@ -1,0 +1,32 @@
+---
+import type { Event } from "@gasb/content/types";
+import { formatDate, formatRange, loc, localePath, t, type Locale } from "@/i18n";
+interface Props {
+  event: Event;
+  locale: Locale;
+  compact?: boolean;
+  headingLevel?: "h2" | "h3";
+}
+const { event, locale, compact = false, headingLevel: H = "h3" } = Astro.props;
+const href = localePath(locale, `/events/${event.slug}/`);
+const day = event.start ? formatDate(event.start, locale, { day: "numeric" }) : "–";
+const month = event.start ? formatDate(event.start, locale, { month: "short" }) : "";
+const year = event.start ? event.start.slice(0, 4) : "";
+const where = [event.city, event.country].filter(Boolean).join(", ") || (event.format === "online" ? t(locale, "events.format.online") : "");
+const kindLabel = event.kind === "gasb" ? t(locale, "events.kind.gasb") : event.kind === "partner" ? t(locale, "events.kind.partner") : undefined;
+---
+<article class:list={["group relative grid grid-cols-[4.25rem_1fr] items-start gap-4", compact ? "py-3.5" : "py-5"]}>
+  <div class:list={["flex flex-col items-center rounded-lg border px-1 py-2 text-center leading-none", event.kind === "gasb" ? "border-primary/40 bg-accent/60" : "bg-background"]}>
+    <span class="text-[1.6rem] font-light tabular">{day}</span>
+    <span class="mt-1 text-xs font-semibold text-muted-foreground">{month} {year}</span>
+  </div>
+  <div class="min-w-0">
+    <H class="text-[1.05rem] leading-snug font-semibold text-balance">
+      <a href={href} class="after:absolute after:inset-0 group-hover:text-primary">{loc(event.title, locale)}</a>
+    </H>
+    <p class="mt-1 text-sm text-muted-foreground">
+      <span class="block">{formatRange(event.start, event.end, locale)}</span>{where && <span class="block">{where}</span>}
+    </p>
+    {kindLabel && !compact && <p class="mt-2 inline-flex rounded-full bg-accent px-2.5 py-0.5 text-xs font-semibold text-accent-foreground">{kindLabel}</p>}
+  </div>
+</article>
