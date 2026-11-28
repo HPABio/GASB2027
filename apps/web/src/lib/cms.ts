@@ -76,7 +76,7 @@ function block(b: Doc): T.Block | null {
   }
 }
 
-export async function loadFromCms(base: string, fallback: T.Snapshot): Promise<T.Snapshot> {
+export async function loadFromCms(base: string, _fallback?: T.Snapshot): Promise<T.Snapshot> {
   const [settings, home, membership, categories, posts, events, conferences, people, labs, programs, partners, jobs, pages, redirects, chapters, glossary, milestones, applications, faqs, quiz] = await Promise.all([
     get(base, "globals/settings?locale=all&depth=1"),
     get(base, "globals/home?locale=all&depth=1"),

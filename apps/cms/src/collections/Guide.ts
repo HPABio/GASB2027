@@ -24,8 +24,8 @@ export const GuideChapters: CollectionConfig = {
     {
       name: "interactive",
       type: "select",
-      admin: { description: "Interactive module shown in this chapter" },
-      options: ["dna-to-function", "parts-builder", "dbtl-cycle", "toolbox", "applications", "timeline", "safety-layers", "regulation-flow", "careers", "myths"].map((v) => ({ label: v, value: v })),
+      admin: { description: "Interactive module shown at the end of the chapter. To place a module inside the text, write a paragraph like ::interactive[toolbox]" },
+      options: ["definitions", "parts-builder", "dbtl-cycle", "analogies", "toolbox", "circuits", "applications", "safety-layers", "regulation-flow", "myths", "timeline"].map((v) => ({ label: v, value: v })),
     },
     { name: "readingMinutes", type: "number", defaultValue: 5 },
     { name: "sources", type: "array", fields: [{ type: "row", fields: [{ name: "label", type: "text", required: true }, { name: "url", type: "text", required: true }] }] },

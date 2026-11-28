@@ -81,6 +81,7 @@ export interface Config {
     milestones: Milestone;
     applications: Application;
     faqs: Faq;
+    quiz: Quiz;
     jobs: Job;
     'contact-messages': ContactMessage;
     media: Media;
@@ -107,6 +108,7 @@ export interface Config {
     milestones: MilestonesSelect<false> | MilestonesSelect<true>;
     applications: ApplicationsSelect<false> | ApplicationsSelect<true>;
     faqs: FaqsSelect<false> | FaqsSelect<true>;
+    quiz: QuizSelect<false> | QuizSelect<true>;
     jobs: JobsSelect<false> | JobsSelect<true>;
     'contact-messages': ContactMessagesSelect<false> | ContactMessagesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
@@ -759,20 +761,21 @@ export interface GuideChapter {
     [k: string]: unknown;
   } | null;
   /**
-   * Interactive module shown in this chapter
+   * Interactive module shown at the end of the chapter. To place a module inside the text, write a paragraph like ::interactive[toolbox]
    */
   interactive?:
     | (
-        | 'dna-to-function'
+        | 'definitions'
         | 'parts-builder'
         | 'dbtl-cycle'
+        | 'analogies'
         | 'toolbox'
+        | 'circuits'
         | 'applications'
-        | 'timeline'
         | 'safety-layers'
         | 'regulation-flow'
-        | 'careers'
         | 'myths'
+        | 'timeline'
       )
     | null;
   readingMinutes?: number | null;
@@ -879,6 +882,23 @@ export interface Faq {
     [k: string]: unknown;
   } | null;
   topic: 'synbio' | 'safety' | 'membership';
+  /**
+   * Part of the URL. Lowercase letters, numbers and dashes.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "quiz".
+ */
+export interface Quiz {
+  id: number;
+  statement: string;
+  verdict: 'myth' | 'fact' | 'nuance';
+  explanation: string;
+  source?: string | null;
   /**
    * Part of the URL. Lowercase letters, numbers and dashes.
    */
@@ -1056,6 +1076,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'faqs';
         value: number | Faq;
+      } | null)
+    | ({
+        relationTo: 'quiz';
+        value: number | Quiz;
       } | null)
     | ({
         relationTo: 'jobs';
@@ -1556,6 +1580,19 @@ export interface FaqsSelect<T extends boolean = true> {
   q?: T;
   a?: T;
   topic?: T;
+  slug?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "quiz_select".
+ */
+export interface QuizSelect<T extends boolean = true> {
+  statement?: T;
+  verdict?: T;
+  explanation?: T;
+  source?: T;
   slug?: T;
   updatedAt?: T;
   createdAt?: T;

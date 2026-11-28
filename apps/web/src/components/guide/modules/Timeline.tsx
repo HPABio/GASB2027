@@ -20,7 +20,7 @@ const T = { title: { en: "Seventy years of synthetic biology", de: "Siebzig Jahr
 
 export default function Timeline({ lang, items }: { lang: Lang; items: MilestoneView[] }) {
   const [cat, setCat] = React.useState("all");
-  const shown = items.filter((m) => cat === "all" || m.category === cat).sort((a, b) => a.year - b.year);
+  const shown = items.filter((m) => cat === "all" || m.category === cat).sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
   return (
     <ModuleFrame title={T.title[lang]} hint={T.hint[lang]} lang={lang}>
       <div className="flex flex-wrap gap-2" role="group" aria-label={T.hint[lang]}>

@@ -204,12 +204,10 @@ Im Dezember 2024 warnte eine Gruppe von Wissenschaftler:innen in *Science* davor
 
 Work with genetically modified organisms in labs and production plants falls under the **Gentechnikgesetz (GenTG)** and its safety ordinance (**GenTSV**). They implement the EU directive on contained use (2009/41/EC). Work is sorted into four **safety levels (S1–S4)**:
 
-| Level | Risk | Paperwork | Start |
-|---|---|---|---|
-| S1 | none, by current science | notification (*Anzeige*) | immediately |
-| S2 | low | registration (*Anmeldung*) | after 45 days |
-| S3 | moderate | permit (*Genehmigung*) | after approval (90-day processing period) |
-| S4 | high | permit (*Genehmigung*) | after approval (90-day processing period) |
+- **S1**: no risk by current science. A notification (*Anzeige*) is enough; work can start immediately.
+- **S2**: low risk. A registration (*Anmeldung*); work can start after 45 days.
+- **S3**: moderate risk. A permit (*Genehmigung*), with a 90-day processing period.
+- **S4**: high risk. A permit (*Genehmigung*), with a 90-day processing period.
 
 The procedures are run by the authorities of the federal states (*Länder*). The **Central Committee on Biological Safety (ZKBS)**, with 20 members and 20 deputies and an office at the federal agency BVL, advises on how to classify organisms and work. Project leaders and biosafety officers must complete a recognised two-day course and refresh it at least every five years.
 
@@ -242,12 +240,10 @@ Some things are simply forbidden: biological weapons are banned under the War We
 
 Arbeiten mit gentechnisch veränderten Organismen in Laboren und Produktionsanlagen fallen unter das **Gentechnikgesetz (GenTG)** und die **Gentechnik-Sicherheitsverordnung (GenTSV)**. Sie setzen die EU-Richtlinie über die Anwendung in geschlossenen Systemen (2009/41/EG) um. Arbeiten werden in vier **Sicherheitsstufen (S1–S4)** eingeteilt:
 
-| Stufe | Risiko | Verfahren | Beginn |
-|---|---|---|---|
-| S1 | keines nach Stand der Wissenschaft | Anzeige | sofort |
-| S2 | gering | Anmeldung | nach 45 Tagen |
-| S3 | mäßig | Genehmigung | nach Erteilung (Bearbeitungsfrist 90 Tage) |
-| S4 | hoch | Genehmigung | nach Erteilung (Bearbeitungsfrist 90 Tage) |
+- **S1**: kein Risiko nach Stand der Wissenschaft. Eine Anzeige genügt; die Arbeit darf sofort beginnen.
+- **S2**: geringes Risiko. Eine Anmeldung; Beginn nach 45 Tagen.
+- **S3**: mäßiges Risiko. Eine Genehmigung, mit einer Bearbeitungsfrist von 90 Tagen.
+- **S4**: hohes Risiko. Eine Genehmigung, mit einer Bearbeitungsfrist von 90 Tagen.
 
 Die Verfahren führen die Behörden der Länder. Die **Zentrale Kommission für die Biologische Sicherheit (ZKBS)** mit 20 Mitgliedern und 20 Stellvertretungen und einer Geschäftsstelle beim BVL berät, wie Organismen und Arbeiten einzustufen sind. Projektleitungen und Beauftragte für die Biologische Sicherheit müssen einen anerkannten zweitägigen Kurs absolvieren und ihn mindestens alle fünf Jahre auffrischen.
 

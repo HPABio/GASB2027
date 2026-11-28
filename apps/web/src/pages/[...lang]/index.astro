@@ -22,14 +22,13 @@ const cityCounts = Object.entries(c.labs.reduce<Record<string, number>>((a, l) =
   .slice(0, 6);
 const pillarIcons = [MessagesSquare, Landmark, Map, BookOpen];
 const chapters = [...c.guide.chapters].sort((a, b) => a.order - b.order);
-const minFee = Math.min(...c.membership.fees.map((f) => f.amount));
 ---
 <Base locale={locale}>
   <!-- HERO -->
   <section class="relative overflow-hidden border-b">
     <div class="container-page grid items-center gap-10 py-14 md:py-20 lg:grid-cols-[1.25fr_0.75fr] lg:py-24">
       <div class="relative z-10">
-        <h1 class="display-1 max-w-[14ch] text-aubergine dark:text-white">{loc(c.home.heroTitle, locale)}</h1>
+        <h1 class:list={["display-1 text-aubergine dark:text-white", locale === "de" ? "max-w-[18ch]" : "max-w-[14ch]"]}>{loc(c.home.heroTitle, locale)}</h1>
         <p class="lead mt-7">{loc(c.home.heroBody, locale)}</p>
         <div class="mt-9 flex flex-wrap gap-3">
           <a href={L("/membership/")} class="inline-flex h-12 items-center rounded-md bg-primary px-6 text-base font-semibold text-primary-foreground transition-colors hover:bg-berry dark:hover:bg-[#f06aae]">
@@ -40,7 +39,7 @@ const minFee = Math.min(...c.membership.fees.map((f) => f.amount));
           </a>
         </div>
       </div>
-      <div class="pointer-events-none relative -mx-4 flex h-[22rem] justify-center sm:h-[28rem] lg:h-[34rem]">
+      <div class="pointer-events-none relative -mx-4 -mt-4 flex h-[14rem] justify-center sm:h-[24rem] lg:mt-0 lg:h-[34rem]">
         <HelixRibbon client:idle bands={15} className="h-full w-auto" />
       </div>
     </div>

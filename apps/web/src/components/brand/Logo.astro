@@ -13,6 +13,6 @@ const { class: className, inverted = false, showName = true, name = "German Asso
   <Mark class="hidden h-9 w-auto shrink-0 text-[#f2c6dd] dark:block" variant="mono" />
   <span class="flex flex-col leading-none">
     <span class:list={["text-[1.55rem] font-[250] tracking-[0.04em]", inverted ? "text-white" : "text-aubergine dark:text-white"]}>GASB</span>
-    {showName && <span class="mt-1 hidden max-w-[11rem] text-[0.62rem] leading-tight font-medium text-muted-foreground sm:block">{name}</span>}
+    {showName && <span class="mt-1 hidden max-w-[11rem] text-[0.62rem] leading-tight font-medium text-muted-foreground [hyphens:none] sm:block">{name}</span>}
   </span>
 </span>
