@@ -85,79 +85,14 @@
             "en": "Ron Milo"
           }
         }
-      },
-      {
-        "name": "Birte Höcker",
-        "affiliation": "University of Bayreuth",
-        "url": "https://www.proteindesign.uni-bayreuth.de/en/index.html",
-        "photo": {
-          "src": "/media/2022/12/Birte-rund-w480.webp",
-          "width": 480,
-          "height": 480,
-          "alt": {
-            "en": "Birte Höcker"
-          }
-        }
-      },
-      {
-        "name": "Wilfried Weber",
-        "affiliation": "University of Freiburg",
-        "url": "https://www.bioss.uni-freiburg.de/groups/synthetic-biology/group-members/",
-        "photo": {
-          "src": "/media/2023/02/weber-rund-w480.webp",
-          "width": 480,
-          "height": 480,
-          "alt": {
-            "en": "Wilfried Weber"
-          }
-        }
-      },
-      {
-        "name": "Roman Jerala",
-        "affiliation": "National Institute of Chemistry Ljubljana",
-        "url": "https://www.ki.si/en/departments/d12-department-of-synthetic-biology-and-immunology/",
-        "photo": {
-          "src": "/media/2022/12/Jerala-rund-w480.webp",
-          "width": 480,
-          "height": 480,
-          "alt": {
-            "en": "Roman Jerala"
-          }
-        }
-      },
-      {
-        "name": "Alison Smith",
-        "affiliation": "University of Cambridge",
-        "url": "https://www.engbio.cam.ac.uk/news/synbio-sri-collaborator-alison-smith-featured-on-bbcs-the-life-scientific",
-        "photo": {
-          "src": "/media/2023/02/Alison-rund-w480.webp",
-          "width": 480,
-          "height": 480,
-          "alt": {
-            "en": "Alison Smith"
-          }
-        }
-      },
-      {
-        "name": "Ron Milo",
-        "affiliation": "Weizmann Institute of Science",
-        "url": "https://www.weizmann.ac.il/plants/Milo/home",
-        "photo": {
-          "src": "/media/2023/02/Milo-rund-w480.webp",
-          "width": 480,
-          "height": 480,
-          "alt": {
-            "en": "Ron Milo"
-          }
-        }
       }
     ],
     "image": {
-      "src": "/media/2022/12/GASB_DBIO-Header.webp",
-      "width": 800,
-      "height": 218,
+      "src": "/media/2023/02/GASB7-Organizers.webp",
+      "width": 1500,
+      "height": 326,
       "alt": {
-        "en": "GASB 7 × Designer Biology"
+        "en": "GASB 7 × Designer Biology organisers"
       }
     }
   },

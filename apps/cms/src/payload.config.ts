@@ -1,6 +1,6 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { buildConfig, type DatabaseAdapterResult } from "payload";
+import { buildConfig, type DatabaseAdapterObj } from "payload";
 import { sqliteAdapter } from "@payloadcms/db-sqlite";
 import { postgresAdapter } from "@payloadcms/db-postgres";
 import { lexicalEditor } from "@payloadcms/richtext-lexical";
@@ -32,7 +32,7 @@ const webUrl = process.env.WEB_URL ?? "http://localhost:4321";
 const serverURL = process.env.PAYLOAD_PUBLIC_SERVER_URL ?? "http://localhost:3001";
 
 /** SQLite for local work and small deployments, Postgres when DATABASE_URI points to one. */
-function database(): DatabaseAdapterResult {
+function database(): DatabaseAdapterObj {
   if (/^postgres(ql)?:\/\//.test(databaseUri)) return postgresAdapter({ pool: { connectionString: databaseUri } });
   return sqliteAdapter({ client: { url: databaseUri, authToken: process.env.DATABASE_AUTH_TOKEN } });
 }

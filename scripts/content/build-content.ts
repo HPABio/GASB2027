@@ -349,7 +349,8 @@ for (const [i, c] of (confJson.en as any[]).entries()) {
       const titleCase = name.toLowerCase().replace(/(^|\s|-)\S/g, (c: string) => c.toUpperCase());
       const aff = lines.filter((l: string) => !l.startsWith("#") && !l.startsWith("[")).join(" ").replace(/\s+/g, " ").trim();
       const url = blocks[i + 2]?.type === "button" ? blocks[i + 2].href : undefined;
-      keynotes.push({ name: titleCase, affiliation: fix(aff), url, photo: await image(b.src, titleCase, 480) });
+      // the old page repeated each speaker for desktop and mobile layouts
+      if (!keynotes.some((k) => k.name === titleCase)) keynotes.push({ name: titleCase, affiliation: fix(aff), url, photo: await image(b.src, titleCase, 480) });
     }
   }
   conferences.unshift({
@@ -368,7 +369,8 @@ for (const [i, c] of (confJson.en as any[]).entries()) {
     },
     topics: [],
     keynotes,
-    image: await image("https://gasb.de/wp-content/uploads/2022/12/GASB_DBIO-Header.png", "GASB 7 × Designer Biology"),
+    // the old header image is white-on-transparent and unreadable on a light page; use the organisers' banner
+    image: await image("https://gasb.de/wp-content/uploads/2023/02/GASB7-Organizers.png", "GASB 7 × Designer Biology organisers"),
   });
 }
 conferences.sort((a, b) => b.year - a.year);
