@@ -8,7 +8,7 @@ import { localePath, type Locale } from "@/i18n";
 
 marked.setOptions({ gfm: true, breaks: false });
 
-const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const esc = (v: unknown) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 type LexNode = { type: string; children?: LexNode[]; [k: string]: any };
 
@@ -62,6 +62,9 @@ function lexical(nodes: LexNode[] | undefined, locale: Locale, cmsUrl = ""): str
           return "<hr>";
         case "upload": {
           const v = n.value ?? {};
+          const pickL = (x: any) => (x && typeof x === "object" ? (x[locale] ?? x.en ?? "") : (x ?? ""));
+          v.alt = pickL(v.alt);
+          v.caption = pickL(v.caption);
           const src = v.url?.startsWith("http") ? v.url : `${cmsUrl}${v.url ?? ""}`;
           return `<figure><img src="${esc(src)}" alt="${esc(v.alt ?? "")}" width="${v.width ?? ""}" height="${v.height ?? ""}" loading="lazy" decoding="async">${v.caption ? `<figcaption>${esc(v.caption)}</figcaption>` : ""}</figure>`;
         }

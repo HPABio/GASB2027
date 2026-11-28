@@ -25,3 +25,8 @@ data/crawl/raw/media/
 *.log
 playwright-report/
 test-results/
+
+# alternate build outputs
+dist-*/
+apps/cms/AGENTS.md
+apps/cms/next-env.d.ts
