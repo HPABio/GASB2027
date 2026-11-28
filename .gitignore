@@ -1,0 +1,27 @@
+# deps & builds
+node_modules/
+dist/
+.astro/
+.next/
+.turbo/
+*.tsbuildinfo
+.cache/
+
+# env & local data
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.sqlite
+apps/cms/media/
+
+# raw crawl (regenerate with `bun run crawl`) — keep API dumps + sitemaps
+data/crawl/raw/html/
+data/crawl/raw/media/
+
+# misc
+.DS_Store
+*.log
+playwright-report/
+test-results/
