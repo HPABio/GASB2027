@@ -1,0 +1,93 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import type { ProgramFact } from "@gasb/content/types";
+import { ArrowUpRight, MapPin } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const programs = [...c.programs].sort((a, b) => a.city.localeCompare(b.city));
+const renderValue = (f: ProgramFact) => loc(f.value, locale).split("\n").filter(Boolean);
+const cell = (s?: string) => s ?? "–";
+---
+<Base locale={locale} title={t(locale, "nav.atlas.masters")} description={t(locale, "nav.atlas.masters.desc")}>
+  <PageHeader locale={locale} title={t(locale, "nav.atlas.masters")} intro={`${t(locale, "nav.atlas.masters.desc")}. ${t(locale, "atlas.programFeature")}`} crumbs={[{ label: t(locale, "nav.atlas"), href: localePath(locale, "/atlas/") }, { label: t(locale, "nav.atlas.masters"), href: localePath(locale, "/atlas/masters/") }]} />
+
+  <section class="container-page py-12" aria-labelledby="compare">
+    <h2 id="compare" class="heading-2">{t(locale, "atlas.compare")}</h2>
+    <div class="mt-6 overflow-x-auto rounded-xl border">
+      <table class="w-full min-w-[48rem] text-left text-[0.95rem]">
+        <thead class="bg-mist text-sm">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-semibold">{t(locale, "nav.atlas.masters")}</th>
+            <th scope="col" class="px-4 py-3 font-semibold">{t(locale, "atlas.duration")}</th>
+            <th scope="col" class="px-4 py-3 font-semibold">{t(locale, "atlas.language")}</th>
+            <th scope="col" class="px-4 py-3 font-semibold">{t(locale, "atlas.focus")}</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y">
+          {programs.map((p) => (
+            <tr>
+              <th scope="row" class="px-4 py-3 align-top font-normal"><a href={`#${p.slug}`} class="font-semibold hover:text-primary">{p.degree}</a><span class="block text-sm text-muted-foreground">{p.university}, {p.city}</span></th>
+              <td class="px-4 py-3 align-top">{cell(p.duration)}</td>
+              <td class="px-4 py-3 align-top">{cell(p.language && loc(p.language, locale))}</td>
+              <td class="px-4 py-3 align-top">{cell(p.synbioFocus && loc(p.synbioFocus, locale))}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {programs.map((p) => (
+    <section id={p.slug} class="container-page scroll-mt-24 border-t py-14" aria-labelledby={`${p.slug}-h`}>
+      <div class="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
+        <div>
+          <p class="inline-flex items-center gap-1.5 font-semibold text-primary"><MapPin class="size-4" aria-hidden="true" />{p.city}</p>
+          <h2 id={`${p.slug}-h`} class="heading-2 mt-2">{p.degree}</h2>
+          <p class="mt-1 text-lg text-muted-foreground">{p.university}</p>
+          {p.topics.length > 0 && (
+            <ul class="mt-6 flex flex-wrap gap-2">
+              {p.topics.map((topic) => <li class="rounded-full bg-accent px-3 py-1 text-sm font-medium text-accent-foreground">{topic}</li>)}
+            </ul>
+          )}
+          {p.website && <a href={p.website} target="_blank" rel="noopener" class="mt-6 inline-flex h-11 items-center gap-2 rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "atlas.programPage")}<ArrowUpRight class="size-4" aria-hidden="true" /></a>}
+        </div>
+        <div class="grid gap-8">
+          {[
+            [t(locale, "atlas.facts"), p.facts],
+            [t(locale, "atlas.synbio"), p.synbioFacts],
+            [t(locale, "atlas.contact"), p.contact],
+          ].map(([title, facts]) =>
+            (facts as ProgramFact[]).length ? (
+              <div>
+                <h3 class="text-sm font-semibold text-muted-foreground">{title as string}</h3>
+                <dl class="mt-2 divide-y border-y">
+                  {(facts as ProgramFact[]).filter((f) => !/Important Links/.test(f.label.en)).map((f) => (
+                    <div class="grid gap-1 py-2.5 sm:grid-cols-[14rem_1fr] sm:gap-4">
+                      <dt class="text-[0.95rem] font-medium">{loc(f.label, locale)}</dt>
+                      <dd class="text-[0.95rem] text-muted-foreground">
+                        {f.links?.length ? f.links.map((l) => <a href={l.href} target="_blank" rel="noopener" class="link block">{l.text}</a>) : null}
+                        {!f.links?.length && renderValue(f).map((v) => <span class="block">{v}</span>)}
+                        {f.links?.length ? renderValue(f).filter((v) => !f.links!.some((l) => l.text === v)).map((v) => <span class="block">{v}</span>) : null}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ) : null,
+          )}
+        </div>
+      </div>
+    </section>
+  ))}
+  <section class="container-page pt-6">
+    <div class="rounded-2xl bg-accent/60 p-8">
+      <p class="max-w-[60ch] text-lg">{t(locale, "atlas.programSurvey")} {t(locale, "atlas.programFeature")}</p>
+      <a href={localePath(locale, "/contact/?topic=atlas")} class="mt-5 inline-flex h-11 items-center rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "nav.contact")}</a>
+    </div>
+  </section>
+</Base>

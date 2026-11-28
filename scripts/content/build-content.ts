@@ -555,6 +555,7 @@ const snapshot: T.Snapshot = {
   labs,
   programs,
   partners,
+  jobs: [],
   pages: resolvedPages,
   redirects: redirectsJson.filter((r) => r.from !== r.to),
   guide,

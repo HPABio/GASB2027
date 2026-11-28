@@ -18,6 +18,7 @@ import people from "@gasb/content/data/people.json";
 import labs from "@gasb/content/data/labs.json";
 import programs from "@gasb/content/data/programs.json";
 import partners from "@gasb/content/data/partners.json";
+import jobs from "@gasb/content/data/jobs.json";
 import pages from "@gasb/content/data/pages.json";
 import redirects from "@gasb/content/data/redirects.json";
 import guide from "@gasb/content/data/guide.json";
@@ -35,6 +36,7 @@ const snapshot = {
   labs,
   programs,
   partners,
+  jobs,
   pages,
   redirects,
   guide,

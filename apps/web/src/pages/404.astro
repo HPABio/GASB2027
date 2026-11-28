@@ -1,0 +1,26 @@
+---
+import Base from "@/layouts/Base.astro";
+import HelixRibbon from "@/components/brand/HelixRibbon";
+import { localePath, t, type Locale } from "@/i18n";
+const locale: Locale = Astro.url.pathname.startsWith("/de/") ? "de" : "en";
+const links = [
+  [t(locale, "site.home"), "/"],
+  [t(locale, "nav.guide"), "/synbio/"],
+  [t(locale, "nav.atlas"), "/atlas/"],
+  [t(locale, "nav.news"), "/news/"],
+  [t(locale, "nav.activities.events"), "/events/"],
+];
+---
+<Base locale={locale} title={t(locale, "404.title")} noindex>
+  <section class="container-page grid items-center gap-10 py-20 md:grid-cols-[1.4fr_1fr]">
+    <div>
+      <p class="text-7xl font-extralight text-primary">404</p>
+      <h1 class="heading-1 mt-4">{t(locale, "404.title")}</h1>
+      <p class="lead mt-4">{t(locale, "404.body")}</p>
+      <ul class="mt-8 flex flex-wrap gap-2">
+        {links.map(([label, href]) => <li><a href={localePath(locale, href)} class="inline-flex h-10 items-center rounded-full border px-4 font-semibold hover:border-primary hover:text-primary">{label}</a></li>)}
+      </ul>
+    </div>
+    <HelixRibbon client:idle bands={9} className="mx-auto h-72 w-auto" interactive={false} />
+  </section>
+</Base>

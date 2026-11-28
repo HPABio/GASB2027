@@ -151,6 +151,19 @@ export type MasterProgram = {
   contact: ProgramFact[];
 };
 
+export type JobType = "phd" | "postdoc" | "job" | "internship";
+export type Job = {
+  slug: string;
+  title: string;
+  organization: string;
+  location?: string;
+  type: JobType;
+  url?: string;
+  deadline?: string;
+  description?: L;
+  published: string;
+};
+
 export type Partner = { slug: string; name: string; url?: string; logo?: Img; kind: "project" | "collaboration" | "format"; description?: L };
 
 /** Generic CMS-editable page made of blocks. */
@@ -249,6 +262,7 @@ export type Snapshot = {
   labs: Lab[];
   programs: MasterProgram[];
   partners: Partner[];
+  jobs: Job[];
   pages: Page[];
   redirects: { from: string; to: string }[];
   guide: {

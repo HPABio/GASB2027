@@ -1,0 +1,89 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import RichText from "@/components/RichText.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { Search, Globe, Mail, MapPin } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const lastName = (n: string) => n.replace(/^(Prof\.|Dr\.|Jun\.-Prof\.|PD|rer\. nat\.|habil\.|\s)+/g, "").split(" ").at(-1)!;
+const labs = [...c.labs].sort((a, b) => lastName(a.pi).localeCompare(lastName(b.pi), "de"));
+const cities = [...new Set(labs.map((l) => l.city))].sort((a, b) => a.localeCompare(b, "de"));
+---
+<Base locale={locale} title={t(locale, "nav.atlas.labs")} description={t(locale, "nav.atlas.labs.desc")}>
+  <PageHeader locale={locale} title={t(locale, "nav.atlas.labs")} intro={t(locale, "nav.atlas.labs.desc") + "."} crumbs={[{ label: t(locale, "nav.atlas"), href: localePath(locale, "/atlas/") }, { label: t(locale, "nav.atlas.labs"), href: localePath(locale, "/atlas/labs/") }]} />
+  <section class="container-page py-10" data-labs>
+    <div class="flex flex-col gap-3 sm:flex-row">
+      <label class="relative block flex-1">
+        <span class="sr-only">{t(locale, "atlas.searchLabs")}</span>
+        <Search class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+        <input type="search" data-q placeholder={t(locale, "atlas.searchLabs")} class="h-11 w-full rounded-md border border-input bg-background pr-3 pl-9 outline-none focus:border-primary" />
+      </label>
+      <label class="sm:w-64">
+        <span class="sr-only">{t(locale, "atlas.allCities")}</span>
+        <select data-city class="h-11 w-full rounded-md border border-input bg-background px-3 outline-none focus:border-primary">
+          <option value="">{t(locale, "atlas.allCities")}</option>
+          {cities.map((city) => <option value={city}>{city}</option>)}
+        </select>
+      </label>
+    </div>
+    <p class="mt-4 text-sm text-muted-foreground" aria-live="polite" data-count>{t(locale, "atlas.count", { n: labs.length, total: labs.length })}</p>
+    <ul class="mt-8 grid gap-x-10 gap-y-2 lg:grid-cols-2">
+      {labs.map((l) => (
+        <li id={l.slug} data-lab data-city={l.city} data-text={`${l.pi} ${l.institute} ${l.city} ${loc(l.description, "en")}`.toLowerCase()} class="scroll-mt-28 border-b py-6 target:rounded-xl target:bg-accent/50 target:px-4">
+          <article class="grid grid-cols-[4.5rem_1fr] gap-5">
+            {l.photo ? <img src={l.photo.src} alt="" width="72" height="72" loading="lazy" class="size-[4.5rem] rounded-xl object-cover" /> : <div class="size-[4.5rem] rounded-xl bg-brand-gradient" />}
+            <div class="min-w-0">
+              <h2 class="text-lg leading-snug font-semibold">{l.pi}</h2>
+              <p class="text-[0.95rem] text-muted-foreground">{l.institute}</p>
+              <p class="mt-1 inline-flex items-center gap-1 text-sm font-medium text-primary"><MapPin class="size-3.5" aria-hidden="true" />{l.city}</p>
+              <details class="group mt-3">
+                <summary class="cursor-pointer list-none text-sm font-semibold underline decoration-foreground/25 underline-offset-4 hover:decoration-foreground [&::-webkit-details-marker]:hidden">
+                  <span class="group-open:hidden">{t(locale, "common.readMore")}</span><span class="hidden group-open:inline">{t(locale, "common.hide")}</span>
+                </summary>
+                <RichText value={loc(l.description, locale)} locale={locale} class="mt-3 text-[0.98rem] [&_p]:text-[0.98rem]" />
+                {l.address && <p class="mt-3 text-sm text-muted-foreground">{l.address}</p>}
+              </details>
+              {(l.website || l.email) && (
+                <div class="mt-3 flex gap-2">
+                  {l.website && <a href={l.website} target="_blank" rel="noopener" class="inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-sm font-medium hover:border-primary hover:text-primary"><Globe class="size-3.5" aria-hidden="true" />{t(locale, "atlas.website")}</a>}
+                  {l.email && <a href={`mailto:${l.email}`} class="inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-sm font-medium hover:border-primary hover:text-primary"><Mail class="size-3.5" aria-hidden="true" />{t(locale, "common.email")}</a>}
+                </div>
+              )}
+            </div>
+          </article>
+        </li>
+      ))}
+    </ul>
+    <p data-empty hidden class="mt-8 rounded-xl border border-dashed p-6 text-muted-foreground">{t(locale, "atlas.noResults")}</p>
+    <div class="mt-14 rounded-2xl bg-accent/60 p-8">
+      <h2 class="heading-3">{t(locale, "atlas.addLab")}</h2>
+      <p class="mt-2 max-w-[60ch] text-muted-foreground">{t(locale, "atlas.addLabBody")}</p>
+      <a href={localePath(locale, "/contact/?topic=atlas")} class="mt-5 inline-flex h-11 items-center rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "nav.contact")}</a>
+    </div>
+  </section>
+</Base>
+<script define:vars={{ tpl: t(locale, "atlas.count") }}>
+  const root = document.querySelector("[data-labs]");
+  if (root) {
+    const items = [...root.querySelectorAll("[data-lab]")];
+    const q = root.querySelector("[data-q]");
+    const city = root.querySelector("[data-city]");
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      for (const it of items) {
+        const show = (!city.value || it.dataset.city === city.value) && (!term || it.dataset.text.includes(term));
+        it.hidden = !show;
+        if (show) n++;
+      }
+      root.querySelector("[data-count]").textContent = tpl.replace("{n}", n).replace("{total}", items.length);
+      root.querySelector("[data-empty]").hidden = n > 0;
+    };
+    q.addEventListener("input", apply);
+    city.addEventListener("change", apply);
+  }
+</script>

@@ -1,0 +1,66 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import AtlasMap, { type AtlasCity } from "@/components/atlas/AtlasMap";
+import { getContent } from "@/lib/content";
+import { germanyMap } from "@/lib/geo";
+import { langPaths, localePath, t, type Locale } from "@/i18n";
+import { ArrowRight } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const frame = germanyMap(560, 760);
+const byCity = new Map<string, AtlasCity>();
+const ensure = (city: string, lat: number, lng: number) => {
+  if (!byCity.has(city)) {
+    const [x, y] = frame.project(lng, lat);
+    byCity.set(city, { city, x, y, labs: [], programs: [] });
+  }
+  return byCity.get(city)!;
+};
+for (const l of c.labs) ensure(l.city, l.lat, l.lng).labs.push({ slug: l.slug, name: l.pi, institute: l.institute, href: localePath(locale, `/atlas/labs/#${l.slug}`) });
+for (const p of c.programs) ensure(p.city, p.lat, p.lng).programs.push({ slug: p.slug, name: p.degree, university: p.university, href: localePath(locale, `/atlas/masters/#${p.slug}`) });
+const cities = [...byCity.values()].sort((a, b) => b.labs.length + b.programs.length - (a.labs.length + a.programs.length) || a.city.localeCompare(b.city));
+---
+<Base locale={locale} title={t(locale, "atlas.title")} description={t(locale, "atlas.intro")}>
+  <PageHeader locale={locale} title={t(locale, "atlas.title")} intro={t(locale, "atlas.intro")} crumbs={[{ label: t(locale, "nav.atlas"), href: localePath(locale, "/atlas/") }]} />
+  <section class="container-page py-12">
+    <AtlasMap
+      client:visible
+      width={frame.width}
+      height={frame.height}
+      germany={frame.germany}
+      neighbours={frame.neighbours}
+      cities={cities}
+      labels={{
+        map: t(locale, "atlas.mapLabel"),
+        labs: t(locale, "atlas.labs"),
+        programs: t(locale, "atlas.programs"),
+        close: t(locale, "site.close"),
+        cities: t(locale, "atlas.cities"),
+        labsCount: t(locale, "atlas.labs"),
+        programsCount: t(locale, "atlas.programs"),
+      }}
+    />
+  </section>
+  <section class="container-page grid gap-4 py-8 md:grid-cols-3">
+    <a href={localePath(locale, "/atlas/labs/")} class="group rounded-xl border p-6 hover:border-primary">
+      <span class="text-4xl font-extralight text-primary tabular">{c.labs.length}</span>
+      <span class="heading-3 mt-2 block group-hover:text-primary">{t(locale, "nav.atlas.labs")}</span>
+      <span class="mt-1 block text-muted-foreground">{t(locale, "nav.atlas.labs.desc")}</span>
+      <ArrowRight class="mt-4 size-5 text-primary" aria-hidden="true" />
+    </a>
+    <a href={localePath(locale, "/atlas/masters/")} class="group rounded-xl border p-6 hover:border-primary">
+      <span class="text-4xl font-extralight text-primary tabular">{c.programs.length}</span>
+      <span class="heading-3 mt-2 block group-hover:text-primary">{t(locale, "nav.atlas.masters")}</span>
+      <span class="mt-1 block text-muted-foreground">{t(locale, "nav.atlas.masters.desc")}</span>
+      <ArrowRight class="mt-4 size-5 text-primary" aria-hidden="true" />
+    </a>
+    <a href={localePath(locale, "/contact/?topic=atlas")} class="group rounded-xl border border-dashed p-6 hover:border-primary">
+      <span class="heading-3 block group-hover:text-primary">{t(locale, "atlas.addLab")}</span>
+      <span class="mt-2 block text-muted-foreground">{t(locale, "atlas.addLabBody")}</span>
+      <ArrowRight class="mt-4 size-5 text-primary" aria-hidden="true" />
+    </a>
+  </section>
+</Base>
