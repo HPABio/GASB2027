@@ -77,7 +77,7 @@ function block(b: Doc): T.Block | null {
 }
 
 export async function loadFromCms(base: string, fallback: T.Snapshot): Promise<T.Snapshot> {
-  const [settings, home, membership, categories, posts, events, conferences, people, labs, programs, partners, jobs, pages, redirects, chapters, glossary, milestones, applications, faqs] = await Promise.all([
+  const [settings, home, membership, categories, posts, events, conferences, people, labs, programs, partners, jobs, pages, redirects, chapters, glossary, milestones, applications, faqs, quiz] = await Promise.all([
     get(base, "globals/settings?locale=all&depth=1"),
     get(base, "globals/home?locale=all&depth=1"),
     get(base, "globals/membership?locale=all&depth=1"),
@@ -97,6 +97,7 @@ export async function loadFromCms(base: string, fallback: T.Snapshot): Promise<T
     all(base, "milestones", "year"),
     all(base, "applications", "createdAt"),
     all(base, "faqs", "createdAt"),
+    all(base, "quiz", "createdAt"),
   ]);
 
   const doc = (x: Doc | undefined) => (x && x.label ? { label: Lreq(x.label), href: x.file?.url ?? x.href } : undefined);
@@ -249,6 +250,7 @@ export async function loadFromCms(base: string, fallback: T.Snapshot): Promise<T
       milestones: milestones.map((m) => ({ year: m.year, title: Lreq(m.title), body: Lreq(m.body), category: m.category, source: m.source ?? undefined })),
       applications: applications.map((a) => ({ slug: a.slug, sector: a.sector, title: Lreq(a.title), body: Lreq(a.body), example: a.example ?? "", where: a.where ?? undefined, maturity: a.maturity, source: a.source ?? undefined })),
       faqs: faqs.map((f) => ({ slug: f.slug, topic: f.topic, q: Lreq(f.q), a: Lreq(f.a) })),
+      quiz: quiz.map((x) => ({ slug: x.slug, verdict: x.verdict, statement: Lreq(x.statement), explanation: Lreq(x.explanation), source: x.source ?? undefined })),
     },
   } satisfies T.Snapshot;
 }

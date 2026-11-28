@@ -135,3 +135,27 @@ export const Faqs: CollectionConfig = {
     slugField("q"),
   ],
 };
+
+export const Quiz: CollectionConfig = {
+  slug: "quiz",
+  labels: { singular: { en: "Myth-or-fact statement", de: "Mythos-oder-Fakt-Aussage" }, plural: { en: "Myth-or-fact quiz", de: "Mythos-oder-Fakt-Quiz" } },
+  admin: { useAsTitle: "statement", defaultColumns: ["statement", "verdict"], group },
+  access,
+  hooks,
+  fields: [
+    { name: "statement", type: "text", localized: true, required: true },
+    {
+      name: "verdict",
+      type: "select",
+      required: true,
+      options: [
+        { label: { en: "Myth", de: "Mythos" }, value: "myth" },
+        { label: { en: "Fact", de: "Fakt" }, value: "fact" },
+        { label: { en: "It's complicated", de: "Es ist kompliziert" }, value: "nuance" },
+      ],
+    },
+    { name: "explanation", type: "textarea", localized: true, required: true },
+    { name: "source", type: "text" },
+    slugField("statement"),
+  ],
+};

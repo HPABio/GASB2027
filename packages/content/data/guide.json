@@ -1,7 +1,1898 @@
 {
-  "chapters": [],
-  "glossary": [],
-  "milestones": [],
-  "applications": [],
-  "faqs": []
+  "chapters": [
+    {
+      "slug": "what-is-synthetic-biology",
+      "order": 1,
+      "title": {
+        "en": "What is synthetic biology?",
+        "de": "Was ist Synthetische Biologie?"
+      },
+      "summary": {
+        "en": "Synthetic biology treats living cells as something you can design. It borrows the habits of engineering (plans, standard parts, testing) and applies them to DNA.",
+        "de": "Die Synthetische Biologie behandelt lebende Zellen als etwas, das man gestalten kann. Sie übernimmt die Arbeitsweise der Ingenieurwissenschaften (Pläne, Standardbausteine, Tests) und wendet sie auf DNA an."
+      },
+      "keyIdeas": {
+        "en": [
+          "Synthetic biology designs and builds new biological functions by applying engineering principles to living systems.",
+          "“Engineering biology” means almost the same thing and stresses scale-up into real products.",
+          "There is no single official definition. The EU, the UN biodiversity convention and research consortia each stress different aspects.",
+          "Most products of synthetic biology are genetically modified organisms (GMOs) in the legal sense. The field is broader than classic genetic engineering, though."
+        ],
+        "de": [
+          "Synthetische Biologie entwirft und baut neue biologische Funktionen, indem sie ingenieurwissenschaftliche Prinzipien auf lebende Systeme anwendet.",
+          "„Engineering Biology“ meint fast dasselbe und betont die Überführung in echte Produkte.",
+          "Eine einzige offizielle Definition gibt es nicht. EU, UN-Biodiversitätskonvention und Forschungskonsortien betonen jeweils andere Aspekte.",
+          "Die meisten Produkte der Synthetischen Biologie sind rechtlich gentechnisch veränderte Organismen (GVO). Das Feld ist aber breiter als die klassische Gentechnik."
+        ]
+      },
+      "body": {
+        "en": "## Start with what it does\n\nA yeast that brews a malaria drug. Bacteria that glow when they detect arsenic in drinking water. Spider silk made in a fermenter instead of by spiders. Each of these was **designed**: someone decided what the cell should do, wrote the DNA instructions for it, and tested whether it worked.\n\nThat is the core idea of synthetic biology: **designing and building new biological parts, circuits or whole organisms by applying engineering principles to living systems.** The field's own shorthand is that it wants to make biology *easier to engineer*.\n\n## Why two names?\n\nYou will also read **engineering biology**. The two terms overlap almost completely. \"Engineering biology\" is popular in the UK and the US because it stresses the systematic workflow and the path to products. \"Synthetic biology\" stresses building something new. On this site we use both.\n\n## Different lenses, one field\n\nThere is no internationally agreed definition. Instead, institutions look at the field through different lenses:\n\n- **The EU's scientific committees (2014)** describe it as applying science, technology and engineering to speed up the design, manufacture or modification of genetic material in living organisms.\n- **The UN Convention on Biological Diversity (2015)** calls it a further development of modern biotechnology and adds understanding and *redesign* of whole biological systems.\n- **Research consortia such as EBRC** in the US put it most simply: make biology easier to engineer.\n- **The UK's 2023 national vision** stresses design, scale-up and commercialisation.\n\n::interactive[definitions]\n\n## Is it the same as genetic engineering?\n\nNot quite. Classic genetic engineering usually moves one or a few genes from one organism to another, like the human insulin gene into bacteria in the late 1970s. Synthetic biology adds an engineering layer on top: standardised parts, whole metabolic pathways or even genomes written from scratch, and many rounds of design and testing.\n\nIn law, the difference often disappears: an engineered microbe is a **genetically modified organism (GMO)** under the German Genetic Engineering Act, whatever you call the method. Chapter 8 explains what that means in practice.\n\n## What it is not\n\nSynthetic biology is not about creating life from nothing. Even the most famous \"synthetic cell\" ran on a chemically copied genome of an existing bacterium, inside a natural cell. Chapter 9 takes a closer look at that and other myths.",
+        "de": "## Erst einmal: Was macht sie?\n\nEine Hefe, die einen Wirkstoff gegen Malaria herstellt. Bakterien, die leuchten, wenn sie Arsen im Trinkwasser finden. Spinnenseide aus dem Fermenter statt von Spinnen. All das wurde **entworfen**: Jemand hat festgelegt, was die Zelle tun soll, die DNA-Anweisungen dafür geschrieben und getestet, ob es funktioniert.\n\nDas ist die Kernidee der Synthetischen Biologie: **neue biologische Bausteine, Schaltkreise oder ganze Organismen entwerfen und bauen, indem man ingenieurwissenschaftliche Prinzipien auf lebende Systeme anwendet.** Kurz gesagt: Biologie soll *leichter zu konstruieren* werden.\n\n## Warum zwei Namen?\n\nHäufig liest man auch **Engineering Biology**. Beide Begriffe überschneiden sich fast vollständig. „Engineering Biology“ ist in Großbritannien und den USA beliebt, weil es den systematischen Arbeitsablauf und den Weg zum Produkt betont. „Synthetische Biologie“ betont das Bauen von Neuem. Auf dieser Website verwenden wir beide.\n\n## Verschiedene Blickwinkel, ein Feld\n\nEine international verbindliche Definition gibt es nicht. Institutionen betrachten das Feld aus unterschiedlichen Blickwinkeln:\n\n- **Die wissenschaftlichen Ausschüsse der EU (2014)** beschreiben sie als Anwendung von Wissenschaft, Technik und Ingenieurwesen, um Entwurf, Herstellung oder Veränderung von Erbmaterial in lebenden Organismen zu beschleunigen.\n- **Die UN-Biodiversitätskonvention (2015)** nennt sie eine Weiterentwicklung der modernen Biotechnologie und ergänzt das Verstehen und *Umgestalten* ganzer biologischer Systeme.\n- **Forschungsverbünde wie EBRC** in den USA sagen es am einfachsten: Biologie leichter konstruierbar machen.\n- **Die britische Strategie von 2023** betont Entwurf, Skalierung und Vermarktung.\n\n::interactive[definitions]\n\n## Ist das dasselbe wie Gentechnik?\n\nNicht ganz. Klassische Gentechnik überträgt meist ein oder wenige Gene von einem Organismus in einen anderen, etwa das menschliche Insulin-Gen Ende der 1970er-Jahre in Bakterien. Die Synthetische Biologie setzt eine Ingenieursebene darauf: standardisierte Bausteine, ganze Stoffwechselwege oder sogar Genome, die neu geschrieben werden, und viele Runden aus Entwurf und Test.\n\nRechtlich verschwindet der Unterschied oft: Eine veränderte Mikrobe ist nach dem Gentechnikgesetz ein **gentechnisch veränderter Organismus (GVO)**, egal wie man die Methode nennt. Was das praktisch bedeutet, erklärt Kapitel 8.\n\n## Was sie nicht ist\n\nSynthetische Biologie erschafft kein Leben aus dem Nichts. Selbst die berühmteste „synthetische Zelle“ lief mit einer chemisch kopierten Version des Genoms eines existierenden Bakteriums, in einer natürlichen Zelle. Kapitel 9 nimmt diesen und andere Mythen genauer unter die Lupe."
+      },
+      "interactive": "definitions",
+      "readingMinutes": 5,
+      "sources": [
+        {
+          "label": "Endy, D. (2005) Foundations for engineering biology. Nature 438, 449–453",
+          "url": "https://www.nature.com/articles/nature04342"
+        },
+        {
+          "label": "EBRC – Engineering Biology Research Consortium",
+          "url": "https://ebrc.org/"
+        },
+        {
+          "label": "SCENIHR/SCHER/SCCS (2014) Opinion on synthetic biology I: definition",
+          "url": "https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_044.pdf"
+        },
+        {
+          "label": "Convention on Biological Diversity – Synthetic biology",
+          "url": "https://www.cbd.int/synbio"
+        },
+        {
+          "label": "UK National Vision for Engineering Biology (2023)",
+          "url": "https://www.gov.uk/government/publications/national-vision-for-engineering-biology"
+        }
+      ]
+    },
+    {
+      "slug": "the-code-of-life",
+      "order": 2,
+      "title": {
+        "en": "The code of life",
+        "de": "Der Code des Lebens"
+      },
+      "summary": {
+        "en": "Every cell runs on instructions written in DNA. To engineer a cell, you need to know how it reads those instructions and which parts of a gene control the result.",
+        "de": "Jede Zelle arbeitet nach Anweisungen, die in DNA geschrieben sind. Wer eine Zelle konstruieren will, muss wissen, wie sie diese Anweisungen liest und welche Teile eines Gens das Ergebnis steuern."
+      },
+      "keyIdeas": {
+        "en": [
+          "DNA stores instructions in four letters: A, T, G and C.",
+          "Cells copy a gene into RNA (transcription) and read the RNA to build a protein (translation).",
+          "A working gene has parts: a promoter (on-switch), a ribosome binding site (volume knob), a coding sequence (the recipe) and a terminator (stop sign).",
+          "Changing the parts changes how much protein a cell makes, and that is where engineering starts."
+        ],
+        "de": [
+          "DNA speichert Anweisungen in vier Buchstaben: A, T, G und C.",
+          "Zellen kopieren ein Gen in RNA (Transkription) und lesen die RNA, um ein Protein zu bauen (Translation).",
+          "Ein funktionierendes Gen besteht aus Teilen: Promotor (Einschalter), Ribosomenbindestelle (Lautstärkeregler), codierende Sequenz (das Rezept) und Terminator (Stoppschild).",
+          "Wer die Teile verändert, verändert, wie viel Protein eine Zelle herstellt. Genau dort beginnt das Konstruieren."
+        ]
+      },
+      "body": {
+        "en": "## Four letters, endless instructions\n\n**DNA** is a long molecule that stores information as a sequence of four chemical letters: A, T, G and C. A bacterium like *E. coli* carries about 4.6 million of them; a human cell about 6 billion. A **gene** is a stretch of DNA that encodes a product, usually a protein.\n\n## From DNA to protein\n\nCells use their DNA in two steps. This flow of information is often called the *central dogma* of molecular biology:\n\n1. **Transcription:** an enzyme copies a gene into a short-lived working copy made of **RNA**.\n2. **Translation:** ribosomes read the RNA three letters at a time. Each three-letter word (a **codon**) stands for one amino acid, and the chain of amino acids folds into a **protein**.\n\nProteins do most of the work in a cell: they digest food, build structures, sense signals and make new molecules.\n\n> **Where the analogy breaks:** DNA is often called \"code\". But unlike computer code, the same DNA can behave differently depending on temperature, nutrients or the cell it is in. Many functions also come from RNA itself, not only from proteins.\n\n## The parts of a gene\n\nFor an engineer, a gene is not one block but a small assembly of parts with different jobs:\n\n- **Promoter**: the on-switch. It decides when, and how often, the gene is copied into RNA.\n- **Ribosome binding site (RBS)**: a volume knob for translation. It tunes how efficiently the RNA is turned into protein.\n- **Coding sequence (CDS)**: the actual recipe for the protein.\n- **Terminator**: the stop sign that ends transcription.\n\nSwap a weak promoter for a strong one and the cell makes more protein. Put the parts in the wrong order and nothing happens. Try it:\n\n::interactive[parts-builder]\n\n## Why this matters\n\nSynthetic biologists keep collections of well-characterised promoters, RBSs and terminators so that they can mix and match them, much as electronic engineers choose resistors of known values. How well that works in practice is the topic of the next chapter.",
+        "de": "## Vier Buchstaben, unzählige Anweisungen\n\n**DNA** ist ein langes Molekül, das Information als Abfolge von vier chemischen Buchstaben speichert: A, T, G und C. Ein Bakterium wie *E. coli* trägt etwa 4,6 Millionen davon, eine menschliche Zelle rund 6 Milliarden. Ein **Gen** ist ein DNA-Abschnitt, der ein Produkt codiert, meist ein Protein.\n\n## Von der DNA zum Protein\n\nZellen nutzen ihre DNA in zwei Schritten. Dieser Informationsfluss heißt auch *zentrales Dogma* der Molekularbiologie:\n\n1. **Transkription:** Ein Enzym kopiert ein Gen in eine kurzlebige Arbeitskopie aus **RNA**.\n2. **Translation:** Ribosomen lesen die RNA in Dreierschritten. Jedes Dreierwort (ein **Codon**) steht für eine Aminosäure, und die Kette aus Aminosäuren faltet sich zu einem **Protein**.\n\nProteine erledigen den Großteil der Arbeit in einer Zelle: Sie verdauen Nahrung, bauen Strukturen, erkennen Signale und stellen neue Moleküle her.\n\n> **Wo der Vergleich hinkt:** DNA wird oft „Code“ genannt. Anders als Computercode verhält sich dieselbe DNA aber je nach Temperatur, Nährstoffen oder Zelle unterschiedlich. Viele Funktionen kommen außerdem direkt von RNA, nicht nur von Proteinen.\n\n## Die Teile eines Gens\n\nFür Ingenieur:innen ist ein Gen kein einzelner Block, sondern eine kleine Baugruppe aus Teilen mit verschiedenen Aufgaben:\n\n- **Promotor**: der Einschalter. Er entscheidet, wann und wie oft das Gen in RNA kopiert wird.\n- **Ribosomenbindestelle (RBS)**: ein Lautstärkeregler für die Translation. Sie bestimmt, wie effizient aus der RNA Protein wird.\n- **Codierende Sequenz (CDS)**: das eigentliche Rezept für das Protein.\n- **Terminator**: das Stoppschild, das die Transkription beendet.\n\nWer einen schwachen Promotor gegen einen starken tauscht, bekommt mehr Protein. Wer die Teile in die falsche Reihenfolge bringt, bekommt gar nichts. Probier es aus:\n\n::interactive[parts-builder]\n\n## Warum das wichtig ist\n\nSynthetische Biolog:innen pflegen Sammlungen gut charakterisierter Promotoren, RBS und Terminatoren, um sie kombinieren zu können, ähnlich wie Elektroniker:innen Widerstände mit bekannten Werten auswählen. Wie gut das in der Praxis funktioniert, zeigt das nächste Kapitel."
+      },
+      "interactive": "parts-builder",
+      "readingMinutes": 6,
+      "sources": [
+        {
+          "label": "Crick, F. (1970) Central dogma of molecular biology. Nature 227, 561–563",
+          "url": "https://doi.org/10.1038/227561a0"
+        },
+        {
+          "label": "iGEM Registry of Standard Biological Parts",
+          "url": "https://parts.igem.org/"
+        },
+        {
+          "label": "Cameron, Bashor & Collins (2014) A brief history of synthetic biology. Nat Rev Microbiol 12, 381–390",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4049910"
+        }
+      ]
+    },
+    {
+      "slug": "engineering-meets-biology",
+      "order": 3,
+      "title": {
+        "en": "Engineering meets biology",
+        "de": "Ingenieursdenken trifft Biologie"
+      },
+      "summary": {
+        "en": "Engineers do not get things right the first time. They design, build, test and learn in loops. Synthetic biology runs the same loop with living cells, increasingly with robots and AI.",
+        "de": "Ingenieur:innen treffen selten beim ersten Versuch. Sie entwerfen, bauen, testen und lernen in Schleifen. Die Synthetische Biologie fährt dieselbe Schleife mit lebenden Zellen, zunehmend mit Robotern und KI."
+      },
+      "keyIdeas": {
+        "en": [
+          "The Design–Build–Test–Learn (DBTL) cycle is the field's basic workflow.",
+          "Abstraction (parts → devices → systems) lets people work on one level without mastering all the others.",
+          "Biofoundries automate the cycle so that thousands of designs can be built and tested in parallel.",
+          "Engineering analogies help, but cells grow, mutate and adapt. Every metaphor has limits."
+        ],
+        "de": [
+          "Der Kreislauf Entwerfen–Bauen–Testen–Lernen (DBTL) ist der grundlegende Arbeitsablauf des Feldes.",
+          "Abstraktion (Bausteine → Geräte → Systeme) erlaubt es, auf einer Ebene zu arbeiten, ohne alle anderen zu beherrschen.",
+          "Biofoundries automatisieren den Kreislauf, sodass Tausende Entwürfe parallel gebaut und getestet werden können.",
+          "Vergleiche mit Technik helfen, aber Zellen wachsen, mutieren und passen sich an. Jede Metapher hat Grenzen."
+        ]
+      },
+      "body": {
+        "en": "## The loop at the centre of everything\n\nEngineering biology follows a cycle with four steps:\n\n1. **Design**: plan a genetic construct on the computer, choosing parts and predicting their behaviour.\n2. **Build**: order or assemble the DNA and put it into cells.\n3. **Test**: measure what the cells actually do: how much product, how fast, how stable.\n4. **Learn**: compare the results with the prediction and improve the next design.\n\nFirst designs almost never hit the target. The minimal cell JCVI-syn3.0, published in 2016, needed three full design cycles before the stripped-down genome produced a living cell.\n\n::interactive[dbtl-cycle]\n\n## Abstraction: not everyone needs to know everything\n\nElectronics became an industry when engineers could use a chip without understanding every transistor in it. Synthetic biology borrows that idea as an **abstraction hierarchy**:\n\n- **Parts**: single DNA elements, such as a promoter.\n- **Devices**: a few parts that do one job together, such as a sensor that switches on a colour.\n- **Systems**: devices that work together, such as a sensor connected to a timer.\n- **Chassis**: the host cell that runs it all.\n\nStandards make that possible. The BioBrick standard (2003) defined how parts connect, and the iGEM Registry now documents more than 20,000 of them.\n\n## Robots and AI speed up the loop\n\nA **biofoundry** is a lab where robots run large parts of the DBTL cycle: they assemble DNA, grow cultures and measure results around the clock. The Global Biofoundry Alliance, founded in 2019, connects more than 30 of them. Four are in Germany: in Jülich, Stuttgart, Munich (TUM) and Heidelberg. Machine learning increasingly drives the Learn step, using results from thousands of variants to suggest better designs.\n\n## Analogies and where they break\n\n::interactive[analogies]",
+        "de": "## Die Schleife im Zentrum\n\nEngineering Biology folgt einem Kreislauf mit vier Schritten:\n\n1. **Entwerfen**: ein genetisches Konstrukt am Computer planen, Bausteine auswählen und ihr Verhalten vorhersagen.\n2. **Bauen**: die DNA bestellen oder zusammensetzen und in Zellen einbringen.\n3. **Testen**: messen, was die Zellen wirklich tun: wie viel Produkt, wie schnell, wie stabil.\n4. **Lernen**: Ergebnisse mit der Vorhersage vergleichen und den nächsten Entwurf verbessern.\n\nErste Entwürfe treffen fast nie das Ziel. Die Minimalzelle JCVI-syn3.0, veröffentlicht 2016, brauchte drei komplette Entwurfszyklen, bis aus dem abgespeckten Genom eine lebende Zelle wurde.\n\n::interactive[dbtl-cycle]\n\n## Abstraktion: Nicht alle müssen alles wissen\n\nDie Elektronik wurde zur Industrie, als man einen Chip nutzen konnte, ohne jeden Transistor darin zu verstehen. Die Synthetische Biologie übernimmt diese Idee als **Abstraktionshierarchie**:\n\n- **Bausteine (Parts)**: einzelne DNA-Elemente, etwa ein Promotor.\n- **Geräte (Devices)**: wenige Bausteine, die gemeinsam eine Aufgabe erfüllen, etwa ein Sensor, der eine Farbe einschaltet.\n- **Systeme**: Geräte, die zusammenarbeiten, etwa ein Sensor gekoppelt an einen Taktgeber.\n- **Chassis**: die Wirtszelle, in der alles läuft.\n\nMöglich machen das Standards. Der BioBrick-Standard (2003) legte fest, wie Bausteine verbunden werden, und die iGEM-Registry dokumentiert heute mehr als 20.000 davon.\n\n## Roboter und KI beschleunigen die Schleife\n\nEine **Biofoundry** ist ein Labor, in dem Roboter große Teile des DBTL-Kreislaufs übernehmen: Sie setzen DNA zusammen, ziehen Kulturen an und messen rund um die Uhr. Die 2019 gegründete Global Biofoundry Alliance verbindet mehr als 30 davon. Vier stehen in Deutschland: in Jülich, Stuttgart, München (TUM) und Heidelberg. Maschinelles Lernen treibt zunehmend den Lernschritt an und schlägt aus den Ergebnissen Tausender Varianten bessere Entwürfe vor.\n\n## Vergleiche und wo sie hinken\n\n::interactive[analogies]"
+      },
+      "interactive": "dbtl-cycle",
+      "readingMinutes": 7,
+      "sources": [
+        {
+          "label": "Hutchison et al. (2016) Design and synthesis of a minimal bacterial genome. Science 351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27013737/"
+        },
+        {
+          "label": "Hillson et al. (2019) Building a global alliance of biofoundries. Nat Commun 10, 2040",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6506534/"
+        },
+        {
+          "label": "iGEM: 20 years of standard biological parts",
+          "url": "https://blog.igem.org/blog/2023/6/28/celebrating-20-years-of-standard-biological-parts"
+        },
+        {
+          "label": "Global Biofoundry Alliance",
+          "url": "https://biofoundries.org/"
+        }
+      ]
+    },
+    {
+      "slug": "the-toolbox",
+      "order": 4,
+      "title": {
+        "en": "The toolbox",
+        "de": "Der Werkzeugkasten"
+      },
+      "summary": {
+        "en": "Synthetic biology became practical because DNA got cheap to read, easier to write and precise to edit, and because computers learned to predict what proteins look like.",
+        "de": "Synthetische Biologie wurde praktikabel, weil DNA billig zu lesen, leichter zu schreiben und präzise zu editieren wurde und weil Computer gelernt haben vorherzusagen, wie Proteine aussehen."
+      },
+      "keyIdeas": {
+        "en": [
+          "Reading DNA (sequencing) became about 100,000 times cheaper between 2001 and 2022.",
+          "Writing DNA (synthesis and assembly) lets researchers build genes and pathways that never existed.",
+          "Editing tools like CRISPR change DNA at a chosen position, and base and prime editing do it without cutting both strands.",
+          "Directed evolution and AI-based protein design create molecules faster than trial and error alone."
+        ],
+        "de": [
+          "DNA zu lesen (Sequenzierung) wurde zwischen 2001 und 2022 rund 100.000-mal billiger.",
+          "DNA zu schreiben (Synthese und Assemblierung) erlaubt es, Gene und Stoffwechselwege zu bauen, die es nie gab.",
+          "Editierwerkzeuge wie CRISPR verändern DNA an einer gewählten Stelle, Base und Prime Editing sogar ohne beide Stränge zu schneiden.",
+          "Gerichtete Evolution und KI-gestütztes Proteindesign erzeugen Moleküle schneller als reines Ausprobieren."
+        ]
+      },
+      "body": {
+        "en": "## Read, write, edit, evolve, design\n\nThe toolbox has five drawers. Each one opened at a different time, and together they explain why so much has become possible since 2000.\n\n::interactive[toolbox]\n\n## Reading has become cheap\n\nThe first human genome cost roughly 300 million dollars and took more than a decade. According to the US National Human Genome Research Institute, sequencing a human-sized genome cost about 100 million dollars in 2001 and about 1,000 dollars in 2022. Cheap reading means every engineered strain can be checked, letter by letter.\n\n## Writing is getting easier\n\nCompanies synthesise DNA to order, and assembly methods such as **Gibson assembly** and **Golden Gate cloning** stitch fragments into larger constructs in a single tube. In 2010 a team at the J. Craig Venter Institute booted up a bacterium with a 1.08-million-letter genome that had been chemically synthesised. In 2019 a team in Cambridge rewrote the whole 4-million-letter genome of *E. coli* to use fewer codons.\n\n## Editing became precise\n\n**CRISPR-Cas9**, shown in 2012 to be a programmable tool, cuts DNA at a position chosen by a short guide RNA. **Base editing** and **prime editing** change single letters or short stretches without cutting both strands, which makes them gentler. In 2023 the UK approved the world's first CRISPR-based therapy, Casgevy, for sickle-cell disease and beta-thalassaemia.\n\n## Evolution and AI as design tools\n\n**Directed evolution** breeds molecules in the lab: make many variants, keep the best, repeat. It earned Frances Arnold the 2018 Nobel Prize in Chemistry. Since 2020, AI has transformed protein science: **AlphaFold** predicts a protein's 3-D shape from its sequence, and tools like **RFdiffusion** design new proteins to order. The 2024 Nobel Prize in Chemistry went to David Baker, Demis Hassabis and John Jumper for this work.\n\n> **Where the analogy breaks:** \"Writing\" DNA sounds like typing a document. In practice, long DNA is hard to make, some sequences resist synthesis, and a sequence that looks right on screen may still not work in a cell. Every design still has to be tested.",
+        "de": "## Lesen, schreiben, editieren, evolvieren, entwerfen\n\nDer Werkzeugkasten hat fünf Schubladen. Jede wurde zu einer anderen Zeit geöffnet, und zusammen erklären sie, warum seit 2000 so viel möglich geworden ist.\n\n::interactive[toolbox]\n\n## Lesen ist billig geworden\n\nDas erste menschliche Genom kostete rund 300 Millionen Dollar und dauerte über ein Jahrzehnt. Laut dem US-amerikanischen National Human Genome Research Institute kostete die Sequenzierung eines Genoms in Menschengröße 2001 etwa 100 Millionen Dollar und 2022 etwa 1.000 Dollar. Günstiges Lesen bedeutet: Jeder konstruierte Stamm lässt sich Buchstabe für Buchstabe überprüfen.\n\n## Schreiben wird leichter\n\nFirmen synthetisieren DNA auf Bestellung, und Verfahren wie **Gibson Assembly** und **Golden-Gate-Klonierung** fügen Fragmente in einem einzigen Reaktionsgefäß zu größeren Konstrukten zusammen. 2010 brachte ein Team am J. Craig Venter Institute ein Bakterium mit einem 1,08 Millionen Buchstaben langen, chemisch synthetisierten Genom zum Laufen. 2019 schrieb ein Team in Cambridge das komplette, 4 Millionen Buchstaben lange Genom von *E. coli* so um, dass es mit weniger Codons auskommt.\n\n## Editieren wurde präzise\n\nVon **CRISPR-Cas9** wurde 2012 gezeigt, dass es sich programmieren lässt: Es schneidet DNA an einer Stelle, die eine kurze Leit-RNA vorgibt. **Base Editing** und **Prime Editing** verändern einzelne Buchstaben oder kurze Abschnitte, ohne beide Stränge zu schneiden, und sind damit schonender. 2023 ließ Großbritannien mit Casgevy die weltweit erste CRISPR-basierte Therapie zu, gegen Sichelzellkrankheit und Beta-Thalassämie.\n\n## Evolution und KI als Entwurfswerkzeuge\n\n**Gerichtete Evolution** züchtet Moleküle im Labor: viele Varianten erzeugen, die besten behalten, wiederholen. Frances Arnold erhielt dafür 2018 den Chemie-Nobelpreis. Seit 2020 hat KI die Proteinforschung verändert: **AlphaFold** sagt die 3D-Form eines Proteins aus seiner Sequenz voraus, Werkzeuge wie **RFdiffusion** entwerfen neue Proteine nach Maß. Der Chemie-Nobelpreis 2024 ging dafür an David Baker, Demis Hassabis und John Jumper.\n\n> **Wo der Vergleich hinkt:** DNA „schreiben“ klingt wie ein Dokument tippen. Tatsächlich ist lange DNA schwer herzustellen, manche Sequenzen lassen sich kaum synthetisieren, und eine Sequenz, die am Bildschirm richtig aussieht, funktioniert in der Zelle vielleicht trotzdem nicht. Jeder Entwurf muss getestet werden."
+      },
+      "interactive": "toolbox",
+      "readingMinutes": 7,
+      "sources": [
+        {
+          "label": "NHGRI – DNA sequencing costs: data",
+          "url": "https://www.genome.gov/about-genomics/fact-sheets/dna-sequencing-costs-data"
+        },
+        {
+          "label": "Gibson et al. (2010) Creation of a bacterial cell controlled by a chemically synthesized genome. Science 329, 52–56",
+          "url": "https://doi.org/10.1126/science.1190719"
+        },
+        {
+          "label": "Fredens et al. (2019) Total synthesis of Escherichia coli with a recoded genome. Nature 569, 514–518",
+          "url": "https://doi.org/10.1038/s41586-019-1192-5"
+        },
+        {
+          "label": "Jinek et al. (2012) A programmable dual-RNA-guided DNA endonuclease. Science 337, 816–821",
+          "url": "https://doi.org/10.1126/science.1225829"
+        },
+        {
+          "label": "Nobel Prize in Chemistry 2024 – press release",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        },
+        {
+          "label": "Imperial College: UK approves world-first gene-editing treatment (2023)",
+          "url": "https://www.imperial.ac.uk/news/249536/uk-approves-world-first-gene-editing-treatment-blood/"
+        }
+      ]
+    },
+    {
+      "slug": "cells-circuits-synthetic-cells",
+      "order": 5,
+      "title": {
+        "en": "Cells, circuits and synthetic cells",
+        "de": "Zellen, Schaltkreise, synthetische Zellen"
+      },
+      "summary": {
+        "en": "Engineered DNA needs a host to run in. Inside that host, genes can be wired into circuits that switch, count, keep time or sense their surroundings.",
+        "de": "Konstruierte DNA braucht einen Wirt, in dem sie läuft. Darin lassen sich Gene zu Schaltkreisen verdrahten, die schalten, zählen, den Takt halten oder ihre Umgebung wahrnehmen."
+      },
+      "keyIdeas": {
+        "en": [
+          "A chassis is the host that runs an engineered program: bacteria, yeast, mammalian cells, plants or even cell-free extracts.",
+          "Genetic circuits process signals: a toggle switch stores a state, an oscillator keeps time, a biosensor reports what it detects.",
+          "The first synthetic circuits, a toggle switch and an oscillator, were published in 2000.",
+          "Building a living cell entirely from non-living parts is still an open research goal."
+        ],
+        "de": [
+          "Ein Chassis ist der Wirt, der ein konstruiertes Programm ausführt: Bakterien, Hefen, Säugerzellen, Pflanzen oder sogar zellfreie Extrakte.",
+          "Genetische Schaltkreise verarbeiten Signale: Ein Kippschalter speichert einen Zustand, ein Oszillator hält den Takt, ein Biosensor meldet, was er erkennt.",
+          "Die ersten synthetischen Schaltkreise, ein Kippschalter und ein Oszillator, erschienen im Jahr 2000.",
+          "Eine lebende Zelle vollständig aus unbelebten Teilen zu bauen, ist noch ein offenes Forschungsziel."
+        ]
+      },
+      "body": {
+        "en": "## Choosing a chassis\n\nEngineers pick the host that suits the job:\n\n- ***Escherichia coli*** grows fast and is the best-understood bacterium. Lab strains like K-12 are in the lowest risk group.\n- ***Bacillus subtilis*** secretes proteins well and is used for enzymes.\n- **Baker's yeast (*Saccharomyces cerevisiae*)** has handled brewing and baking for millennia and handles complex pathways, such as the one for the antimalarial precursor artemisinic acid.\n- ***Pseudomonas putida*** tolerates harsh chemicals and suits industrial processes.\n- **Mammalian cells (such as CHO cells)** make complex medicines like antibodies.\n- **Cell-free systems** contain the cell's machinery without a living cell, which makes them fast, safe to handle and useful for diagnostics.\n\n## Genetic circuits\n\nWhen genes control each other, they form circuits. In 2000, two papers in the same issue of *Nature* showed what that could look like:\n\n- A **toggle switch**: two genes that switch each other off. The cell settles in one of two states and stays there, which works as a one-bit memory. A short chemical signal flips it.\n- A **repressilator**: three genes in a ring, each switching off the next. The result is an oscillation, a simple biological clock.\n\n::interactive[circuits]\n\nLater came logic gates (output only if signal A **and** B are present), counters and **biosensors**: cells or cell-free reactions that change colour or glow when they detect a substance, such as arsenic in water or a virus's RNA. In 2014, researchers freeze-dried such circuits onto paper to make cheap diagnostic tests.\n\n> **Where the analogy breaks:** Electronic circuits are insulated from each other. Genetic circuits share one cell: they compete for the same ribosomes and energy, slow the cell's growth and can be lost through mutations. Circuits that work in one strain may fail in another.\n\n## Synthetic cells\n\nThere are two ways to make a \"synthetic cell\":\n\n- **Top-down**: strip an existing organism down. JCVI-syn3.0 (2016) runs on just 473 genes, but scientists still do not know what 149 of them do.\n- **Bottom-up**: assemble a cell from lifeless components such as membranes, DNA and proteins. Groups worldwide, including in Germany, are building cell-like systems that can divide or produce energy, but no fully living cell has been built this way yet.",
+        "de": "## Das passende Chassis\n\nJe nach Aufgabe wählen Forschende den passenden Wirt:\n\n- ***Escherichia coli*** wächst schnell und ist das am besten verstandene Bakterium. Laborstämme wie K-12 gehören zur niedrigsten Risikogruppe.\n- ***Bacillus subtilis*** gibt Proteine gut nach außen ab und wird für Enzyme genutzt.\n- **Bäckerhefe (*Saccharomyces cerevisiae*)** ist seit Jahrtausenden beim Brauen und Backen im Einsatz und bewältigt komplexe Stoffwechselwege, etwa den für die Malariamittel-Vorstufe Artemisininsäure.\n- ***Pseudomonas putida*** verträgt aggressive Chemikalien und eignet sich für Industrieprozesse.\n- **Säugerzellen (etwa CHO-Zellen)** stellen komplexe Arzneimittel wie Antikörper her.\n- **Zellfreie Systeme** enthalten die Maschinerie einer Zelle, aber keine lebende Zelle. Sie sind schnell, sicher in der Handhabung und nützlich für Diagnostik.\n\n## Genetische Schaltkreise\n\nWenn Gene sich gegenseitig steuern, entstehen Schaltkreise. Im Jahr 2000 zeigten zwei Artikel in derselben Ausgabe von *Nature*, wie das aussehen kann:\n\n- Ein **Kippschalter**: zwei Gene, die sich gegenseitig abschalten. Die Zelle bleibt in einem von zwei Zuständen, wie ein Ein-Bit-Speicher. Ein kurzes chemisches Signal schaltet um.\n- Ein **Repressilator**: drei Gene im Kreis, jedes schaltet das nächste ab. Das Ergebnis ist eine Schwingung, eine einfache biologische Uhr.\n\n::interactive[circuits]\n\nSpäter kamen Logikgatter (Ausgabe nur, wenn Signal A **und** B vorliegen), Zähler und **Biosensoren**: Zellen oder zellfreie Reaktionen, die die Farbe wechseln oder leuchten, wenn sie einen Stoff erkennen, etwa Arsen im Wasser oder das Erbgut eines Virus. 2014 wurden solche Schaltkreise erstmals auf Papier gefriergetrocknet, als günstige Schnelltests.\n\n> **Wo der Vergleich hinkt:** Elektronische Schaltkreise sind voneinander isoliert. Genetische Schaltkreise teilen sich eine Zelle: Sie konkurrieren um dieselben Ribosomen und dieselbe Energie, bremsen das Wachstum und können durch Mutationen verloren gehen. Was in einem Stamm funktioniert, kann in einem anderen versagen.\n\n## Synthetische Zellen\n\nEs gibt zwei Wege zu einer „synthetischen Zelle“:\n\n- **Top-down**: einen existierenden Organismus verschlanken. JCVI-syn3.0 (2016) kommt mit 473 Genen aus, aber bei 149 davon weiß niemand, wofür sie gebraucht werden.\n- **Bottom-up**: eine Zelle aus unbelebten Bestandteilen wie Membranen, DNA und Proteinen zusammensetzen. Gruppen weltweit, auch in Deutschland, bauen zellähnliche Systeme, die sich teilen oder Energie gewinnen können. Eine vollständig lebende Zelle ist auf diesem Weg aber noch nicht entstanden."
+      },
+      "interactive": "circuits",
+      "readingMinutes": 7,
+      "sources": [
+        {
+          "label": "Gardner, Cantor & Collins (2000) Construction of a genetic toggle switch in E. coli. Nature 403, 339–342",
+          "url": "https://doi.org/10.1038/35002131"
+        },
+        {
+          "label": "Elowitz & Leibler (2000) A synthetic oscillatory network of transcriptional regulators. Nature 403, 335–338",
+          "url": "https://doi.org/10.1038/35002125"
+        },
+        {
+          "label": "Wyss Institute: synthetic biology on ordinary paper (2014)",
+          "url": "https://wyss.harvard.edu/news/synthetic-biology-on-ordinary-paper-results-off-the-page"
+        },
+        {
+          "label": "Hutchison et al. (2016) Design and synthesis of a minimal bacterial genome. Science 351",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27013737/"
+        },
+        {
+          "label": "Build-a-Cell initiative",
+          "url": "https://www.buildacell.org/"
+        }
+      ]
+    },
+    {
+      "slug": "what-it-makes",
+      "order": 6,
+      "title": {
+        "en": "What it makes",
+        "de": "Was daraus entsteht"
+      },
+      "summary": {
+        "en": "From medicines to materials: some synthetic biology products have been on the market for decades, others are pilots, many are still research. We label each one honestly.",
+        "de": "Von Arzneimitteln bis zu Materialien: Manche Produkte der Synthetischen Biologie sind seit Jahrzehnten auf dem Markt, andere sind Pilotprojekte, viele noch Forschung. Wir kennzeichnen jedes ehrlich."
+      },
+      "keyIdeas": {
+        "en": [
+          "Medicine has the most mature products, from insulin (1982) to mRNA vaccines and CRISPR therapy.",
+          "Precision fermentation makes specific molecules (proteins, fibres, chemicals) in engineered microbes.",
+          "Several industrial plants exist, but some high-profile projects have been delayed. Promises are not products.",
+          "Who benefits matters: people judge applications by their purpose, not by the technique."
+        ],
+        "de": [
+          "Die Medizin hat die ausgereiftesten Produkte, von Insulin (1982) bis zu mRNA-Impfstoffen und CRISPR-Therapie.",
+          "Präzisionsfermentation stellt bestimmte Moleküle (Proteine, Fasern, Chemikalien) in konstruierten Mikroben her.",
+          "Es gibt mehrere Industrieanlagen, aber manche prominenten Projekte verzögern sich. Versprechen sind keine Produkte.",
+          "Wer profitiert, zählt: Menschen beurteilen Anwendungen nach ihrem Zweck, nicht nach der Technik."
+        ]
+      },
+      "body": {
+        "en": "## Read the badges\n\nEvery example below carries one of three labels:\n\n- **Research**: shown in the lab or in early clinical tests.\n- **Pilot**: demonstrated at larger scale or in a first plant, but not yet a routine product.\n- **On the market**: sold or approved for use.\n\nCompany figures for capacity or environmental savings are marked as such. They have not been independently verified.\n\n::interactive[applications]\n\n## Why purpose matters\n\nSurveys and public dialogues in the UK, Australia and Europe find the same pattern: people are cautiously optimistic about medical and environmental uses, more sceptical about food, and reject uses that serve only producers or are purely cosmetic. A useful question for any application is therefore not only *can it be done?* but *who benefits, and who carries the risks?*\n\n## German examples\n\nGermany has strong stories to tell: **BioNTech** in Mainz developed one of the first authorised mRNA vaccines, **AMSilk** near Munich makes spider-silk proteins by fermentation, and companies such as BRAIN Biotech, c-LEcta, Insempra and Formo work on enzymes, ingredients and animal-free foods. Public funding currently leans towards medical biotechnology, while industrial and environmental applications are supported mainly through bioeconomy programmes and SPRIND's challenges.",
+        "de": "## Die Kennzeichnungen\n\nJedes Beispiel unten trägt eine von drei Kennzeichnungen:\n\n- **Forschung**: im Labor oder in frühen klinischen Tests gezeigt.\n- **Pilot**: in größerem Maßstab oder in einer ersten Anlage demonstriert, aber noch kein Routineprodukt.\n- **Auf dem Markt**: verkauft oder zugelassen.\n\nFirmenangaben zu Kapazität oder Umweltvorteilen sind als solche gekennzeichnet. Sie wurden nicht unabhängig überprüft.\n\n::interactive[applications]\n\n## Warum der Zweck zählt\n\nUmfragen und Bürgerdialoge in Großbritannien, Australien und Europa zeigen dasselbe Muster: Menschen sind bei medizinischen und Umweltanwendungen vorsichtig optimistisch, bei Lebensmitteln skeptischer, und sie lehnen Anwendungen ab, die nur Herstellern nützen oder rein kosmetisch sind. Bei jeder Anwendung lohnt sich daher nicht nur die Frage *Geht das?*, sondern auch: *Wer profitiert, und wer trägt die Risiken?*\n\n## Beispiele aus Deutschland\n\nDeutschland hat starke Geschichten zu erzählen: **BioNTech** in Mainz entwickelte einen der ersten zugelassenen mRNA-Impfstoffe, **AMSilk** bei München stellt Spinnenseidenproteine per Fermentation her, und Firmen wie BRAIN Biotech, c-LEcta, Insempra und Formo arbeiten an Enzymen, Inhaltsstoffen und tierfreien Lebensmitteln. Die öffentliche Förderung konzentriert sich derzeit auf die medizinische Biotechnologie. Industrielle und Umweltanwendungen werden vor allem über Bioökonomie-Programme und die Challenges der SPRIND gefördert."
+      },
+      "interactive": "applications",
+      "readingMinutes": 6,
+      "sources": [
+        {
+          "label": "FDA approves soy leghemoglobin colour additive (2019)",
+          "url": "https://www.fda.gov/news-events/fda-brief/fda-brief-fda-approves-soy-leghemoglobin-color-additive"
+        },
+        {
+          "label": "Royal Society: GMO regulation policy briefing (public dialogue findings)",
+          "url": "https://royalsociety.org/-/media/policy/projects/gene-tech/genetically-modified-organisms-regulation-policy-briefing.pdf"
+        },
+        {
+          "label": "Sciencewise (2024) Engineering biology in food",
+          "url": "https://sciencewise.org.uk/wp-content/uploads/2024/04/Sciencewise-Engineering-biology-in-food.pdf"
+        },
+        {
+          "label": "CSIRO: public attitudes to synthetic biology",
+          "url": "https://research.csiro.au/synthetic-biology-fsp/public-attitudes/"
+        },
+        {
+          "label": "SPRIND Circular Biomanufacturing Challenge",
+          "url": "https://www.sprind.org/en/challenges/biomanufacturing/"
+        }
+      ]
+    },
+    {
+      "slug": "is-it-safe",
+      "order": 7,
+      "title": {
+        "en": "Is it safe?",
+        "de": "Ist das sicher?"
+      },
+      "summary": {
+        "en": "Two different questions: how do we prevent accidents (biosafety), and how do we prevent deliberate misuse (biosecurity)? The answer is several independent layers of protection.",
+        "de": "Zwei verschiedene Fragen: Wie verhindern wir Unfälle (Biosicherheit), und wie verhindern wir gezielten Missbrauch (Biosecurity)? Die Antwort sind mehrere unabhängige Schutzschichten."
+      },
+      "keyIdeas": {
+        "en": [
+          "Biosafety protects people and the environment from accidents; biosecurity protects against deliberate misuse.",
+          "Most synthetic biology uses harmless lab organisms in the lowest risk group.",
+          "Engineered organisms can be made dependent on lab-only nutrients or given kill switches.",
+          "DNA-synthesis providers screen orders for dangerous sequences. In the EU this is still voluntary, but a law is under discussion."
+        ],
+        "de": [
+          "Biosicherheit schützt Menschen und Umwelt vor Unfällen, Biosecurity vor gezieltem Missbrauch.",
+          "Die meiste Synthetische Biologie arbeitet mit harmlosen Laborstämmen der niedrigsten Risikogruppe.",
+          "Konstruierte Organismen lassen sich von Nährstoffen abhängig machen, die es nur im Labor gibt, oder mit Selbstzerstörungsschaltern ausstatten.",
+          "DNA-Syntheseanbieter prüfen Bestellungen auf gefährliche Sequenzen. In der EU ist das noch freiwillig, ein Gesetz wird diskutiert."
+        ]
+      },
+      "body": {
+        "en": "## Two kinds of risk\n\n- **Biosafety** is about *accidents*: a lab worker gets infected, or an engineered organism escapes and spreads.\n- **Biosecurity** is about *misuse*: someone deliberately uses the knowledge or materials to cause harm.\n\nThe two need different tools, so it helps to keep them apart.\n\n## Safety comes in layers\n\nNo single measure is perfect. Safety comes from several independent layers. If one fails, the next still holds:\n\n::interactive[safety-layers]\n\n## Biological containment\n\nEngineers can build safety into the organism itself:\n\n- **Auxotrophy**: the organism cannot make a nutrient it needs, so it only survives where that nutrient is supplied.\n- **Kill switches**: genetic circuits that make the cell die when a lab signal is missing or an environmental cue appears.\n- **Genetic firewalls**: organisms with a rewritten genetic code, like the recoded *E. coli* Syn61 (2019), can be made dependent on synthetic building blocks. Their genes are also harder to pass on to wild relatives.\n\nThese measures reduce risk; they do not make it zero. That is why they come on top of, not instead of, lab rules and oversight.\n\n## Screening the raw material\n\nMost synthetic biology starts with ordered DNA. Members of the International Gene Synthesis Consortium check orders against databases of dangerous sequences and verify their customers. An estimated 80% of the global synthesis market is screened, mostly voluntarily. The EU's proposed Biotech Act (December 2025) would make screening mandatory and would require benchtop DNA printers sold in the EU to screen sequences themselves.\n\n## When scientists say \"stop\"\n\nIn December 2024, a group of scientists warned in *Science* against creating \"mirror bacteria\", organisms built from mirror-image molecules that might evade immune systems. Many in the small research community agreed not to pursue it. It is an example of the field setting limits before a risk becomes real.",
+        "de": "## Zwei Arten von Risiko\n\n- **Biosicherheit (Biosafety)** betrifft *Unfälle*: Jemand im Labor infiziert sich, oder ein konstruierter Organismus entweicht und breitet sich aus.\n- **Biosecurity** betrifft *Missbrauch*: Jemand nutzt Wissen oder Material absichtlich, um Schaden anzurichten.\n\nBeides braucht unterschiedliche Werkzeuge, deshalb lohnt es sich, die Begriffe zu trennen.\n\n## Sicherheit entsteht in Schichten\n\nKeine einzelne Maßnahme ist perfekt. Sicherheit entsteht aus mehreren unabhängigen Schichten. Versagt eine, hält die nächste:\n\n::interactive[safety-layers]\n\n## Biologische Sicherheitsmaßnahmen\n\nSicherheit lässt sich in den Organismus selbst einbauen:\n\n- **Auxotrophie**: Der Organismus kann einen nötigen Nährstoff nicht selbst herstellen und überlebt nur, wo dieser zugeführt wird.\n- **Kill-Switches**: genetische Schaltkreise, die die Zelle absterben lassen, wenn ein Laborsignal fehlt oder ein Umweltreiz auftritt.\n- **Genetische Firewalls**: Organismen mit umgeschriebenem genetischem Code, wie das umcodierte *E. coli* Syn61 (2019), lassen sich von synthetischen Bausteinen abhängig machen. Ihre Gene sind zudem schwerer an wilde Verwandte weiterzugeben.\n\nDiese Maßnahmen senken das Risiko, sie machen es nicht null. Deshalb kommen sie zusätzlich zu Laborregeln und Aufsicht, nicht stattdessen.\n\n## Kontrolle beim Rohstoff\n\nDie meiste Synthetische Biologie beginnt mit bestellter DNA. Mitglieder des International Gene Synthesis Consortium prüfen Bestellungen gegen Datenbanken gefährlicher Sequenzen und überprüfen ihre Kundschaft. Schätzungsweise 80 % des weltweiten Synthesemarkts werden so kontrolliert, größtenteils freiwillig. Der vorgeschlagene EU Biotech Act (Dezember 2025) würde das Screening verpflichtend machen und verlangen, dass in der EU verkaufte DNA-Tischdrucker Sequenzen selbst prüfen.\n\n## Wenn Forschende „Stopp“ sagen\n\nIm Dezember 2024 warnte eine Gruppe von Wissenschaftler:innen in *Science* davor, „Spiegelbakterien“ zu erzeugen, also Organismen aus spiegelbildlichen Molekülen, die dem Immunsystem entgehen könnten. Viele in der kleinen Forschungsgemeinschaft vereinbarten, das nicht zu verfolgen. Ein Beispiel dafür, wie das Feld Grenzen zieht, bevor ein Risiko real wird."
+      },
+      "interactive": "safety-layers",
+      "readingMinutes": 6,
+      "sources": [
+        {
+          "label": "iGEM: Working safely (biosafety vs biosecurity)",
+          "url": "https://2020.igem.org/Safety/Working_Safely"
+        },
+        {
+          "label": "Fredens et al. (2019) Total synthesis of E. coli with a recoded genome. Nature 569",
+          "url": "https://doi.org/10.1038/s41586-019-1192-5"
+        },
+        {
+          "label": "RAND: DNA synthesis screening and the IGSC",
+          "url": "https://www.rand.org/pubs/periodicals/health-quarterly/issues/v12/n1/04.html"
+        },
+        {
+          "label": "Covington: biosecurity rules in the proposed EU Biotech Act (2026)",
+          "url": "https://www.globalpolicywatch.com/2026/09/the-proposed-eu-biotech-act-new-biosecurity-rules-for-artificial-intelligence-and-biotechnology-companies/"
+        },
+        {
+          "label": "Scientific American: Creating mirror life could be disastrous (2024)",
+          "url": "https://www.scientificamerican.com/article/creating-mirror-life-could-be-disastrous-scientists-warn/"
+        }
+      ]
+    },
+    {
+      "slug": "who-decides",
+      "order": 8,
+      "title": {
+        "en": "Who decides?",
+        "de": "Wer entscheidet?"
+      },
+      "summary": {
+        "en": "In Germany, engineered organisms fall under the Genetic Engineering Act. EU rules for gene-edited plants have changed in 2026, and rules for microbes are under discussion. Status as of November 2026.",
+        "de": "In Deutschland fallen konstruierte Organismen unter das Gentechnikgesetz. Die EU-Regeln für genomeditierte Pflanzen haben sich 2026 geändert, Regeln für Mikroben werden diskutiert. Stand: November 2026."
+      },
+      "keyIdeas": {
+        "en": [
+          "Lab work with GMOs needs a notification (S1), registration (S2) or permit (S3/S4) from the state (Land) authority.",
+          "The ZKBS, a federal expert committee, advises on safety classification. It does not decide.",
+          "The EU's new rules for gene-edited plants (Regulation 2026/1388) apply from 2028. Until then, gene-edited plants remain GMOs.",
+          "For engineered microbes, nothing has changed yet. The EU Biotech Act is still a proposal."
+        ],
+        "de": [
+          "Laborarbeit mit GVO braucht je nach Stufe eine Anzeige (S1), Anmeldung (S2) oder Genehmigung (S3/S4) der Landesbehörde.",
+          "Die ZKBS, eine Expertenkommission des Bundes, berät zur Sicherheitseinstufung. Sie entscheidet nicht.",
+          "Die neuen EU-Regeln für genomeditierte Pflanzen (Verordnung 2026/1388) gelten ab 2028. Bis dahin bleiben genomeditierte Pflanzen GVO.",
+          "Für konstruierte Mikroben hat sich noch nichts geändert. Der EU Biotech Act ist erst ein Vorschlag."
+        ]
+      },
+      "body": {
+        "en": "*Status as of November 2026. This chapter is reviewed whenever EU or German rules change.*\n\n## Find your way through the rules\n\n::interactive[regulation-flow]\n\n## Work in the lab: the Genetic Engineering Act\n\nWork with genetically modified organisms in labs and production plants falls under the **Gentechnikgesetz (GenTG)** and its safety ordinance (**GenTSV**). They implement the EU directive on contained use (2009/41/EC). Work is sorted into four **safety levels (S1–S4)**:\n\n| Level | Risk | Paperwork | Start |\n|---|---|---|---|\n| S1 | none, by current science | notification (*Anzeige*) | immediately |\n| S2 | low | registration (*Anmeldung*) | after 45 days |\n| S3 | moderate | permit (*Genehmigung*) | after approval (90-day processing period) |\n| S4 | high | permit (*Genehmigung*) | after approval (90-day processing period) |\n\nThe procedures are run by the authorities of the federal states (*Länder*). The **Central Committee on Biological Safety (ZKBS)**, with 20 members and 20 deputies and an office at the federal agency BVL, advises on how to classify organisms and work. Project leaders and biosafety officers must complete a recognised two-day course and refresh it at least every five years.\n\n> **Three scales, often confused:** Safety levels S1–S4 classify the *work* (GenTG). Risk groups 1–4 classify the *organism* by how infectious it is (Biological Agents Ordinance). Protection levels 1–4 classify *activities* for worker protection. *E. coli* K-12 is in risk group 1, Ebola virus in risk group 4.\n\n## Release and market: plants and the new EU rules\n\nReleasing GMOs into the environment or selling them needs EU-level authorisation. In 2018 the EU Court of Justice ruled that genome-edited organisms are GMOs. In response, the EU adopted rules for **new genomic techniques (NGT)** in plants:\n\n- **Regulation (EU) 2026/1388** was published on 26 June 2026 and entered into force on 16 July 2026. It **applies from July 2028**.\n- **Category 1** plants, with edits that could also arise by conventional breeding, will be treated like conventional plants. Herbicide-tolerant plants are excluded.\n- **Category 2** plants stay under GMO rules.\n- All NGT seeds must be labelled, food from category-1 plants does not. NGT plants are not allowed in organic farming.\n- Germany abstained in the Council vote in April 2026. How Germany will implement the rules is still open.\n\n## Microbes and biosecurity: still under discussion\n\nThe NGT rules cover plants only. For engineered **microbes**, the most common tools of synthetic biology, nothing has changed yet. In December 2025 the European Commission proposed a **Biotech Act** that would, among other things, create rules for placing engineered micro-organisms on the market and make DNA-synthesis screening mandatory. Parliament and Council are still negotiating.\n\n## Hard limits\n\nSome things are simply forbidden: biological weapons are banned under the War Weapons Control Act, and exports of dangerous pathogens and genetic elements need a licence under the EU Dual-Use Regulation (2021/821).",
+        "de": "*Stand: November 2026. Dieses Kapitel wird überprüft, sobald sich EU- oder deutsche Regeln ändern.*\n\n## Der Weg durch die Regeln\n\n::interactive[regulation-flow]\n\n## Arbeit im Labor: das Gentechnikgesetz\n\nArbeiten mit gentechnisch veränderten Organismen in Laboren und Produktionsanlagen fallen unter das **Gentechnikgesetz (GenTG)** und die **Gentechnik-Sicherheitsverordnung (GenTSV)**. Sie setzen die EU-Richtlinie über die Anwendung in geschlossenen Systemen (2009/41/EG) um. Arbeiten werden in vier **Sicherheitsstufen (S1–S4)** eingeteilt:\n\n| Stufe | Risiko | Verfahren | Beginn |\n|---|---|---|---|\n| S1 | keines nach Stand der Wissenschaft | Anzeige | sofort |\n| S2 | gering | Anmeldung | nach 45 Tagen |\n| S3 | mäßig | Genehmigung | nach Erteilung (Bearbeitungsfrist 90 Tage) |\n| S4 | hoch | Genehmigung | nach Erteilung (Bearbeitungsfrist 90 Tage) |\n\nDie Verfahren führen die Behörden der Länder. Die **Zentrale Kommission für die Biologische Sicherheit (ZKBS)** mit 20 Mitgliedern und 20 Stellvertretungen und einer Geschäftsstelle beim BVL berät, wie Organismen und Arbeiten einzustufen sind. Projektleitungen und Beauftragte für die Biologische Sicherheit müssen einen anerkannten zweitägigen Kurs absolvieren und ihn mindestens alle fünf Jahre auffrischen.\n\n> **Drei Skalen, oft verwechselt:** Sicherheitsstufen S1–S4 bewerten die *Arbeit* (GenTG). Risikogruppen 1–4 bewerten den *Organismus* nach seiner Infektiosität (Biostoffverordnung). Schutzstufen 1–4 bewerten *Tätigkeiten* für den Arbeitsschutz. *E. coli* K-12 gehört zur Risikogruppe 1, das Ebolavirus zur Risikogruppe 4.\n\n## Freisetzung und Markt: Pflanzen und die neuen EU-Regeln\n\nWer GVO in die Umwelt freisetzen oder verkaufen will, braucht eine Zulassung auf EU-Ebene. 2018 entschied der Europäische Gerichtshof, dass genomeditierte Organismen GVO sind. Als Antwort beschloss die EU Regeln für **neue genomische Techniken (NGT)** bei Pflanzen:\n\n- Die **Verordnung (EU) 2026/1388** wurde am 26. Juni 2026 veröffentlicht und trat am 16. Juli 2026 in Kraft. Sie **gilt ab Juli 2028**.\n- Pflanzen der **Kategorie 1**, deren Veränderungen auch durch klassische Züchtung entstehen könnten, werden wie konventionelle Pflanzen behandelt. Herbizidtolerante Pflanzen sind ausgenommen.\n- Pflanzen der **Kategorie 2** bleiben unter dem Gentechnikrecht.\n- Alles NGT-Saatgut muss gekennzeichnet werden, Lebensmittel aus Kategorie-1-Pflanzen nicht. Im Ökolandbau sind NGT-Pflanzen nicht erlaubt.\n- Deutschland enthielt sich bei der Abstimmung im Rat im April 2026. Wie Deutschland die Regeln umsetzt, ist noch offen.\n\n## Mikroben und Biosecurity: noch in der Diskussion\n\nDie NGT-Regeln gelten nur für Pflanzen. Für konstruierte **Mikroben**, die häufigsten Werkzeuge der Synthetischen Biologie, hat sich noch nichts geändert. Im Dezember 2025 schlug die Europäische Kommission einen **Biotech Act** vor, der unter anderem Regeln für das Inverkehrbringen konstruierter Mikroorganismen schaffen und DNA-Synthese-Screening verpflichtend machen würde. Parlament und Rat verhandeln noch.\n\n## Harte Grenzen\n\nManches ist schlicht verboten: Biologische Waffen sind nach dem Kriegswaffenkontrollgesetz untersagt, und die Ausfuhr gefährlicher Erreger und genetischer Elemente braucht nach der EU-Dual-Use-Verordnung (2021/821) eine Genehmigung."
+      },
+      "interactive": "regulation-flow",
+      "readingMinutes": 8,
+      "sources": [
+        {
+          "label": "§ 7 GenTG – Sicherheitsstufen",
+          "url": "https://www.gesetze-im-internet.de/gentg/__7.html"
+        },
+        {
+          "label": "ZKBS – Zentrale Kommission für die Biologische Sicherheit",
+          "url": "https://zkbs-online.de/"
+        },
+        {
+          "label": "Regulation (EU) 2026/1388 on plants obtained by new genomic techniques",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1388/oj/eng"
+        },
+        {
+          "label": "European Commission: New genomic techniques",
+          "url": "https://food.ec.europa.eu/plants/new-genomic-techniques_en"
+        },
+        {
+          "label": "BVL: New genomic techniques – legislative initiatives",
+          "url": "https://www.bvl.bund.de/EN/Tasks/GeneticEngineering/1_Tasks/08_New_Genomic_Techniques/02_LegislativeInitiatives_to_Regulate_NGT_Organisms/regulations_NGT_node.html"
+        },
+        {
+          "label": "EU Law Tracker: European Biotech Act",
+          "url": "https://law-tracker.europa.eu/procedure/2025_406?lang=en"
+        },
+        {
+          "label": "§ 18 KrWaffKontrG – ban on biological weapons",
+          "url": "https://www.gesetze-im-internet.de/krwaffkontrg/__18.html"
+        }
+      ]
+    },
+    {
+      "slug": "values-and-myths",
+      "order": 9,
+      "title": {
+        "en": "Values, myths and public views",
+        "de": "Werte, Mythen, Meinungen"
+      },
+      "summary": {
+        "en": "Is it “playing God”? Who benefits? Most people know little about synthetic biology but want to know more. Here are the questions people ask, and some myths to check.",
+        "de": "Ist das „Gott spielen“? Wer profitiert? Die meisten Menschen wissen wenig über Synthetische Biologie, wollen aber mehr wissen. Hier sind die Fragen, die Menschen stellen, und einige Mythen zum Überprüfen."
+      },
+      "keyIdeas": {
+        "en": [
+          "In 2010, 83% of Europeans had never heard of synthetic biology. Interest is high, knowledge is low.",
+          "In public dialogues, people ask about purpose, motives and side effects, and how scientists can be sure.",
+          "Support depends on the purpose: medicine and environment are viewed more positively than food or cosmetics.",
+          "Good communication shows uncertainty and limits instead of trying to persuade."
+        ],
+        "de": [
+          "2010 hatten 83 % der Europäer:innen noch nie von Synthetischer Biologie gehört. Das Interesse ist groß, das Wissen gering.",
+          "In Bürgerdialogen fragen Menschen nach Zweck, Motiven und Nebenwirkungen und danach, woher die Forschung ihre Gewissheit nimmt.",
+          "Zustimmung hängt vom Zweck ab: Medizin und Umwelt werden positiver gesehen als Lebensmittel oder Kosmetik.",
+          "Gute Kommunikation zeigt Unsicherheiten und Grenzen, statt überreden zu wollen."
+        ]
+      },
+      "body": {
+        "en": "## What people want to know\n\nWhen the UK ran a public dialogue on synthetic biology in 2009–2010, participants kept coming back to a small set of questions. The first was *\"What is the purpose?\"*, the last *\"How do you know you are right?\"*. In between, people asked about motives, about who gains, and about side effects. These are good questions for any new technology, and this guide tries to answer them chapter by chapter.\n\nSurveys show that most people start with little knowledge but real curiosity: in the UK in 2024, 61% had never heard of engineering biology, but 76% wanted more information.\n\n## \"Playing God\"?\n\nSome people feel that redesigning life crosses a line. Others point out that humans have bred plants and animals for thousands of years, and that medicine routinely intervenes in nature. German institutions have discussed these questions in detail. The national academies Leopoldina and acatech and the DFG published a first joint statement on synthetic biology in 2009, and the German Ethics Council has published opinions on related topics, such as germline interventions (2019). GASB's view: these are legitimate questions that deserve open discussion, not dismissal.\n\n## Myth or fact?\n\n::interactive[myths]\n\n## How we try to communicate\n\nThis guide follows rules drawn from research on public engagement: start with what the field does before naming it, flag where analogies break, label how mature an application really is, date every legal statement, and avoid words like \"revolutionise\". If you think we got something wrong, tell us.",
+        "de": "## Was Menschen wissen wollen\n\nAls Großbritannien 2009–2010 einen Bürgerdialog zur Synthetischen Biologie durchführte, kamen die Teilnehmenden immer wieder auf eine kleine Zahl von Fragen zurück. Die erste lautete *„Wozu dient das?“*, die letzte *„Woher wisst ihr, dass ihr recht habt?“*. Dazwischen ging es um Motive, darum, wer profitiert, und um Nebenwirkungen. Das sind gute Fragen für jede neue Technologie, und dieser Leitfaden versucht, sie Kapitel für Kapitel zu beantworten.\n\nUmfragen zeigen: Die meisten Menschen starten mit wenig Wissen, aber echter Neugier. In Großbritannien hatten 2024 61 % noch nie von Engineering Biology gehört, aber 76 % wollten mehr darüber wissen.\n\n## „Gott spielen“?\n\nManche empfinden die Umgestaltung von Leben als Grenzüberschreitung. Andere weisen darauf hin, dass Menschen seit Jahrtausenden Pflanzen und Tiere züchten und die Medizin ständig in die Natur eingreift. Deutsche Institutionen haben diese Fragen ausführlich diskutiert. Die Akademien Leopoldina und acatech sowie die DFG veröffentlichten 2009 eine erste gemeinsame Stellungnahme zur Synthetischen Biologie, und der Deutsche Ethikrat hat Stellungnahmen zu verwandten Themen veröffentlicht, etwa zu Keimbahneingriffen (2019). Die Haltung der GASB: Das sind berechtigte Fragen, die eine offene Diskussion verdienen, keine Abwehr.\n\n## Mythos oder Fakt?\n\n::interactive[myths]\n\n## Wie wir kommunizieren wollen\n\nDieser Leitfaden folgt Regeln aus der Forschung zu Wissenschaftskommunikation: erst zeigen, was das Feld tut, bevor man es benennt; markieren, wo Vergleiche hinken; kennzeichnen, wie ausgereift eine Anwendung wirklich ist; jede rechtliche Aussage datieren; Wörter wie „revolutionieren“ vermeiden. Wenn du findest, dass wir etwas falsch darstellen, sag es uns."
+      },
+      "interactive": "myths",
+      "readingMinutes": 6,
+      "sources": [
+        {
+          "label": "Marris, C. (2015) The construction of imaginaries of the public as a threat to synthetic biology. Science as Culture 24",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/09505431.2014.986320"
+        },
+        {
+          "label": "Eurobarometer 73.1: Biotechnology (2010)",
+          "url": "https://gmo.kormany.hu/download/0/65/40000/eurobarometer%20biotechnology%202010.pdf"
+        },
+        {
+          "label": "BIA: Insights from DSIT's public survey on engineering biology (2024)",
+          "url": "https://www.bioindustry.org/resource/fostering-public-confidence-in-engineering-biology-insights-from-dsit-s-survey.html"
+        },
+        {
+          "label": "Nuffield Council on Bioethics: Emerging biotechnologies (2012)",
+          "url": "https://www.nuffieldbioethics.org/publications/emerging-biotechnologies"
+        },
+        {
+          "label": "Deutscher Ethikrat: Eingriffe in die menschliche Keimbahn (2019)",
+          "url": "https://www.ethikrat.org/presse/mitteilungen/ethikrat-keimbahneingriffe-derzeit-zu-risikoreich-aber-ethisch-nicht-grundsaetzlich-auszuschliessen/"
+        }
+      ]
+    },
+    {
+      "slug": "past-and-future",
+      "order": 10,
+      "title": {
+        "en": "Past, future and you",
+        "de": "Woher, wohin – und du?"
+      },
+      "summary": {
+        "en": "From the double helix to AI-designed proteins in seventy years. Where the field is heading, and how you can get involved, whether you are at school, studying or already working.",
+        "de": "Von der Doppelhelix zu KI-entworfenen Proteinen in siebzig Jahren. Wohin sich das Feld entwickelt und wie du mitmachen kannst, ob in der Schule, im Studium oder im Beruf."
+      },
+      "keyIdeas": {
+        "en": [
+          "The field grew out of molecular biology (1950s–1990s), took its engineering form around 2000, and is now being reshaped by automation and AI.",
+          "Germany has strong hubs, among them Marburg, Darmstadt, Munich, Heidelberg and Jülich, and an outstanding iGEM record.",
+          "Careers span research, industry, biosafety, policy and communication.",
+          "The easiest way in: an iGEM team, a lab internship, or getting active in GASB."
+        ],
+        "de": [
+          "Das Feld wuchs aus der Molekularbiologie (1950er–1990er), bekam um 2000 seine Ingenieursform und wird heute durch Automatisierung und KI neu geprägt.",
+          "Deutschland hat starke Zentren, darunter Marburg, Darmstadt, München, Heidelberg und Jülich, und eine herausragende iGEM-Bilanz.",
+          "Karrieren reichen von Forschung und Industrie über Biosicherheit bis zu Politik und Kommunikation.",
+          "Der einfachste Einstieg: ein iGEM-Team, ein Laborpraktikum oder aktiv werden bei der GASB."
+        ]
+      },
+      "body": {
+        "en": "## Seventy years in one timeline\n\n::interactive[timeline]\n\n## Three eras\n\n- **Reading and cutting (1953–1999):** the double helix, gene regulation, recombinant DNA, sequencing and PCR made genes something you could study and move.\n- **Engineering (2000–2019):** the first genetic circuits, standard parts, iGEM, synthetic genomes and CRISPR turned molecular biology into a design discipline.\n- **Automation and AI (2020–today):** biofoundries, protein design and genome language models speed up every step of the DBTL cycle. In September 2026 Germany's ZKBS named AI-based methods as the main driver of synthetic biology in its fourth monitoring report.\n\n## Synthetic biology in Germany\n\nGermany's community is spread across the country. You can explore it in our [SynBio Atlas](/atlas/). Among the larger hubs are **SYNMIKRO** in Marburg, founded in 2010 and now home to more than 250 scientists from 27 nations, and the **Centre for Synthetic Biology** at TU Darmstadt, opened in 2020. Marburg's iGEM team has won the competition's Grand Prize three times (2018, 2021 and 2024), more often than any other university.\n\n## Where do you fit?\n\n- **At school:** look for iGEM high-school teams, student labs (*Schülerlabore*) and science competitions such as Jugend forscht.\n- **Bachelor's or Master's:** join an iGEM team. It is the classic entry into the field. Our [Master Atlas](/atlas/masters/) shows where you can specialise.\n- **PhD and beyond:** synthetic biology needs biologists, but also engineers, computer scientists, chemists and physicists.\n- **Beyond the lab:** biosafety officers, patent attorneys, policy advisers, science journalists and founders all shape the field.\n\nAnd wherever you are: [GASB](/membership/) is run by people like you. Membership starts at 12 euros a year.",
+        "de": "## Siebzig Jahre auf einem Zeitstrahl\n\n::interactive[timeline]\n\n## Drei Epochen\n\n- **Lesen und Schneiden (1953–1999):** Doppelhelix, Genregulation, rekombinante DNA, Sequenzierung und PCR machten Gene zu etwas, das man untersuchen und übertragen kann.\n- **Konstruieren (2000–2019):** erste genetische Schaltkreise, Standardbausteine, iGEM, synthetische Genome und CRISPR machten die Molekularbiologie zur Entwurfsdisziplin.\n- **Automatisierung und KI (seit 2020):** Biofoundries, Proteindesign und Genom-Sprachmodelle beschleunigen jeden Schritt des DBTL-Kreislaufs. Im September 2026 benannte die deutsche ZKBS in ihrem vierten Monitoringbericht KI-gestützte Methoden als wichtigsten Treiber der Synthetischen Biologie.\n\n## Synthetische Biologie in Deutschland\n\nDie Community ist über ganz Deutschland verteilt. Im [SynBio-Atlas](/atlas/) kannst du sie erkunden. Zu den größeren Zentren gehören **SYNMIKRO** in Marburg, gegründet 2010 und heute Arbeitsort von mehr als 250 Wissenschaftler:innen aus 27 Nationen, und das **Centre for Synthetic Biology** der TU Darmstadt, eröffnet 2020. Das Marburger iGEM-Team hat den Grand Prize des Wettbewerbs dreimal gewonnen (2018, 2021 und 2024), öfter als jede andere Universität.\n\n## Wo passt du hin?\n\n- **In der Schule:** Halte Ausschau nach iGEM-Schulteams, Schülerlaboren und Wettbewerben wie Jugend forscht.\n- **Im Bachelor oder Master:** Mach bei einem iGEM-Team mit, das ist der klassische Einstieg ins Feld. Unser [Master-Atlas](/atlas/masters/) zeigt, wo du dich spezialisieren kannst.\n- **Promotion und danach:** Die Synthetische Biologie braucht Biolog:innen, aber auch Ingenieur:innen, Informatiker:innen, Chemiker:innen und Physiker:innen.\n- **Jenseits des Labors:** Beauftragte für Biologische Sicherheit, Patentanwält:innen, Politikberatung, Wissenschaftsjournalismus und Gründer:innen prägen das Feld mit.\n\nUnd egal, wo du stehst: Die [GASB](/membership/) wird von Menschen wie dir getragen. Die Mitgliedschaft beginnt bei 12 Euro im Jahr."
+      },
+      "interactive": "timeline",
+      "readingMinutes": 6,
+      "sources": [
+        {
+          "label": "ZKBS: 4th monitoring report on synthetic biology (2026)",
+          "url": "https://zkbs-online.de/service/fachmeldungen/2026/4-monitoringbericht-zur-synthetischen-biologie"
+        },
+        {
+          "label": "Hessen: LOEWE final report SYNMIKRO",
+          "url": "https://wissenschaft.hessen.de/sites/wissenschaft.hessen.de/files/2025-02/250127_loewe_abschlussbericht_synmikro_online.pdf"
+        },
+        {
+          "label": "University of Marburg: iGEM team completes the triple (2024)",
+          "url": "https://www.uni-marburg.de/en/prfolder-en/news/marburg-igem-team-wins-again-and-completes-the-triple"
+        },
+        {
+          "label": "iGEM competition results",
+          "url": "https://competition.igem.org/results/all"
+        },
+        {
+          "label": "Cameron, Bashor & Collins (2014) A brief history of synthetic biology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4049910"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "slug": "base-editing",
+      "term": {
+        "en": "Base and prime editing",
+        "de": "Base und Prime Editing"
+      },
+      "definition": {
+        "en": "Gentler editing methods that change single DNA letters or short stretches without cutting both strands.",
+        "de": "Schonendere Editierverfahren, die einzelne DNA-Buchstaben oder kurze Abschnitte ändern, ohne beide Stränge zu schneiden."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "biocontainment",
+      "term": {
+        "en": "Biocontainment",
+        "de": "Biologisches Containment"
+      },
+      "definition": {
+        "en": "Safeguards that stop engineered organisms from surviving or spreading outside their intended setting, such as auxotrophy, kill switches and genetic firewalls.",
+        "de": "Schutzmaßnahmen, die verhindern, dass konstruierte Organismen außerhalb ihrer vorgesehenen Umgebung überleben oder sich ausbreiten, etwa Auxotrophie, Kill-Switches und genetische Firewalls."
+      },
+      "chapter": "is-it-safe"
+    },
+    {
+      "slug": "biofoundry",
+      "term": {
+        "en": "Biofoundry",
+        "de": "Biofoundry"
+      },
+      "definition": {
+        "en": "An automated, robot-driven lab that runs DBTL cycles at high throughput.",
+        "de": "Ein automatisiertes, robotergestütztes Labor, das DBTL-Zyklen im Hochdurchsatz durchführt."
+      },
+      "chapter": "engineering-meets-biology"
+    },
+    {
+      "slug": "biosafety",
+      "term": {
+        "en": "Biosafety",
+        "de": "Biosicherheit"
+      },
+      "definition": {
+        "en": "Protecting people and the environment from accidental exposure to, or release of, biological agents.",
+        "de": "Schutz von Mensch und Umwelt vor unbeabsichtigtem Kontakt mit oder unbeabsichtigter Freisetzung von biologischen Agenzien."
+      },
+      "chapter": "is-it-safe",
+      "related": [
+        "biosecurity"
+      ]
+    },
+    {
+      "slug": "biosecurity",
+      "term": {
+        "en": "Biosecurity",
+        "de": "Biosecurity"
+      },
+      "definition": {
+        "en": "Protecting against the deliberate misuse of biological knowledge, materials or technology.",
+        "de": "Schutz vor dem gezielten Missbrauch biologischen Wissens, biologischer Materialien oder Technologien."
+      },
+      "chapter": "is-it-safe"
+    },
+    {
+      "slug": "biosensor",
+      "term": {
+        "en": "Biosensor",
+        "de": "Biosensor"
+      },
+      "definition": {
+        "en": "An engineered cell or molecule that produces a readable signal, such as colour or light, when it detects a target substance.",
+        "de": "Eine konstruierte Zelle oder ein Molekül, das ein ablesbares Signal wie Farbe oder Licht erzeugt, wenn es einen Zielstoff erkennt."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "cell-free",
+      "term": {
+        "en": "Cell-free system",
+        "de": "Zellfreies System"
+      },
+      "definition": {
+        "en": "Biochemical reactions run in a cell extract that contains no living, dividing cell.",
+        "de": "Biochemische Reaktionen in einem Zellextrakt ohne lebende, sich teilende Zelle."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "central-dogma",
+      "term": {
+        "en": "Central dogma",
+        "de": "Zentrales Dogma"
+      },
+      "definition": {
+        "en": "The usual flow of genetic information: DNA is copied into RNA, which is translated into protein.",
+        "de": "Der übliche Fluss genetischer Information: DNA wird in RNA kopiert, die in Protein übersetzt wird."
+      },
+      "chapter": "the-code-of-life",
+      "related": [
+        "transcription",
+        "translation"
+      ]
+    },
+    {
+      "slug": "chassis",
+      "term": {
+        "en": "Chassis",
+        "de": "Chassis"
+      },
+      "definition": {
+        "en": "The host cell, or cell-free extract, that runs an engineered genetic program.",
+        "de": "Die Wirtszelle oder der zellfreie Extrakt, in der ein konstruiertes genetisches Programm läuft."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "coding-sequence",
+      "term": {
+        "en": "Coding sequence (CDS)",
+        "de": "Codierende Sequenz (CDS)"
+      },
+      "definition": {
+        "en": "The part of a gene that specifies the protein's amino acids.",
+        "de": "Der Teil eines Gens, der die Aminosäuren des Proteins festlegt."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "codon",
+      "term": {
+        "en": "Codon",
+        "de": "Codon"
+      },
+      "definition": {
+        "en": "Three DNA or RNA letters that stand for one amino acid or a stop signal.",
+        "de": "Drei DNA- oder RNA-Buchstaben, die für eine Aminosäure oder ein Stoppsignal stehen."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "crispr",
+      "term": {
+        "en": "CRISPR-Cas9",
+        "de": "CRISPR-Cas9"
+      },
+      "definition": {
+        "en": "A programmable system that cuts DNA at a site chosen by a guide RNA, enabling precise edits.",
+        "de": "Ein programmierbares System, das DNA an einer von einer Leit-RNA gewählten Stelle schneidet und so präzise Veränderungen ermöglicht."
+      },
+      "chapter": "the-toolbox",
+      "related": [
+        "base-editing"
+      ]
+    },
+    {
+      "slug": "dbtl",
+      "term": {
+        "en": "Design–Build–Test–Learn (DBTL)",
+        "de": "Entwerfen–Bauen–Testen–Lernen (DBTL)"
+      },
+      "definition": {
+        "en": "The iterative engineering loop: design on a computer, build the DNA, test it in cells, learn from the results, repeat.",
+        "de": "Der iterative Ingenieurskreislauf: am Computer entwerfen, DNA bauen, in Zellen testen, aus den Ergebnissen lernen, wiederholen."
+      },
+      "chapter": "engineering-meets-biology"
+    },
+    {
+      "slug": "device",
+      "term": {
+        "en": "Device",
+        "de": "Device (Gerät)"
+      },
+      "definition": {
+        "en": "Several parts that together do one job, such as a sensor.",
+        "de": "Mehrere Bausteine, die zusammen eine Aufgabe erfüllen, etwa ein Sensor."
+      },
+      "chapter": "engineering-meets-biology"
+    },
+    {
+      "slug": "directed-evolution",
+      "term": {
+        "en": "Directed evolution",
+        "de": "Gerichtete Evolution"
+      },
+      "definition": {
+        "en": "Breeding molecules in the lab: make many variants, keep the best, repeat.",
+        "de": "Moleküle im Labor züchten: viele Varianten erzeugen, die besten behalten, wiederholen."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "dna",
+      "term": {
+        "en": "DNA",
+        "de": "DNA"
+      },
+      "definition": {
+        "en": "The molecule that stores a cell's instructions as a sequence of four chemical letters: A, T, G and C.",
+        "de": "Das Molekül, das die Anweisungen einer Zelle als Abfolge von vier chemischen Buchstaben speichert: A, T, G und C."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "dna-assembly",
+      "term": {
+        "en": "DNA assembly",
+        "de": "DNA-Assemblierung"
+      },
+      "definition": {
+        "en": "Joining DNA fragments into larger constructs, for example with Gibson or Golden Gate assembly.",
+        "de": "Das Zusammenfügen von DNA-Fragmenten zu größeren Konstrukten, etwa mit Gibson- oder Golden-Gate-Verfahren."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "sequencing",
+      "term": {
+        "en": "DNA sequencing",
+        "de": "DNA-Sequenzierung"
+      },
+      "definition": {
+        "en": "Reading the order of letters in a DNA molecule.",
+        "de": "Das Auslesen der Buchstabenfolge eines DNA-Moleküls."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "dna-synthesis",
+      "term": {
+        "en": "DNA synthesis",
+        "de": "DNA-Synthese"
+      },
+      "definition": {
+        "en": "Chemically writing new DNA from scratch.",
+        "de": "Das chemische Herstellen neuer DNA von Grund auf."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "synthesis-screening",
+      "term": {
+        "en": "DNA-synthesis screening",
+        "de": "DNA-Synthese-Screening"
+      },
+      "definition": {
+        "en": "Checking DNA orders against sequences of concern and verifying customers before DNA is made.",
+        "de": "Prüfung von DNA-Bestellungen auf bedenkliche Sequenzen und Überprüfung der Kundschaft, bevor DNA hergestellt wird."
+      },
+      "chapter": "is-it-safe"
+    },
+    {
+      "slug": "dual-use",
+      "term": {
+        "en": "Dual use",
+        "de": "Dual Use"
+      },
+      "definition": {
+        "en": "Research, knowledge or technology that can serve peaceful purposes but could also be misused to cause harm.",
+        "de": "Forschung, Wissen oder Technologie, die friedlichen Zwecken dient, aber auch missbraucht werden könnte."
+      },
+      "chapter": "is-it-safe"
+    },
+    {
+      "slug": "engineering-biology",
+      "term": {
+        "en": "Engineering biology",
+        "de": "Engineering Biology"
+      },
+      "definition": {
+        "en": "A near-synonym of synthetic biology that stresses the systematic design-and-build workflow and the path to products.",
+        "de": "Fast gleichbedeutend mit Synthetischer Biologie; betont den systematischen Entwurfs- und Bauprozess und den Weg zum Produkt."
+      },
+      "chapter": "what-is-synthetic-biology"
+    },
+    {
+      "slug": "gene",
+      "term": {
+        "en": "Gene",
+        "de": "Gen"
+      },
+      "definition": {
+        "en": "A stretch of DNA that encodes a product, usually a protein.",
+        "de": "Ein DNA-Abschnitt, der ein Produkt codiert, meist ein Protein."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "genetic-circuit",
+      "term": {
+        "en": "Genetic circuit",
+        "de": "Genetischer Schaltkreis"
+      },
+      "definition": {
+        "en": "An engineered network of genes that senses inputs and produces defined outputs, such as a switch, clock or logic gate.",
+        "de": "Ein konstruiertes Netzwerk von Genen, das Eingangssignale erkennt und definierte Ausgaben erzeugt, etwa ein Schalter, eine Uhr oder ein Logikgatter."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "gmo",
+      "term": {
+        "en": "GMO",
+        "de": "GVO"
+      },
+      "definition": {
+        "en": "Genetically modified organism: in EU and German law, an organism whose genetic material has been altered in a way that does not occur naturally by mating or recombination.",
+        "de": "Gentechnisch veränderter Organismus: nach EU- und deutschem Recht ein Organismus, dessen Erbmaterial so verändert wurde, wie es natürlicherweise durch Kreuzen oder Rekombination nicht vorkommt."
+      },
+      "chapter": "who-decides"
+    },
+    {
+      "slug": "igem",
+      "term": {
+        "en": "iGEM",
+        "de": "iGEM"
+      },
+      "definition": {
+        "en": "The International Genetically Engineered Machine competition, where student teams design and build synthetic biology projects; first held in 2004.",
+        "de": "Der internationale Wettbewerb International Genetically Engineered Machine, in dem Studierendenteams Projekte der Synthetischen Biologie entwerfen und bauen; erstmals 2004."
+      },
+      "chapter": "past-and-future"
+    },
+    {
+      "slug": "metabolic-engineering",
+      "term": {
+        "en": "Metabolic engineering",
+        "de": "Metabolic Engineering"
+      },
+      "definition": {
+        "en": "Rewiring a cell's chemistry so that it makes more of a desired molecule.",
+        "de": "Den Stoffwechsel einer Zelle so umbauen, dass sie mehr von einem gewünschten Molekül herstellt."
+      },
+      "chapter": "what-it-makes"
+    },
+    {
+      "slug": "minimal-cell",
+      "term": {
+        "en": "Minimal cell",
+        "de": "Minimalzelle"
+      },
+      "definition": {
+        "en": "A cell stripped down to close to the smallest set of genes that still supports independent life.",
+        "de": "Eine Zelle, die auf nahezu die kleinste Genausstattung reduziert ist, die noch eigenständiges Leben erlaubt."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "ngt",
+      "term": {
+        "en": "New genomic techniques (NGT)",
+        "de": "Neue genomische Techniken (NGT)"
+      },
+      "definition": {
+        "en": "Genome-editing methods such as CRISPR, as defined in EU law. Since 2026 the EU distinguishes NGT plants of category 1 and 2.",
+        "de": "Genomeditierungsverfahren wie CRISPR im Sinne des EU-Rechts. Seit 2026 unterscheidet die EU NGT-Pflanzen der Kategorie 1 und 2."
+      },
+      "chapter": "who-decides"
+    },
+    {
+      "slug": "part",
+      "term": {
+        "en": "Part (BioBrick)",
+        "de": "Baustein (BioBrick)"
+      },
+      "definition": {
+        "en": "A standardised, reusable piece of DNA with one defined function.",
+        "de": "Ein standardisiertes, wiederverwendbares DNA-Stück mit einer festgelegten Funktion."
+      },
+      "chapter": "engineering-meets-biology",
+      "related": [
+        "device",
+        "system"
+      ]
+    },
+    {
+      "slug": "precision-fermentation",
+      "term": {
+        "en": "Precision fermentation",
+        "de": "Präzisionsfermentation"
+      },
+      "definition": {
+        "en": "Using engineered microbes in fermenters to make specific molecules, such as proteins for food or materials.",
+        "de": "Konstruierte Mikroben in Fermentern nutzen, um bestimmte Moleküle herzustellen, etwa Proteine für Lebensmittel oder Materialien."
+      },
+      "chapter": "what-it-makes"
+    },
+    {
+      "slug": "promoter",
+      "term": {
+        "en": "Promoter",
+        "de": "Promotor"
+      },
+      "definition": {
+        "en": "The DNA on-switch that sets when and how strongly a gene is copied into RNA.",
+        "de": "Der DNA-Einschalter, der festlegt, wann und wie stark ein Gen in RNA kopiert wird."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "protein",
+      "term": {
+        "en": "Protein",
+        "de": "Protein"
+      },
+      "definition": {
+        "en": "A molecular machine or building block, made from a chain of amino acids according to a gene.",
+        "de": "Eine molekulare Maschine oder ein Baustein aus einer Kette von Aminosäuren, gebaut nach Vorlage eines Gens."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "protein-design",
+      "term": {
+        "en": "Protein design",
+        "de": "Proteindesign"
+      },
+      "definition": {
+        "en": "Creating new proteins on the computer instead of copying natural ones, increasingly with AI tools such as AlphaFold and RFdiffusion.",
+        "de": "Neue Proteine am Computer entwerfen statt natürliche zu kopieren, zunehmend mit KI-Werkzeugen wie AlphaFold und RFdiffusion."
+      },
+      "chapter": "the-toolbox"
+    },
+    {
+      "slug": "recoded-genome",
+      "term": {
+        "en": "Recoded genome",
+        "de": "Umcodiertes Genom"
+      },
+      "definition": {
+        "en": "A genome rewritten to use fewer codons, freeing them for new functions or for built-in safety.",
+        "de": "Ein Genom, das so umgeschrieben ist, dass es weniger Codons nutzt, die dann für neue Funktionen oder eingebaute Sicherheit frei werden."
+      },
+      "chapter": "is-it-safe"
+    },
+    {
+      "slug": "repressilator",
+      "term": {
+        "en": "Repressilator",
+        "de": "Repressilator"
+      },
+      "definition": {
+        "en": "A ring of three genes that switch each other off in turn, making gene activity oscillate like a clock.",
+        "de": "Ein Ring aus drei Genen, die sich reihum abschalten, sodass die Genaktivität wie eine Uhr schwingt."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "rbs",
+      "term": {
+        "en": "Ribosome binding site (RBS)",
+        "de": "Ribosomenbindestelle (RBS)"
+      },
+      "definition": {
+        "en": "A short DNA element that tunes how efficiently an RNA message is turned into protein.",
+        "de": "Ein kurzes DNA-Element, das einstellt, wie effizient aus einer RNA-Botschaft Protein wird."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "rna",
+      "term": {
+        "en": "RNA",
+        "de": "RNA"
+      },
+      "definition": {
+        "en": "A short-lived working copy of a gene; some RNA molecules also do jobs of their own.",
+        "de": "Eine kurzlebige Arbeitskopie eines Gens; manche RNA-Moleküle erfüllen auch eigene Aufgaben."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "safety-level",
+      "term": {
+        "en": "Safety level (S1–S4)",
+        "de": "Sicherheitsstufe (S1–S4)"
+      },
+      "definition": {
+        "en": "German classification of genetic engineering work by risk, from S1 (no risk) to S4 (high risk), under § 7 GenTG.",
+        "de": "Deutsche Einstufung gentechnischer Arbeiten nach Risiko, von S1 (kein Risiko) bis S4 (hohes Risiko), nach § 7 GenTG."
+      },
+      "chapter": "who-decides"
+    },
+    {
+      "slug": "synthetic-biology",
+      "term": {
+        "en": "Synthetic biology",
+        "de": "Synthetische Biologie"
+      },
+      "definition": {
+        "en": "Designing and building new biological parts, circuits or whole organisms by applying engineering principles to living systems.",
+        "de": "Entwurf und Bau neuer biologischer Bausteine, Schaltkreise oder ganzer Organismen nach ingenieurwissenschaftlichen Prinzipien."
+      },
+      "chapter": "what-is-synthetic-biology",
+      "related": [
+        "engineering-biology"
+      ]
+    },
+    {
+      "slug": "system",
+      "term": {
+        "en": "System",
+        "de": "System"
+      },
+      "definition": {
+        "en": "Several devices working together to produce a coordinated behaviour.",
+        "de": "Mehrere Devices, die zusammen ein abgestimmtes Verhalten erzeugen."
+      },
+      "chapter": "engineering-meets-biology"
+    },
+    {
+      "slug": "terminator",
+      "term": {
+        "en": "Terminator",
+        "de": "Terminator"
+      },
+      "definition": {
+        "en": "The DNA stop sign that ends transcription.",
+        "de": "Das DNA-Stoppschild, das die Transkription beendet."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "toggle-switch",
+      "term": {
+        "en": "Toggle switch",
+        "de": "Kippschalter"
+      },
+      "definition": {
+        "en": "A two-gene circuit that settles in one of two stable states, giving cells a one-bit memory.",
+        "de": "Ein Schaltkreis aus zwei Genen, der in einem von zwei stabilen Zuständen bleibt: ein Ein-Bit-Speicher für Zellen."
+      },
+      "chapter": "cells-circuits-synthetic-cells"
+    },
+    {
+      "slug": "transcription",
+      "term": {
+        "en": "Transcription",
+        "de": "Transkription"
+      },
+      "definition": {
+        "en": "Copying a gene's DNA into an RNA message.",
+        "de": "Das Kopieren der DNA eines Gens in eine RNA-Botschaft."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "translation",
+      "term": {
+        "en": "Translation",
+        "de": "Translation"
+      },
+      "definition": {
+        "en": "Reading an RNA message to assemble a protein.",
+        "de": "Das Ablesen einer RNA-Botschaft, um ein Protein zusammenzusetzen."
+      },
+      "chapter": "the-code-of-life"
+    },
+    {
+      "slug": "zkbs",
+      "term": {
+        "en": "ZKBS",
+        "de": "ZKBS"
+      },
+      "definition": {
+        "en": "Germany's Central Committee on Biological Safety: experts who advise authorities on how to classify GMO work. It advises; it does not decide.",
+        "de": "Die Zentrale Kommission für die Biologische Sicherheit: Fachleute, die Behörden bei der Einstufung gentechnischer Arbeiten beraten. Sie berät, sie entscheidet nicht."
+      },
+      "chapter": "who-decides"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1953,
+      "category": "tools",
+      "title": {
+        "en": "The double helix",
+        "de": "Die Doppelhelix"
+      },
+      "body": {
+        "en": "Watson and Crick, building on Rosalind Franklin's X-ray data, describe the structure of DNA.",
+        "de": "Watson und Crick beschreiben, gestützt auf Röntgendaten von Rosalind Franklin, die Struktur der DNA."
+      },
+      "source": "https://doi.org/10.1038/171737a0"
+    },
+    {
+      "year": 1961,
+      "category": "tools",
+      "title": {
+        "en": "Genes can be switched",
+        "de": "Gene lassen sich schalten"
+      },
+      "body": {
+        "en": "Jacob and Monod show how bacteria switch the lac genes on and off: the first model of gene regulation.",
+        "de": "Jacob und Monod zeigen, wie Bakterien die lac-Gene an- und abschalten: das erste Modell der Genregulation."
+      },
+      "source": "https://doi.org/10.1016/S0022-2836(61)80072-7"
+    },
+    {
+      "year": 1973,
+      "category": "tools",
+      "title": {
+        "en": "Recombinant DNA",
+        "de": "Rekombinante DNA"
+      },
+      "body": {
+        "en": "Cohen, Boyer and colleagues combine DNA from different sources and copy it in bacteria.",
+        "de": "Cohen, Boyer und Kolleg:innen kombinieren DNA aus verschiedenen Quellen und vermehren sie in Bakterien."
+      },
+      "source": "https://doi.org/10.1073/pnas.70.11.3240"
+    },
+    {
+      "year": 1977,
+      "category": "tools",
+      "title": {
+        "en": "Reading DNA",
+        "de": "DNA lesen"
+      },
+      "body": {
+        "en": "Sanger's chain-termination method makes DNA sequencing practical.",
+        "de": "Sangers Kettenabbruchmethode macht die DNA-Sequenzierung praktikabel."
+      },
+      "source": "https://doi.org/10.1073/pnas.74.12.5463"
+    },
+    {
+      "year": 1982,
+      "category": "medicine",
+      "title": {
+        "en": "Human insulin from bacteria",
+        "de": "Menschliches Insulin aus Bakterien"
+      },
+      "body": {
+        "en": "Insulin made by engineered E. coli becomes the first approved medicine from recombinant DNA.",
+        "de": "Insulin aus gentechnisch veränderten E. coli wird das erste zugelassene Arzneimittel aus rekombinanter DNA."
+      }
+    },
+    {
+      "year": 2000,
+      "category": "organisms",
+      "title": {
+        "en": "The first genetic circuits",
+        "de": "Die ersten genetischen Schaltkreise"
+      },
+      "body": {
+        "en": "A toggle switch and a three-gene oscillator, the repressilator, are published side by side in Nature.",
+        "de": "Ein Kippschalter und ein Drei-Gen-Oszillator, der Repressilator, erscheinen nebeneinander in Nature."
+      },
+      "source": "https://doi.org/10.1038/35002131"
+    },
+    {
+      "year": 2003,
+      "category": "tools",
+      "title": {
+        "en": "Standard parts",
+        "de": "Standardbausteine"
+      },
+      "body": {
+        "en": "The Registry of Standard Biological Parts is founded at MIT, built on the BioBrick standard.",
+        "de": "Am MIT entsteht die Registry of Standard Biological Parts auf Basis des BioBrick-Standards."
+      },
+      "source": "https://blog.igem.org/blog/2023/6/28/celebrating-20-years-of-standard-biological-parts"
+    },
+    {
+      "year": 2004,
+      "category": "society",
+      "title": {
+        "en": "The first iGEM",
+        "de": "Das erste iGEM"
+      },
+      "body": {
+        "en": "Five student teams take part in the first iGEM competition. Twenty years later there are more than 400.",
+        "de": "Fünf Studierendenteams nehmen am ersten iGEM-Wettbewerb teil. Zwanzig Jahre später sind es über 400."
+      },
+      "source": "https://old.igem.org/Previous_Competitions"
+    },
+    {
+      "year": 2006,
+      "category": "medicine",
+      "title": {
+        "en": "Yeast makes a malaria drug precursor",
+        "de": "Hefe stellt Malariamittel-Vorstufe her"
+      },
+      "body": {
+        "en": "Engineered yeast produces artemisinic acid; in 2013 a semi-synthetic production process reaches industrial scale.",
+        "de": "Konstruierte Hefe produziert Artemisininsäure; 2013 erreicht ein halbsynthetisches Verfahren industriellen Maßstab."
+      },
+      "source": "https://doi.org/10.1038/nature04640"
+    },
+    {
+      "year": 2010,
+      "category": "organisms",
+      "title": {
+        "en": "A cell with a synthetic genome",
+        "de": "Eine Zelle mit synthetischem Genom"
+      },
+      "body": {
+        "en": "JCVI-syn1.0: a bacterium runs on a chemically synthesised 1.08-million-letter genome.",
+        "de": "JCVI-syn1.0: Ein Bakterium läuft mit einem chemisch synthetisierten Genom aus 1,08 Millionen Buchstaben."
+      },
+      "source": "https://doi.org/10.1126/science.1190719"
+    },
+    {
+      "year": 2010,
+      "category": "society",
+      "title": {
+        "en": "SYNMIKRO is founded",
+        "de": "SYNMIKRO wird gegründet"
+      },
+      "body": {
+        "en": "The LOEWE Center for Synthetic Microbiology starts in Marburg, now one of Germany's largest synbio hubs.",
+        "de": "In Marburg startet das LOEWE-Zentrum für Synthetische Mikrobiologie, heute eines der größten SynBio-Zentren Deutschlands."
+      }
+    },
+    {
+      "year": 2012,
+      "category": "tools",
+      "title": {
+        "en": "CRISPR becomes programmable",
+        "de": "CRISPR wird programmierbar"
+      },
+      "body": {
+        "en": "Jinek, Charpentier, Doudna and colleagues show that Cas9 can be directed to cut any chosen DNA sequence.",
+        "de": "Jinek, Charpentier, Doudna und Kolleg:innen zeigen, dass Cas9 jede gewünschte DNA-Sequenz schneiden kann."
+      },
+      "source": "https://doi.org/10.1126/science.1225829"
+    },
+    {
+      "year": 2014,
+      "category": "tools",
+      "title": {
+        "en": "Tests on paper",
+        "de": "Tests auf Papier"
+      },
+      "body": {
+        "en": "Freeze-dried, cell-free gene circuits on paper work as cheap diagnostic sensors.",
+        "de": "Gefriergetrocknete, zellfreie Genschaltkreise auf Papier funktionieren als günstige Diagnosesensoren."
+      },
+      "source": "https://wyss.harvard.edu/news/synthetic-biology-on-ordinary-paper-results-off-the-page"
+    },
+    {
+      "year": 2016,
+      "category": "organisms",
+      "title": {
+        "en": "A minimal cell",
+        "de": "Eine Minimalzelle"
+      },
+      "body": {
+        "en": "JCVI-syn3.0 lives with 473 genes, 149 of which have unknown functions.",
+        "de": "JCVI-syn3.0 lebt mit 473 Genen, von denen 149 eine unbekannte Funktion haben."
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27013737/"
+    },
+    {
+      "year": 2017,
+      "category": "society",
+      "title": {
+        "en": "The first GASB conference",
+        "de": "Die erste GASB-Konferenz"
+      },
+      "body": {
+        "en": "The German Association for Synthetic Biology holds its first conference.",
+        "de": "Die Deutsche Gesellschaft für Synthetische Biologie veranstaltet ihre erste Konferenz."
+      }
+    },
+    {
+      "year": 2018,
+      "category": "tools",
+      "title": {
+        "en": "Nobel Prize for directed evolution",
+        "de": "Nobelpreis für gerichtete Evolution"
+      },
+      "body": {
+        "en": "Frances Arnold is honoured for directed evolution of enzymes, with George Smith and Gregory Winter for phage display.",
+        "de": "Frances Arnold wird für die gerichtete Evolution von Enzymen geehrt, mit George Smith und Gregory Winter für Phage Display."
+      },
+      "source": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/"
+    },
+    {
+      "year": 2019,
+      "category": "organisms",
+      "title": {
+        "en": "A recoded E. coli",
+        "de": "Ein umcodiertes E. coli"
+      },
+      "body": {
+        "en": "Syn61: E. coli with a fully synthetic, recoded genome that uses only 61 codons.",
+        "de": "Syn61: E. coli mit einem vollständig synthetischen, umcodierten Genom, das nur 61 Codons nutzt."
+      },
+      "source": "https://doi.org/10.1038/s41586-019-1192-5"
+    },
+    {
+      "year": 2019,
+      "category": "industry",
+      "title": {
+        "en": "Biofoundries join forces",
+        "de": "Biofoundries schließen sich zusammen"
+      },
+      "body": {
+        "en": "The Global Biofoundry Alliance is founded; four German biofoundries are members today.",
+        "de": "Die Global Biofoundry Alliance wird gegründet; heute sind vier deutsche Biofoundries Mitglied."
+      },
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6506534/"
+    },
+    {
+      "year": 2020,
+      "category": "tools",
+      "title": {
+        "en": "Nobel Prize for CRISPR",
+        "de": "Nobelpreis für CRISPR"
+      },
+      "body": {
+        "en": "Emmanuelle Charpentier and Jennifer Doudna are awarded the Nobel Prize in Chemistry.",
+        "de": "Emmanuelle Charpentier und Jennifer Doudna erhalten den Chemie-Nobelpreis."
+      },
+      "source": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-chemistry/"
+    },
+    {
+      "year": 2020,
+      "category": "medicine",
+      "title": {
+        "en": "mRNA vaccines",
+        "de": "mRNA-Impfstoffe"
+      },
+      "body": {
+        "en": "The first mRNA vaccines against COVID-19 are authorised, among them one developed by BioNTech in Mainz.",
+        "de": "Die ersten mRNA-Impfstoffe gegen COVID-19 werden zugelassen, darunter einer, den BioNTech in Mainz entwickelt hat."
+      }
+    },
+    {
+      "year": 2021,
+      "category": "tools",
+      "title": {
+        "en": "AlphaFold2",
+        "de": "AlphaFold2"
+      },
+      "body": {
+        "en": "An AI system predicts protein structures with near-experimental accuracy.",
+        "de": "Ein KI-System sagt Proteinstrukturen fast so genau voraus wie Experimente."
+      },
+      "source": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "year": 2023,
+      "category": "medicine",
+      "title": {
+        "en": "First CRISPR therapy approved",
+        "de": "Erste CRISPR-Therapie zugelassen"
+      },
+      "body": {
+        "en": "The UK approves Casgevy for sickle-cell disease and beta-thalassaemia; the US follows in December.",
+        "de": "Großbritannien lässt Casgevy gegen Sichelzellkrankheit und Beta-Thalassämie zu; die USA folgen im Dezember."
+      },
+      "source": "https://www.imperial.ac.uk/news/249536/uk-approves-world-first-gene-editing-treatment-blood/"
+    },
+    {
+      "year": 2023,
+      "category": "organisms",
+      "title": {
+        "en": "Synthetic yeast chromosomes",
+        "de": "Synthetische Hefechromosomen"
+      },
+      "body": {
+        "en": "The Sc2.0 project reports a yeast strain whose genome is more than half synthetic.",
+        "de": "Das Projekt Sc2.0 meldet einen Hefestamm, dessen Genom zu mehr als der Hälfte synthetisch ist."
+      },
+      "source": "https://www.genomeweb.com/synthetic-biology/synthetic-yeast-chromosome-progress-presented-new-publications"
+    },
+    {
+      "year": 2024,
+      "category": "tools",
+      "title": {
+        "en": "Nobel Prize for protein design",
+        "de": "Nobelpreis für Proteindesign"
+      },
+      "body": {
+        "en": "David Baker, Demis Hassabis and John Jumper are honoured for computational protein design and structure prediction.",
+        "de": "David Baker, Demis Hassabis und John Jumper werden für computergestütztes Proteindesign und Strukturvorhersage geehrt."
+      },
+      "source": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "year": 2024,
+      "category": "society",
+      "title": {
+        "en": "Scientists warn against mirror life",
+        "de": "Warnung vor Spiegelleben"
+      },
+      "body": {
+        "en": "Researchers call for not creating “mirror bacteria”, which could evade immune defences.",
+        "de": "Forschende rufen dazu auf, keine „Spiegelbakterien“ zu erzeugen, die der Immunabwehr entgehen könnten."
+      },
+      "source": "https://www.scientificamerican.com/article/creating-mirror-life-could-be-disastrous-scientists-warn/"
+    },
+    {
+      "year": 2024,
+      "category": "society",
+      "title": {
+        "en": "Marburg's iGEM triple",
+        "de": "Marburgs iGEM-Triple"
+      },
+      "body": {
+        "en": "Marburg wins the iGEM Grand Prize for the third time, after 2018 and 2021.",
+        "de": "Marburg gewinnt nach 2018 und 2021 zum dritten Mal den iGEM Grand Prize."
+      },
+      "source": "https://www.uni-marburg.de/en/prfolder-en/news/marburg-igem-team-wins-again-and-completes-the-triple"
+    },
+    {
+      "year": 2025,
+      "category": "medicine",
+      "title": {
+        "en": "A personalised gene-editing therapy",
+        "de": "Eine personalisierte Gentherapie"
+      },
+      "body": {
+        "en": "An infant with a rare metabolic disorder receives a base-editing therapy designed just for him.",
+        "de": "Ein Säugling mit einer seltenen Stoffwechselerkrankung erhält eine eigens für ihn entworfene Base-Editing-Therapie."
+      },
+      "source": "https://www.pennmedicine.org/news/worlds-first-patient-treated-with-personalized-crispr-therapy"
+    },
+    {
+      "year": 2025,
+      "category": "tools",
+      "title": {
+        "en": "AI reads and writes genomes",
+        "de": "KI liest und schreibt Genome"
+      },
+      "body": {
+        "en": "Evo 2, a genome language model trained on about 9.3 trillion DNA letters, is released.",
+        "de": "Evo 2, ein Genom-Sprachmodell, trainiert mit etwa 9,3 Billionen DNA-Buchstaben, wird vorgestellt."
+      },
+      "source": "https://arcinstitute.org/news/evo2"
+    },
+    {
+      "year": 2026,
+      "category": "society",
+      "title": {
+        "en": "New EU rules for gene-edited plants",
+        "de": "Neue EU-Regeln für genomeditierte Pflanzen"
+      },
+      "body": {
+        "en": "Regulation (EU) 2026/1388 enters into force; it applies from July 2028.",
+        "de": "Die Verordnung (EU) 2026/1388 tritt in Kraft; sie gilt ab Juli 2028."
+      },
+      "source": "https://eur-lex.europa.eu/eli/reg/2026/1388/oj/eng"
+    }
+  ],
+  "applications": [
+    {
+      "slug": "insulin",
+      "sector": "health",
+      "maturity": "market",
+      "title": {
+        "en": "Insulin from microbes",
+        "de": "Insulin aus Mikroben"
+      },
+      "body": {
+        "en": "Since 1982, most insulin has been made by engineered bacteria or yeast instead of being extracted from animal pancreases.",
+        "de": "Seit 1982 wird das meiste Insulin von konstruierten Bakterien oder Hefen hergestellt, statt aus tierischen Bauchspeicheldrüsen gewonnen zu werden."
+      },
+      "example": "Recombinant human insulin",
+      "where": "Worldwide"
+    },
+    {
+      "slug": "mrna-vaccines",
+      "sector": "health",
+      "maturity": "market",
+      "title": {
+        "en": "mRNA vaccines",
+        "de": "mRNA-Impfstoffe"
+      },
+      "body": {
+        "en": "Designed RNA instructions teach the body to recognise a virus. Developed at record speed during the COVID-19 pandemic.",
+        "de": "Entworfene RNA-Anweisungen bringen dem Körper bei, ein Virus zu erkennen. In der COVID-19-Pandemie in Rekordzeit entwickelt."
+      },
+      "example": "BioNTech",
+      "where": "Mainz, Germany"
+    },
+    {
+      "slug": "crispr-therapy",
+      "sector": "health",
+      "maturity": "market",
+      "title": {
+        "en": "Gene-editing therapy",
+        "de": "Gentherapie mit CRISPR"
+      },
+      "body": {
+        "en": "Patients' blood stem cells are edited with CRISPR to treat sickle-cell disease and beta-thalassaemia. Approved in the UK and US in 2023.",
+        "de": "Blutstammzellen von Patient:innen werden mit CRISPR verändert, um Sichelzellkrankheit und Beta-Thalassämie zu behandeln. 2023 in Großbritannien und den USA zugelassen."
+      },
+      "example": "Casgevy",
+      "where": "UK, USA",
+      "source": "https://www.imperial.ac.uk/news/249536/uk-approves-world-first-gene-editing-treatment-blood/"
+    },
+    {
+      "slug": "personalised-editing",
+      "sector": "health",
+      "maturity": "research",
+      "title": {
+        "en": "Personalised base editing",
+        "de": "Personalisiertes Base Editing"
+      },
+      "body": {
+        "en": "A therapy designed for a single patient's rare mutation, delivered directly into the body. A first case in 2025; early results.",
+        "de": "Eine Therapie, entworfen für die seltene Mutation eines einzelnen Patienten und direkt im Körper verabreicht. Ein erster Fall 2025, frühe Ergebnisse."
+      },
+      "example": "First patient treated 2025",
+      "where": "USA",
+      "source": "https://www.pennmedicine.org/news/worlds-first-patient-treated-with-personalized-crispr-therapy"
+    },
+    {
+      "slug": "artemisinin",
+      "sector": "health",
+      "maturity": "pilot",
+      "title": {
+        "en": "Malaria drug precursor from yeast",
+        "de": "Malariamittel-Vorstufe aus Hefe"
+      },
+      "body": {
+        "en": "Engineered yeast makes artemisinic acid, a precursor of the antimalarial artemisinin. Industrial production started in 2013 but did not remain economical against plant-based supply.",
+        "de": "Konstruierte Hefe stellt Artemisininsäure her, eine Vorstufe des Malariamittels Artemisinin. Die industrielle Produktion begann 2013, blieb gegenüber pflanzlicher Gewinnung aber nicht wirtschaftlich."
+      },
+      "example": "Semi-synthetic artemisinin",
+      "where": "Global",
+      "source": "https://doi.org/10.1038/nature12051"
+    },
+    {
+      "slug": "heme",
+      "sector": "food",
+      "maturity": "market",
+      "title": {
+        "en": "Heme for plant-based meat",
+        "de": "Häm für pflanzliches Fleisch"
+      },
+      "body": {
+        "en": "Engineered yeast produces soy leghemoglobin, which gives a plant-based burger its meaty colour and taste. Approved in the US in 2019.",
+        "de": "Konstruierte Hefe stellt Soja-Leghämoglobin her, das einem pflanzlichen Burger fleischähnliche Farbe und Geschmack gibt. 2019 in den USA zugelassen."
+      },
+      "example": "Impossible Foods",
+      "where": "USA",
+      "source": "https://www.fda.gov/news-events/fda-brief/fda-brief-fda-approves-soy-leghemoglobin-color-additive"
+    },
+    {
+      "slug": "animal-free-dairy",
+      "sector": "food",
+      "maturity": "pilot",
+      "title": {
+        "en": "Animal-free dairy proteins",
+        "de": "Tierfreie Milchproteine"
+      },
+      "body": {
+        "en": "Microbes produce milk proteins such as whey or casein by precision fermentation, for cheese and dairy alternatives. Some products are sold in the US; EU approval is pending.",
+        "de": "Mikroben stellen Milchproteine wie Molke oder Kasein per Präzisionsfermentation her, für Käse und Milchalternativen. In den USA teils im Handel, in der EU steht die Zulassung aus."
+      },
+      "example": "Formo and others",
+      "where": "Germany, USA"
+    },
+    {
+      "slug": "spider-silk",
+      "sector": "materials",
+      "maturity": "pilot",
+      "title": {
+        "en": "Spider silk from bacteria",
+        "de": "Spinnenseide aus Bakterien"
+      },
+      "body": {
+        "en": "Bacteria produce spider-silk proteins that become fibres, coatings or cosmetic ingredients. The company reports large water and CO₂ savings (company figures).",
+        "de": "Bakterien stellen Spinnenseidenproteine her, aus denen Fasern, Beschichtungen oder Kosmetikzutaten werden. Das Unternehmen berichtet große Wasser- und CO₂-Einsparungen (Firmenangaben)."
+      },
+      "example": "AMSilk",
+      "where": "Planegg near Munich, Germany",
+      "source": "https://elements.evonik.com/en/articles/1_2026/amsilk.html"
+    },
+    {
+      "slug": "bio-bdo",
+      "sector": "chemicals",
+      "maturity": "market",
+      "title": {
+        "en": "Bio-based chemicals",
+        "de": "Biobasierte Chemikalien"
+      },
+      "body": {
+        "en": "Microbes ferment plant sugars into 1,4-butanediol, a building block for plastics and elastic fibres. A large plant opened in the US in 2025.",
+        "de": "Mikroben vergären Pflanzenzucker zu 1,4-Butandiol, einem Grundstoff für Kunststoffe und elastische Fasern. 2025 ging in den USA eine große Anlage in Betrieb."
+      },
+      "example": "Genomatica / Qore",
+      "where": "USA, Europe",
+      "source": "https://www.chemicalonline.com/doc/world-s-largest-geno-bio-bdo-plant-commences-operations-in-iowa-0001"
+    },
+    {
+      "slug": "gas-fermentation",
+      "sector": "chemicals",
+      "maturity": "market",
+      "title": {
+        "en": "Fuel from steel-mill gas",
+        "de": "Treibstoff aus Stahlwerksgas"
+      },
+      "body": {
+        "en": "Microbes ferment carbon-rich waste gases into ethanol instead of the gas being burned. Plants run in China, India and Belgium (output figures vary between sources).",
+        "de": "Mikroben vergären kohlenstoffreiche Abgase zu Ethanol, statt dass das Gas verbrannt wird. Anlagen laufen in China, Indien und Belgien (Mengenangaben unterscheiden sich je nach Quelle)."
+      },
+      "example": "LanzaTech / ArcelorMittal Steelanol",
+      "where": "Ghent, Belgium",
+      "source": "https://cordis.europa.eu/article/id/443174-microorganisms-transform-pollution-into-sustainable-fuel"
+    },
+    {
+      "slug": "plastic-recycling",
+      "sector": "environment",
+      "maturity": "pilot",
+      "title": {
+        "en": "Enzymes that recycle PET",
+        "de": "Enzyme, die PET recyceln"
+      },
+      "body": {
+        "en": "An engineered enzyme breaks PET plastic back into its building blocks. A first industrial plant in France has been delayed several times.",
+        "de": "Ein konstruiertes Enzym zerlegt PET-Kunststoff wieder in seine Grundbausteine. Eine erste Industrieanlage in Frankreich hat sich mehrfach verzögert."
+      },
+      "example": "Carbios",
+      "where": "France",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-12-18-carbios-maintains-its-commitment-build-longlaville-plant"
+    },
+    {
+      "slug": "arsenic-sensor",
+      "sector": "diagnostics",
+      "maturity": "research",
+      "title": {
+        "en": "Biosensors for drinking water",
+        "de": "Biosensoren für Trinkwasser"
+      },
+      "body": {
+        "en": "Engineered bacteria or cell-free reactions change colour when they detect arsenic or other contaminants. Mostly demonstrated in research and field trials.",
+        "de": "Konstruierte Bakterien oder zellfreie Reaktionen ändern ihre Farbe, wenn sie Arsen oder andere Schadstoffe erkennen. Meist in Forschung und Feldversuchen gezeigt."
+      },
+      "example": "Whole-cell and cell-free sensors",
+      "where": "Worldwide"
+    },
+    {
+      "slug": "paper-diagnostics",
+      "sector": "diagnostics",
+      "maturity": "pilot",
+      "title": {
+        "en": "Paper-based tests",
+        "de": "Tests auf Papier"
+      },
+      "body": {
+        "en": "Freeze-dried gene circuits on paper detect viruses such as Zika or SARS-CoV-2 cheaply and without a lab.",
+        "de": "Gefriergetrocknete Genschaltkreise auf Papier erkennen Viren wie Zika oder SARS-CoV-2 günstig und ohne Labor."
+      },
+      "example": "Cell-free diagnostics",
+      "where": "Worldwide",
+      "source": "https://wyss.harvard.edu/news/synthetic-biology-on-ordinary-paper-results-off-the-page"
+    },
+    {
+      "slug": "enzymes",
+      "sector": "chemicals",
+      "maturity": "market",
+      "title": {
+        "en": "Industrial enzymes",
+        "de": "Industrieenzyme"
+      },
+      "body": {
+        "en": "Optimised enzymes make detergents work at low temperatures and food processing more efficient. Germany has several specialised companies.",
+        "de": "Optimierte Enzyme lassen Waschmittel bei niedrigen Temperaturen wirken und machen Lebensmittelverarbeitung effizienter. In Deutschland gibt es mehrere spezialisierte Firmen."
+      },
+      "example": "BRAIN Biotech, c-LEcta",
+      "where": "Germany"
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "is-synbio-gmo",
+      "topic": "synbio",
+      "q": {
+        "en": "Is synthetic biology the same as genetic engineering?",
+        "de": "Ist Synthetische Biologie dasselbe wie Gentechnik?"
+      },
+      "a": {
+        "en": "It builds on genetic engineering but goes further: standardised parts, whole pathways or genomes and many design–test cycles. Legally, most engineered organisms are GMOs and fall under the Genetic Engineering Act.",
+        "de": "Sie baut auf der Gentechnik auf, geht aber weiter: standardisierte Bausteine, ganze Stoffwechselwege oder Genome und viele Entwurfs- und Testzyklen. Rechtlich sind die meisten konstruierten Organismen GVO und fallen unter das Gentechnikgesetz."
+      }
+    },
+    {
+      "slug": "creating-life",
+      "topic": "synbio",
+      "q": {
+        "en": "Can scientists create life from scratch?",
+        "de": "Kann die Forschung Leben aus dem Nichts erschaffen?"
+      },
+      "a": {
+        "en": "No. Synthetic genomes have been written and “booted up” in existing cells, and minimal cells have been made by stripping genomes down. Building a living cell entirely from lifeless parts has not been achieved.",
+        "de": "Nein. Synthetische Genome wurden geschrieben und in existierenden Zellen „hochgefahren“, Minimalzellen entstanden durch Verschlanken von Genomen. Eine lebende Zelle vollständig aus unbelebten Teilen zu bauen, ist bisher nicht gelungen."
+      }
+    },
+    {
+      "slug": "escape",
+      "topic": "safety",
+      "q": {
+        "en": "What happens if an engineered organism escapes from the lab?",
+        "de": "Was passiert, wenn ein konstruierter Organismus aus dem Labor entweicht?"
+      },
+      "a": {
+        "en": "Most lab strains are weakened and do poorly outside the lab. Containment rules, safety levels and, increasingly, built-in safeguards such as nutrient dependence or kill switches add further layers. Risk is reduced, not zero, which is why work with higher-risk organisms needs permits.",
+        "de": "Die meisten Laborstämme sind geschwächt und kommen außerhalb des Labors schlecht zurecht. Containment-Regeln, Sicherheitsstufen und zunehmend eingebaute Schutzmechanismen wie Nährstoffabhängigkeit oder Kill-Switches bilden weitere Schichten. Das Risiko sinkt, ist aber nicht null. Deshalb braucht Arbeit mit riskanteren Organismen eine Genehmigung."
+      }
+    },
+    {
+      "slug": "who-checks",
+      "topic": "safety",
+      "q": {
+        "en": "Who checks that research is safe in Germany?",
+        "de": "Wer prüft in Deutschland, ob Forschung sicher ist?"
+      },
+      "a": {
+        "en": "Authorities of the federal states receive notifications and grant permits for GMO work. The federal ZKBS advises on safety classifications. Each lab names a project leader and a biosafety officer with certified training.",
+        "de": "Die Behörden der Länder nehmen Anzeigen entgegen und genehmigen gentechnische Arbeiten. Die ZKBS des Bundes berät zur Sicherheitseinstufung. Jedes Labor benennt eine Projektleitung und Beauftragte für die Biologische Sicherheit mit anerkannter Fortbildung."
+      }
+    },
+    {
+      "slug": "diy",
+      "topic": "safety",
+      "q": {
+        "en": "Can anyone do synthetic biology at home?",
+        "de": "Kann jede:r zu Hause Synthetische Biologie betreiben?"
+      },
+      "a": {
+        "en": "There is a community of hobby and community labs, but in Germany any work with GMOs requires a registered facility and qualified staff. DNA suppliers screen orders and verify customers.",
+        "de": "Es gibt eine Community von Hobby- und Gemeinschaftslaboren, aber in Deutschland erfordert jede Arbeit mit GVO eine angemeldete Anlage und qualifiziertes Personal. DNA-Anbieter prüfen Bestellungen und ihre Kundschaft."
+      }
+    },
+    {
+      "slug": "food-labels",
+      "topic": "synbio",
+      "q": {
+        "en": "Will I be able to tell if my food was made with synthetic biology?",
+        "de": "Erkenne ich, ob mein Essen mit Synthetischer Biologie hergestellt wurde?"
+      },
+      "a": {
+        "en": "Food containing or made from GMOs must be labelled in the EU. Under the new rules, from 2028 food from category-1 gene-edited plants will not need a label, but seeds will. Products made by fermentation are assessed case by case.",
+        "de": "Lebensmittel, die GVO enthalten oder daraus bestehen, müssen in der EU gekennzeichnet werden. Nach den neuen Regeln brauchen Lebensmittel aus genomeditierten Pflanzen der Kategorie 1 ab 2028 keine Kennzeichnung, das Saatgut aber schon. Fermentationsprodukte werden im Einzelfall bewertet."
+      }
+    },
+    {
+      "slug": "how-to-start",
+      "topic": "synbio",
+      "q": {
+        "en": "How can I get into synthetic biology?",
+        "de": "Wie steige ich in die Synthetische Biologie ein?"
+      },
+      "a": {
+        "en": "Join an iGEM team, look for internships in synbio labs (see our Atlas), choose a master's programme with a synbio focus, or get active in GASB, where you meet people at every career stage.",
+        "de": "Mach bei einem iGEM-Team mit, such dir ein Praktikum in einem SynBio-Labor (siehe unseren Atlas), wähle einen Masterstudiengang mit SynBio-Schwerpunkt oder werde aktiv bei der GASB, wo du Menschen in jeder Karrierephase triffst."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "slug": "life-from-scratch",
+      "verdict": "myth",
+      "statement": {
+        "en": "Scientists have already created life from scratch.",
+        "de": "Forschende haben bereits Leben aus dem Nichts erschaffen."
+      },
+      "explanation": {
+        "en": "Researchers have written whole genomes and transplanted them into existing cells, and they have stripped cells down to minimal genomes. No one has yet built a living cell entirely from lifeless parts. Even the minimal cell has 149 genes whose function is unknown.",
+        "de": "Forschende haben ganze Genome geschrieben und in existierende Zellen übertragen und Zellen auf Minimalgenome reduziert. Eine lebende Zelle vollständig aus unbelebten Teilen hat noch niemand gebaut. Selbst die Minimalzelle hat 149 Gene mit unbekannter Funktion."
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27013737/"
+    },
+    {
+      "slug": "just-gm-food",
+      "verdict": "myth",
+      "statement": {
+        "en": "Synthetic biology is just another name for GM food.",
+        "de": "Synthetische Biologie ist nur ein anderes Wort für Gentechnik-Essen."
+      },
+      "explanation": {
+        "en": "Most applications today are in medicine, chemicals, materials and diagnostics, often in closed fermenters. Food is one area among many.",
+        "de": "Die meisten Anwendungen liegen heute in Medizin, Chemie, Materialien und Diagnostik, oft in geschlossenen Fermentern. Lebensmittel sind ein Bereich unter vielen."
+      }
+    },
+    {
+      "slug": "insulin-old",
+      "verdict": "fact",
+      "statement": {
+        "en": "You may already have benefited from it.",
+        "de": "Vielleicht hast du schon davon profitiert."
+      },
+      "explanation": {
+        "en": "Insulin made by engineered microbes has been on the market since 1982, mRNA vaccines since 2020, and many detergent and food enzymes come from optimised microbes.",
+        "de": "Insulin aus konstruierten Mikroben ist seit 1982 auf dem Markt, mRNA-Impfstoffe seit 2020, und viele Enzyme in Waschmitteln und Lebensmitteln stammen aus optimierten Mikroben."
+      }
+    },
+    {
+      "slug": "unregulated",
+      "verdict": "myth",
+      "statement": {
+        "en": "Synthetic biology is unregulated in Germany.",
+        "de": "Synthetische Biologie ist in Deutschland unreguliert."
+      },
+      "explanation": {
+        "en": "Every lab working with GMOs must notify or obtain a permit under the Genetic Engineering Act, with trained project leaders and biosafety officers. Release and sale need EU authorisation.",
+        "de": "Jedes Labor, das mit GVO arbeitet, muss nach dem Gentechnikgesetz anzeigen oder eine Genehmigung einholen, mit geschulten Projektleitungen und Beauftragten für Biologische Sicherheit. Freisetzung und Verkauf brauchen eine EU-Zulassung."
+      },
+      "source": "https://www.gesetze-im-internet.de/gentg/__7.html"
+    },
+    {
+      "slug": "ai-changes",
+      "verdict": "fact",
+      "statement": {
+        "en": "AI is changing how biology is engineered.",
+        "de": "KI verändert, wie Biologie konstruiert wird."
+      },
+      "explanation": {
+        "en": "AI predicts protein structures, designs new proteins and suggests better DNA designs. Germany's biosafety committee named AI-based methods as the main driver of synthetic biology in 2026.",
+        "de": "KI sagt Proteinstrukturen voraus, entwirft neue Proteine und schlägt bessere DNA-Entwürfe vor. Die ZKBS benannte 2026 KI-gestützte Methoden als wichtigsten Treiber der Synthetischen Biologie."
+      },
+      "source": "https://zkbs-online.de/service/fachmeldungen/2026/4-monitoringbericht-zur-synthetischen-biologie"
+    },
+    {
+      "slug": "lego",
+      "verdict": "nuance",
+      "statement": {
+        "en": "Building with DNA works like building with Lego.",
+        "de": "Bauen mit DNA funktioniert wie Bauen mit Lego."
+      },
+      "explanation": {
+        "en": "Standard parts make design easier, which is the useful part of the comparison. But genetic parts influence each other, compete for the cell's resources and can mutate. Many designs need several rounds of testing.",
+        "de": "Standardbausteine erleichtern den Entwurf, das stimmt an dem Vergleich. Aber genetische Bausteine beeinflussen sich gegenseitig, konkurrieren um die Ressourcen der Zelle und können mutieren. Viele Entwürfe brauchen mehrere Testrunden."
+      }
+    },
+    {
+      "slug": "escape-zero",
+      "verdict": "nuance",
+      "statement": {
+        "en": "Built-in safety switches make escape impossible.",
+        "de": "Eingebaute Sicherheitsschalter machen ein Entweichen unmöglich."
+      },
+      "explanation": {
+        "en": "Nutrient dependence, kill switches and genetic firewalls strongly reduce the chance that an organism survives outside the lab, but no single method is perfect. That is why they are combined with lab rules and oversight.",
+        "de": "Nährstoffabhängigkeit, Kill-Switches und genetische Firewalls senken die Chance stark, dass ein Organismus außerhalb des Labors überlebt, aber keine einzelne Methode ist perfekt. Deshalb werden sie mit Laborregeln und Aufsicht kombiniert."
+      }
+    },
+    {
+      "slug": "germany-strong",
+      "verdict": "fact",
+      "statement": {
+        "en": "Germany is strong in synthetic biology.",
+        "de": "Deutschland ist stark in der Synthetischen Biologie."
+      },
+      "explanation": {
+        "en": "Germany has major research centres such as SYNMIKRO in Marburg and TU Darmstadt's Centre for Synthetic Biology, four member biofoundries of the global alliance and one of the best iGEM records in the world.",
+        "de": "Deutschland hat große Forschungszentren wie SYNMIKRO in Marburg und das Centre for Synthetic Biology der TU Darmstadt, vier Biofoundries in der globalen Allianz und eine der besten iGEM-Bilanzen weltweit."
+      }
+    }
+  ]
 }

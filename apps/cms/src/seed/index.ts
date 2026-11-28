@@ -67,6 +67,8 @@ const mimeOf = (f: string) => ({ ".webp": "image/webp", ".png": "image/png", ".j
 /** Markdown → Lexical, with ![alt](/media/…) lines turned into upload nodes. */
 async function rich(md?: string): Promise<any> {
   if (!md) return undefined;
+  // Lexical's markdown import does not unescape turndown's backslash escapes ("1\\." → "1.")
+  md = md.replace(/\\([\\`*_{}\[\]()#+\-.!>|~])/g, "$1");
   const chunks = md.split(/\n(?=!\[)|(?<=\))\n/);
   const children: any[] = [];
   let buffer = "";
@@ -307,6 +309,9 @@ async function main() {
   }
   for (const f of guide.faqs) {
     await upsert("faqs", { slug: { equals: f.slug } }, { slug: f.slug, topic: f.topic, q: en(f.q), a: await rich(en(f.a)) }, async () => ({ q: de(f.q), a: f.a.de ? await rich(f.a.de) : undefined }));
+  }
+  for (const item of guide.quiz ?? []) {
+    await upsert("quiz", { slug: { equals: item.slug } }, { slug: item.slug, verdict: item.verdict, statement: en(item.statement), explanation: en(item.explanation), source: item.source }, () => ({ statement: de(item.statement), explanation: de(item.explanation) }));
   }
   log(`guide: ${guide.chapters.length} chapters, ${guide.glossary.length} terms, ${guide.milestones.length} milestones, ${guide.applications.length} applications, ${guide.faqs.length} faqs`);
 

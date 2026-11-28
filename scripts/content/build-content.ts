@@ -203,7 +203,8 @@ const firstParagraph = (s: string, max = 220) => {
       .split(/\n\n+/)
       .map((x) => x.replace(/[#>*_`]|!\[[^\]]*\]\([^)]*\)|\[([^\]]*)\]\([^)]*\)/g, "$1").trim())
       .find((x) => x.length > 60) ?? "";
-  return p.length > max ? p.slice(0, p.lastIndexOf(" ", max)) + "…" : p;
+  const flat = p.replace(/\s+/g, " ");
+  return flat.length > max ? flat.slice(0, flat.lastIndexOf(" ", max)) + "…" : flat;
 };
 
 // ------------------------------------------------------------------ helpers for bilingual pairs
@@ -228,7 +229,8 @@ for (const { en, de } of pair(postsJson)) {
   posts.push({
     slug,
     title: { en: fix(en.title), de: de ? fix(de.title) : undefined },
-    excerpt: { en: fix(en.excerpt?.replace(/\s*\[…\]\s*$/, "…") || firstParagraph(bodyEn)), de: bodyDe ? firstParagraph(bodyDe) : undefined },
+    // WordPress' generated excerpts drop spaces between tags, so derive excerpts from the body
+    excerpt: { en: firstParagraph(bodyEn) || fix(en.excerpt ?? ""), de: bodyDe ? firstParagraph(bodyDe) : undefined },
     body: { en: bodyEn, de: bodyDe },
     date: en.date,
     updated: en.modified,

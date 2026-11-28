@@ -22,7 +22,7 @@ import { Programs } from "./collections/Programs";
 import { Partners } from "./collections/Partners";
 import { Jobs } from "./collections/Jobs";
 import { ContactMessages } from "./collections/ContactMessages";
-import { GuideChapters, Glossary, Milestones, Applications, Faqs } from "./collections/Guide";
+import { GuideChapters, Glossary, Milestones, Applications, Faqs, Quiz } from "./collections/Guide";
 import { Redirects } from "./collections/Redirects";
 import { Settings, Home, Membership } from "./globals";
 
@@ -62,7 +62,7 @@ export default buildConfig({
     defaultLocale: "en",
     fallback: true,
   },
-  collections: [Pages, Posts, Categories, Events, Conferences, People, Labs, Programs, Partners, GuideChapters, Glossary, Milestones, Applications, Faqs, Jobs, ContactMessages, Media, Redirects, Users],
+  collections: [Pages, Posts, Categories, Events, Conferences, People, Labs, Programs, Partners, GuideChapters, Glossary, Milestones, Applications, Faqs, Quiz, Jobs, ContactMessages, Media, Redirects, Users],
   globals: [Settings, Home, Membership],
   cors: [webUrl, serverURL],
   csrf: [webUrl, serverURL],

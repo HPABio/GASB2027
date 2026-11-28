@@ -205,6 +205,8 @@ export type Home = {
 // ---------------------------------------------------------------- SynBio guide
 
 export type GuideInteractive =
+  | "definitions"
+  | "circuits"
   | "dna-to-function"
   | "parts-builder"
   | "dbtl-cycle"
@@ -250,6 +252,9 @@ export type Application = {
 
 export type Faq = { slug: string; topic: "synbio" | "safety" | "membership"; q: L; a: L };
 
+/** Myth-or-fact quiz statement (chapter "values and myths"). */
+export type QuizItem = { slug: string; statement: L; verdict: "myth" | "fact" | "nuance"; explanation: L; source?: string };
+
 export type Snapshot = {
   settings: Settings;
   home: Home;
@@ -271,5 +276,6 @@ export type Snapshot = {
     milestones: Milestone[];
     applications: Application[];
     faqs: Faq[];
+    quiz: QuizItem[];
   };
 };
