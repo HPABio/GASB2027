@@ -1,0 +1,37 @@
+---
+/** Renders one interactive guide module as a React island. */
+import type { Snapshot } from "@gasb/content/types";
+import { loc, type Locale } from "@/i18n";
+import PartsBuilder from "./modules/PartsBuilder";
+import DbtlSimulator from "./modules/DbtlSimulator";
+import Analogies from "./modules/Analogies";
+import Definitions from "./modules/Definitions";
+import Toolbox from "./modules/Toolbox";
+import Circuits from "./modules/Circuits";
+import Applications from "./modules/Applications";
+import SafetyLayers from "./modules/SafetyLayers";
+import RegulationFlow from "./modules/RegulationFlow";
+import MythsQuiz from "./modules/MythsQuiz";
+import Timeline from "./modules/Timeline";
+
+interface Props {
+  name: string;
+  locale: Locale;
+  guide: Snapshot["guide"];
+}
+const { name, locale: lang, guide } = Astro.props;
+const apps = guide.applications.map((a) => ({ slug: a.slug, sector: a.sector, maturity: a.maturity, title: loc(a.title, lang), body: loc(a.body, lang), example: a.example, where: a.where, source: a.source }));
+const quiz = guide.quiz.map((q) => ({ slug: q.slug, verdict: q.verdict, statement: loc(q.statement, lang), explanation: loc(q.explanation, lang), source: q.source }));
+const milestones = guide.milestones.map((m) => ({ year: m.year, category: m.category, title: loc(m.title, lang), body: loc(m.body, lang), source: m.source }));
+---
+{name === "parts-builder" && <PartsBuilder client:visible lang={lang} />}
+{name === "dbtl-cycle" && <DbtlSimulator client:visible lang={lang} />}
+{name === "analogies" && <Analogies client:visible lang={lang} />}
+{name === "definitions" && <Definitions client:visible lang={lang} />}
+{name === "toolbox" && <Toolbox client:visible lang={lang} />}
+{name === "circuits" && <Circuits client:visible lang={lang} />}
+{name === "applications" && <Applications client:visible lang={lang} items={apps} />}
+{name === "safety-layers" && <SafetyLayers client:visible lang={lang} />}
+{name === "regulation-flow" && <RegulationFlow client:visible lang={lang} />}
+{name === "myths" && <MythsQuiz client:visible lang={lang} items={quiz} />}
+{name === "timeline" && <Timeline client:visible lang={lang} items={milestones} />}

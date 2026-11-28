@@ -1,0 +1,124 @@
+---
+import Base from "@/layouts/Base.astro";
+import RichText from "@/components/RichText.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { ArrowRight, BookOpen } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const chapters = [...c.guide.chapters].sort((a, b) => a.order - b.order);
+const L = (p: string) => localePath(locale, p);
+const bySlug = (s: string) => chapters.find((ch) => ch.slug === s);
+const questions = [
+  { q: { en: "What is it, exactly?", de: "Was ist das genau?" }, ch: "what-is-synthetic-biology" },
+  { q: { en: "How do you engineer a living cell?", de: "Wie konstruiert man eine lebende Zelle?" }, ch: "engineering-meets-biology" },
+  { q: { en: "What is it good for?", de: "Wofür ist das gut?" }, ch: "what-it-makes" },
+  { q: { en: "Is it safe?", de: "Ist das sicher?" }, ch: "is-it-safe" },
+  { q: { en: "Who decides what is allowed?", de: "Wer entscheidet, was erlaubt ist?" }, ch: "who-decides" },
+  { q: { en: "Should we be doing this at all?", de: "Sollten wir das überhaupt tun?" }, ch: "values-and-myths" },
+];
+const faqs = c.guide.faqs.filter((f) => f.topic !== "membership");
+const totalMinutes = chapters.reduce((n, ch) => n + ch.readingMinutes, 0);
+const first = chapters[0];
+---
+<Base locale={locale} title={t(locale, "guide.title")} description={t(locale, "guide.intro")}>
+  <section class="border-b">
+    <div class="container-page grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[1.3fr_1fr]">
+      <div>
+        <nav aria-label="Breadcrumb" class="text-sm text-muted-foreground"><a href={L("/")} class="hover:text-foreground">{t(locale, "site.home")}</a> <span class="text-foreground/25">/</span> {t(locale, "nav.guide")}</nav>
+        <h1 class="display-2 mt-6 max-w-[16ch] text-aubergine dark:text-white">{t(locale, "guide.title")}</h1>
+        <p class="lead mt-6">{t(locale, "guide.intro")}</p>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          {first && <a href={L(`/synbio/${first.slug}/`)} class="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "guide.start")}<ArrowRight class="size-4" aria-hidden="true" /></a>}
+          <span class="text-muted-foreground">{chapters.length} {locale === "de" ? "Kapitel" : "chapters"}, {t(locale, "guide.minutes", { n: totalMinutes })}</span>
+        </div>
+      </div>
+      <!-- a genetic construct in SBOL notation: promoter, RBS, coding sequence, terminator -->
+      <figure class="mx-auto w-full max-w-md" aria-hidden="true">
+        <svg viewBox="0 0 400 170" class="h-auto w-full">
+          <line x1="10" y1="110" x2="390" y2="110" class="stroke-foreground/30" stroke-width="3" />
+          <path d="M50 110V58h52m-16-16 16 16-16 16" fill="none" class="stroke-plum dark:stroke-[#f2c6dd]" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M128 110a24 24 0 0 1 48 0Z" class="fill-primary/25 stroke-primary" stroke-width="4" />
+          <path d="M196 84h110l26 26-26 26H196Z" class="fill-primary stroke-primary" stroke-width="4" stroke-linejoin="round" />
+          <path d="M362 110V60m-22 0h44" fill="none" class="stroke-plum dark:stroke-[#f2c6dd]" stroke-width="6" stroke-linecap="round" />
+          <text x="76" y="150" text-anchor="middle" class="fill-muted-foreground text-[12px] font-semibold">{locale === "de" ? "Promotor" : "Promoter"}</text>
+          <text x="152" y="150" text-anchor="middle" class="fill-muted-foreground text-[12px] font-semibold">RBS</text>
+          <text x="262" y="150" text-anchor="middle" class="fill-muted-foreground text-[12px] font-semibold">{locale === "de" ? "Codierende Sequenz" : "Coding sequence"}</text>
+          <text x="362" y="150" text-anchor="middle" class="fill-muted-foreground text-[12px] font-semibold">Terminator</text>
+          <text x="10" y="28" class="fill-foreground/35 font-mono text-[11px] tracking-[0.15em]">ATGGCTAGCAAAGGAGAAGAACTTTTC</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="container-page py-16" aria-labelledby="questions">
+    <h2 id="questions" class="heading-2">{locale === "de" ? "Beginne mit deiner Frage" : "Start with your question"}</h2>
+    <ul class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {questions.map((item) => {
+        const ch = bySlug(item.ch);
+        return ch ? (
+          <li>
+            <a href={L(`/synbio/${ch.slug}/`)} class="group flex h-full flex-col justify-between gap-4 rounded-xl border p-5 hover:border-primary">
+              <span class="text-lg leading-snug font-semibold group-hover:text-primary">{loc(item.q, locale)}</span>
+              <span class="text-sm text-muted-foreground">{t(locale, "guide.chapter", { n: ch.order })}: {loc(ch.title, locale)}</span>
+            </a>
+          </li>
+        ) : null;
+      })}
+    </ul>
+  </section>
+
+  <section class="border-y bg-mist/60 dark:bg-transparent" aria-labelledby="contents">
+    <div class="container-page py-16">
+      <h2 id="contents" class="heading-2">{t(locale, "guide.contents")}</h2>
+      <ol class="mt-8 grid gap-x-10 md:grid-cols-2">
+        {chapters.map((ch) => (
+          <li class="border-b border-foreground/10">
+            <a href={L(`/synbio/${ch.slug}/`)} class="group grid grid-cols-[3rem_1fr] gap-4 py-5">
+              <span class="text-3xl font-extralight text-primary tabular">{String(ch.order).padStart(2, "0")}</span>
+              <span>
+                <span class="block text-lg font-semibold group-hover:text-primary">{loc(ch.title, locale)}</span>
+                <span class="mt-1 block text-[0.97rem] leading-relaxed text-muted-foreground">{loc(ch.summary, locale)}</span>
+                <span class="mt-2 block text-sm text-muted-foreground">{t(locale, "guide.minutes", { n: ch.readingMinutes })}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="container-page grid gap-12 py-16 lg:grid-cols-[1.4fr_1fr]">
+    <div aria-labelledby="faq">
+      <h2 id="faq" class="heading-2">{t(locale, "guide.faq")}</h2>
+      <div class="mt-6 divide-y border-y">
+        {faqs.map((f) => (
+          <details class="group py-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-[1.05rem] font-semibold [&::-webkit-details-marker]:hidden">
+              {loc(f.q, locale)}
+              <span class="text-2xl font-light text-primary transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+            </summary>
+            <RichText value={loc(f.a, locale)} locale={locale} class="mt-2 text-muted-foreground" />
+          </details>
+        ))}
+      </div>
+    </div>
+    <aside class="grid content-start gap-6">
+      <a href={L("/synbio/glossary/")} class="group rounded-2xl border p-6 hover:border-primary">
+        <BookOpen class="size-6 text-primary" stroke-width={1.6} aria-hidden="true" />
+        <span class="heading-3 mt-3 block group-hover:text-primary">{t(locale, "guide.glossary")}</span>
+        <span class="mt-1 block text-muted-foreground">{t(locale, "guide.glossaryIntro")} ({c.guide.glossary.length})</span>
+      </a>
+      <div class="rounded-2xl bg-accent/60 p-6">
+        <h2 class="heading-3">{locale === "de" ? "Wie dieser Leitfaden entstanden ist" : "How this guide was made"}</h2>
+        <p class="mt-2 leading-relaxed text-accent-foreground/90">
+          {locale === "de"
+            ? "Wir haben untersucht, wie 16 Organisationen weltweit Synthetische Biologie erklären, und daraus drei Regeln abgeleitet: Wir zeigen, wo Vergleiche hinken, kennzeichnen, wie ausgereift eine Anwendung ist, und datieren jede rechtliche Aussage."
+            : "We studied how 16 organisations worldwide explain synthetic biology and drew three rules from it: we show where analogies break, label how mature an application is, and date every legal statement."}
+        </p>
+      </div>
+    </aside>
+  </section>
+</Base>
