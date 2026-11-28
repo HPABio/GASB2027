@@ -1,0 +1,535 @@
+[
+  {
+    "slug": "gasb-2023",
+    "edition": 7,
+    "title": {
+      "en": "GASB 7 × Designer Biology",
+      "de": "GASB 7 × Designer Biology"
+    },
+    "year": 2023,
+    "dateLabel": {
+      "en": "18–20 September 2023",
+      "de": "18.–20. September 2023"
+    },
+    "start": "2023-09-18",
+    "end": "2023-09-20",
+    "city": "Freiburg",
+    "venue": "Kollegiengebäude I, University of Freiburg",
+    "summary": {
+      "en": "The 7th annual GASB conference, held together with the EFB's Designer Biology series, brought synthetic biology and biomaterials researchers to Freiburg.",
+      "de": "Die 7. GASB-Jahrestagung fand gemeinsam mit der Designer-Biology-Reihe der EFB in Freiburg statt und brachte Forschende aus Synthetischer Biologie und Biomaterialien zusammen."
+    },
+    "topics": [],
+    "keynotes": [
+      {
+        "name": "Birte Höcker",
+        "affiliation": "University of Bayreuth",
+        "url": "https://www.proteindesign.uni-bayreuth.de/en/index.html",
+        "photo": {
+          "src": "/media/2022/12/Birte-rund-w480.webp",
+          "width": 480,
+          "height": 480,
+          "alt": {
+            "en": "Birte Höcker"
+          }
+        }
+      },
+      {
+        "name": "Wilfried Weber",
+        "affiliation": "University of Freiburg",
+        "url": "https://www.bioss.uni-freiburg.de/groups/synthetic-biology/group-members/",
+        "photo": {
+          "src": "/media/2023/02/weber-rund-w480.webp",
+          "width": 480,
+          "height": 480,
+          "alt": {
+            "en": "Wilfried Weber"
+          }
+        }
+      },
+      {
+        "name": "Roman Jerala",
+        "affiliation": "National Institute of Chemistry Ljubljana",
+        "url": "https://www.ki.si/en/departments/d12-department-of-synthetic-biology-and-immunology/",
+        "photo": {
+          "src": "/media/2022/12/Jerala-rund-w480.webp",
+          "width": 480,
+          "height": 480,
+          "alt": {
+            "en": "Roman Jerala"
+          }
+        }
+      },
+      {
+        "name": "Alison Smith",
+        "affiliation": "University of Cambridge",
+        "url": "https://www.engbio.cam.ac.uk/news/synbio-sri-collaborator-alison-smith-featured-on-bbcs-the-life-scientific",
+        "photo": {
+          "src": "/media/2023/02/Alison-rund-w480.webp",
+          "width": 480,
+          "height": 480,
+          "alt": {
+            "en": "Alison Smith"
+          }
+        }
+      },
+      {
+        "name": "Ron Milo",
+        "affiliation": "Weizmann Institute of Science",
+        "url": "https://www.weizmann.ac.il/plants/Milo/home",
+        "photo": {
+          "src": "/media/2023/02/Milo-rund-w480.webp",
+          "width": 480,
+          "height": 480,
+          "alt": {
+            "en": "Ron Milo"
+          }
+        }
+      }
+    ],
+    "image": {
+      "src": "/media/2023/02/GASB7-Organizers.webp",
+      "width": 1500,
+      "height": 326,
+      "alt": {
+        "en": "GASB 7 × Designer Biology organisers"
+      }
+    }
+  },
+  {
+    "slug": "gasb-2022",
+    "edition": 6,
+    "title": {
+      "en": "GASB 2022 Conference",
+      "de": "GASB 2022 Conference"
+    },
+    "year": 2022,
+    "dateLabel": {
+      "en": "September 21-23, 2022",
+      "de": "Thursday, September 21-23, 2022"
+    },
+    "summary": {
+      "en": ""
+    },
+    "topics": [
+      "Arren Bar-Even Visionary Lecture",
+      "Xenobiology and Tools",
+      "Minimal Cell",
+      "Metabolic Engineering",
+      "Newcomer",
+      "Yeast Synthetic Biology",
+      "Tools & Optogenetics",
+      "Plant Synthetic Biology",
+      "Microbial SynBio",
+      "Genome & Eukaryotic",
+      "RNA Synthetic Biology"
+    ],
+    "keynotes": [
+      {
+        "name": "Tobias Erb",
+        "affiliation": "Max Planck Institute Marburg"
+      },
+      {
+        "name": "Sven Panke",
+        "affiliation": "ETH Zürich"
+      },
+      {
+        "name": "Matias Zurbriggen",
+        "affiliation": "HHU Düsseldorf"
+      },
+      {
+        "name": "Vitor Pinheiro",
+        "affiliation": "KU Leuven"
+      },
+      {
+        "name": "Christoph Wittmann",
+        "affiliation": "Saarland University"
+      },
+      {
+        "name": "Seraphine Wegner",
+        "affiliation": "University of Münster"
+      },
+      {
+        "name": "Sonja Billerbeck",
+        "affiliation": "University of Groningen"
+      },
+      {
+        "name": "Claudia Höbartner",
+        "affiliation": "University of Würzburg"
+      },
+      {
+        "name": "Markus Jeschek",
+        "affiliation": "University of Regensburg"
+      },
+      {
+        "name": "Dario Leister",
+        "affiliation": "LMU Munich"
+      },
+      {
+        "name": "Pascale Daran-Lapujade",
+        "affiliation": "TU Delft"
+      }
+    ],
+    "image": {
+      "src": "/media/2023/03/Eventbrite-Banner.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "en": "GASB 2022 Conference  – The 6th GASB conference"
+      }
+    },
+    "city": "Würzburg",
+    "venue": "Helmholtz Institute for RNA-based Infection Research (HIRI)",
+    "start": "2022-09-21",
+    "end": "2022-09-23"
+  },
+  {
+    "slug": "gasb-2021",
+    "edition": 5,
+    "title": {
+      "en": "GCSB 2021 – German Conference on Synthetic Biology",
+      "de": "GCSB 2021"
+    },
+    "year": 2021,
+    "dateLabel": {
+      "en": "September 1-3, 2021",
+      "de": "Thursday, September 1-3, 2021"
+    },
+    "summary": {
+      "en": "Due to the still ongoing pandemic, this year’s conference will have to take place digitally again. However, we made the event FREE TO REGISTER for everyone  and as always, we have a great ensemble of speakers prepared for you.\n\nOur sessions this year include, Metabolic engineering, Cell Free SynBio, Materials and Commodities, Protein Engineering, Plant & Photosynthetic SynBio, SynBio Tools, Networks and Circuits, Software, Computation, and Automation in SynBio, RNA SynBio, Diagnostics and Medical SynBio, as well as two Breakout Sessions discussing “SynBio in Space” and “Biosecurity”.\n\nAll sessions are followed by a “Meet the Speaker” Q&A on a virtual gathering platform to give you the chance to dig deeper into specific topics and discuss the latest and greatest scientific discoveries. The platform also provides digital break rooms to hang out and meet new people as interested in Synthetic Biology as you.",
+      "de": "Due to the still ongoing pandemic, this year’s conference will have to take place digitally again. However, we made the event FREE TO REGISTER for everyone  and as always, we have a great ensemble of speakers prepared for you.\n\nOur sessions this year include, Metabolic engineering, Cell Free SynBio, Materials and Commodities, Protein Engineering, Plant & Photosynthetic SynBio, SynBio Tools, Networks and Circuits, Software, Computation, and Automation in SynBio, RNA SynBio, Diagnostics and Medical SynBio, as well as two Breakout Sessions discussing “SynBio in Space” and “Biosecurity”.\n\nAll sessions are followed by a “Meet the Speaker” Q&A on a virtual gathering platform to give you the chance to dig deeper into specific topics and discuss the latest and greatest scientific discoveries. The platform also provides digital break rooms to hang out and meet new people as interested in Synthetic Biology as you."
+    },
+    "topics": [
+      "Metabolic Engineering",
+      "Cell Free SynBio",
+      "RNA SynBio",
+      "Networks and Circuits",
+      "Software, Computation and Medical SynBio",
+      "Protein Engineering",
+      "Materials and Commodities",
+      "Plant & Photosynthetic SynBio",
+      "SynBio Tools"
+    ],
+    "keynotes": [
+      {
+        "name": "Mathias Steiger",
+        "affiliation": "TU Vienna"
+      },
+      {
+        "name": "Kerstin Göpfrich",
+        "affiliation": "Max Planck Institute Heidelberg"
+      },
+      {
+        "name": "Maria Derosa",
+        "affiliation": "Charleton University"
+      },
+      {
+        "name": "Thomas Gorochowski",
+        "affiliation": "University of Bristol"
+      },
+      {
+        "name": "Rennos Fragkoudis",
+        "affiliation": "University of Edinburgh"
+      },
+      {
+        "name": "Dirk Grimm",
+        "affiliation": "Heidelberg University"
+      },
+      {
+        "name": "Bruno Correia",
+        "affiliation": "Swiss Federal Institute of Technology Lausanne"
+      },
+      {
+        "name": "Tom de Greef",
+        "affiliation": "Eindhoven University of Technology"
+      },
+      {
+        "name": "Alistair McCormick",
+        "affiliation": "University of Edinburgh"
+      },
+      {
+        "name": "Julius Lucks",
+        "affiliation": "Northwestern University"
+      }
+    ],
+    "image": {
+      "src": "/media/2023/03/GCSB2021.webp",
+      "width": 1021,
+      "height": 512,
+      "alt": {
+        "en": "GCSB 2021 – German Conference on Synthetic Biology – The 5th GASB"
+      }
+    },
+    "city": "Online",
+    "start": "2021-09-01",
+    "end": "2021-09-03"
+  },
+  {
+    "slug": "gasb-2020",
+    "edition": 4,
+    "title": {
+      "en": "GCSB 2020 – German Conference on Synthetic Biology",
+      "de": "GCSB 2020"
+    },
+    "year": 2020,
+    "dateLabel": {
+      "en": "September 24-25, 2020",
+      "de": "Thursday, September 24-25, 2020"
+    },
+    "summary": {
+      "en": "This year again, the German Association for Synthetic Biology – GASB e.V. invited to the German Conference on Synthetic Biology – GCSB, for which Prof. Barbara Di Ventura acted as conference chair. Due to the ongoing COVID pandemic, the event was held virtually instead of in Freiburg im Breisgau and became an international success with almost 600 registered participants. Since the GCSB tickets in the past only covered the conference costs (location, catering, travel expenses), this year the participants were able to participate free of charge due to the lack of event costs, as vice head of the GASB steering committee Hendrik Cooper explained.\n\nThe conference was overshadowed by the unexpected passing of GASB chairman Dr. Arren Bar-Even (MPI for Molecular Plant Physiology), who was commemorated with a minute of silence. Additionally, GASB dedicated this year’s GCSB conference to him. As Dr. Nicolas Krink, head of the GASB steering committee, stated, the synthetic biology scientific community is not only losing a brilliant and visionary mind, but also an actor who, through his work at GASB, played an active role in the development of synthetic biology. His death will leave a void in many areas, as well as in his companions.",
+      "de": "This year again, the German Association for Synthetic Biology – GASB e.V. invited to the German Conference on Synthetic Biology – GCSB, for which Prof. Barbara Di Ventura acted as conference chair. Due to the ongoing COVID pandemic, the event was held virtually instead of in Freiburg im Breisgau and became an international success with almost 600 registered participants. Since the GCSB tickets in the past only covered the conference costs (location, catering, travel expenses), this year the participants were able to participate free of charge due to the lack of event costs, as vice head of the GASB steering committee Hendrik Cooper explained.\n\nThe conference was overshadowed by the unexpected passing of GASB chairman Dr. Arren Bar-Even (MPI for Molecular Plant Physiology), who was commemorated with a minute of silence. Additionally, GASB dedicated this year’s GCSB conference to him. As Dr. Nicolas Krink, head of the GASB steering committee, stated, the synthetic biology scientific community is not only losing a brilliant and visionary mind, but also an actor who, through his work at GASB, played an active role in the development of synthetic biology. His death will leave a void in many areas, as well as in his companions."
+    },
+    "topics": [
+      "Synthetic Systems Biology",
+      "Plant Synthetic Biology",
+      "Mammalian Synthetic Biology",
+      "Metabolic Engineering",
+      "Tools & Genome Editing",
+      "SynBio Based Compound Production",
+      "Minimal Synthetic Biology",
+      "Protein Engineering",
+      "Computational Synthetic Biology"
+    ],
+    "keynotes": [
+      {
+        "name": "Victor de Lorenzo",
+        "affiliation": "Centro Nacional de Biotecnología | CSIC"
+      },
+      {
+        "name": "Nicola Patron",
+        "affiliation": "TU Darmstadt"
+      },
+      {
+        "name": "Yaakov Benenson",
+        "affiliation": "ETH Zürich"
+      },
+      {
+        "name": "Verena Siewers",
+        "affiliation": "Chalmers University"
+      },
+      {
+        "name": "Chase Beisel",
+        "affiliation": "Helmholtz Centre for Infection Research"
+      },
+      {
+        "name": "Eriko Takano",
+        "affiliation": "University of Manchester"
+      },
+      {
+        "name": "Katharina Landfester",
+        "affiliation": "Max Planck Institute for Polymer Research"
+      },
+      {
+        "name": "Andreas Möglich",
+        "affiliation": "University of Bayreuth"
+      },
+      {
+        "name": "Heike Siebert",
+        "affiliation": "FU Berlin"
+      }
+    ],
+    "image": {
+      "src": "/media/2021/07/GCSB2020banner.webp",
+      "width": 1239,
+      "height": 494,
+      "alt": {
+        "en": "GCSB 2020 – German Conference on Synthetic Biology – The 4th GASB"
+      }
+    },
+    "city": "Online",
+    "start": "2020-09-24",
+    "end": "2020-09-25"
+  },
+  {
+    "slug": "gasb-2019",
+    "edition": 3,
+    "title": {
+      "en": "GCSB 2019 – German Conference on Synthetic Biology",
+      "de": "GCSB 2019"
+    },
+    "year": 2019,
+    "dateLabel": {
+      "en": "September 12 – 13, 2019",
+      "de": "Thursday, September 12 – 13, 2019"
+    },
+    "summary": {
+      "en": "On the 12th and 13th of September 2019, the German Association for Synthetic Biology – GASB e.V. hosted the GCSB – the German Conference on Synthetic Biology at the RWTH Aachen. GASB’s annual conference is one of the main networking platforms for synthetic biologists from Germany and Europe. This year, the GASB event organization team was supported by DECHEMA e.V. (the association for technical chemistry and biotechnology).\n\nThe presented scientific topics ranged from synthetic biology in plant and mammalian cells over to the minimal cell and cell-free approaches to metabolic engineering, protein engineering, and synthetic biology tools. Moreover, researchers from xenobiology and computational biology joined the conference which was rounded off by a panel discussion about the impact and opportunities of synthetic biology in industry and a breakout session on the legal and regulatory requirements for synthetic biology. Besides current research topics and results of basic and applied sciences, the latest technology and tool developments were presented by representatives of industry and companies.\n\n- Victoria Steffen (LENIOBIO)\n\n- Philip Kuhn (GENEART)\n\n- Andreas Meyer (FGEN GmbH)\n\n- Law and Patents\n\n- Karl-Heinz Maurer (AB Enzymes)",
+      "de": "On the 12th and 13th of September 2019, the German Association for Synthetic Biology – GASB e.V. hosted the GCSB – the German Conference on Synthetic Biology at the RWTH Aachen. GASB’s annual conference is one of the main networking platforms for synthetic biologists from Germany and Europe. This year, the GASB event organization team was supported by DECHEMA e.V. (the association for technical chemistry and biotechnology).\n\nThe presented scientific topics ranged from synthetic biology in plant and mammalian cells over to the minimal cell and cell-free approaches to metabolic engineering, protein engineering, and synthetic biology tools. Moreover, researchers from xenobiology and computational biology joined the conference which was rounded off by a panel discussion about the impact and opportunities of synthetic biology in industry and a breakout session on the legal and regulatory requirements for synthetic biology. Besides current research topics and results of basic and applied sciences, the latest technology and tool developments were presented by representatives of industry and companies.\n\n- Victoria Steffen (LENIOBIO)\n\n- Philip Kuhn (GENEART)\n\n- Andreas Meyer (FGEN GmbH)\n\n- Law and Patents\n\n- Karl-Heinz Maurer (AB Enzymes)"
+    },
+    "topics": [
+      "Protein Engineering",
+      "Xenobiology",
+      "Metabolic Engineering",
+      "Plant Synthetic Biology",
+      "Minimal Cell and Cell Free SynBio",
+      "Systems Biology / Computational Biology / Genetic Networks",
+      "Mammalian and Medical Biology"
+    ],
+    "keynotes": [
+      {
+        "name": "Wilfried Weber",
+        "affiliation": "University of Freiburg"
+      },
+      {
+        "name": "Ulrich Schwaneberg",
+        "affiliation": "RWTH Aachen"
+      },
+      {
+        "name": "Jörg Stülke",
+        "affiliation": "University of Göttingen"
+      },
+      {
+        "name": "Tobias Erb",
+        "affiliation": "Max Planck Institute of Marburg"
+      },
+      {
+        "name": "Mustafa Khammash",
+        "affiliation": "ETH Zürich"
+      },
+      {
+        "name": "Andreas Weber",
+        "affiliation": "University of Düsseldorf"
+      },
+      {
+        "name": "Victor Pinheiro",
+        "affiliation": "KU Leuven"
+      },
+      {
+        "name": "Cornelia Palivan",
+        "affiliation": "University of Basel"
+      }
+    ],
+    "image": {
+      "src": "/media/2021/07/GSB-FB-Titel.webp",
+      "width": 1200,
+      "height": 628,
+      "alt": {
+        "en": "GCSB 2019 – German Conference on Synthetic Biology – The 3rd GASB"
+      }
+    },
+    "start": "2019-09-12",
+    "end": "2019-09-13"
+  },
+  {
+    "slug": "gasb-2018",
+    "edition": 2,
+    "title": {
+      "en": "GASB II Conference",
+      "de": "GASB II Conference"
+    },
+    "year": 2018,
+    "dateLabel": {
+      "en": "September 27 – 28, 2018",
+      "de": "Thursday, September 27 – 28, 2018"
+    },
+    "summary": {
+      "en": "The GASB II Conference will take place in Berlin this year. After a successful GASB I conference with more than 100 participants, 26 scientific talks, a panel discussion and a poster session, GASB II will be continued in a similar fashion.",
+      "de": "The GASB II Conference will take place in Berlin this year. After a successful GASB I conference with more than 100 participants, 26 scientific talks, a panel discussion and a poster session, GASB II will be continued in a similar fashion."
+    },
+    "topics": [
+      "Plant Synthetic Biology",
+      "Computational Synthetic Biology",
+      "Synthetic Microbial Metabolism",
+      "Synthetic Microbial Networks",
+      "Mammalian & Eukaryotic Synthetic Biology",
+      "Minimal Cell",
+      "Enzyme and Protein Engineering"
+    ],
+    "keynotes": [
+      {
+        "name": "Heribert Warzecha",
+        "affiliation": "TU Darmstadt"
+      },
+      {
+        "name": "Christoph Flamm",
+        "affiliation": "University of Vienna"
+      },
+      {
+        "name": "Lars Blank",
+        "affiliation": "RWTH Aachen"
+      },
+      {
+        "name": "Anke Becker",
+        "affiliation": "Synmikro Marburg"
+      },
+      {
+        "name": "Barbara di Ventura",
+        "affiliation": "University of Freiburg"
+      },
+      {
+        "name": "Seraphine Wegner",
+        "affiliation": "Max Planck Institute Mainz"
+      },
+      {
+        "name": "Ned Budisa",
+        "affiliation": "TU Berlin"
+      }
+    ],
+    "image": {
+      "src": "/media/2023/01/Screenshot-from-2023-01-30-00-21-13.webp",
+      "width": 506,
+      "height": 389,
+      "alt": {
+        "en": "GASB II Conference"
+      }
+    },
+    "start": "2018-09-27",
+    "end": "2018-09-28"
+  },
+  {
+    "slug": "gasb-2017",
+    "edition": 1,
+    "title": {
+      "en": "GASB I",
+      "de": "GASB I"
+    },
+    "year": 2017,
+    "dateLabel": {
+      "en": "November 24 – 25, 2017",
+      "de": "Friday, November 24 – 25, 2017"
+    },
+    "summary": {
+      "en": ""
+    },
+    "topics": [
+      "Minimal Cells/ in vitro Synthetic Biology",
+      "Tools in Synthetic Biology",
+      "Metabolic Engineering",
+      "Computational Synthetic Biology",
+      "Application"
+    ],
+    "keynotes": [
+      {
+        "name": "Reinhard Lipowsky",
+        "affiliation": "Max Planck Institute Potsdam-Golm"
+      },
+      {
+        "name": "Beatrix Süß",
+        "affiliation": "TU Darmstadt"
+      },
+      {
+        "name": "Arren Bar-Even",
+        "affiliation": "Max Planck Institute Potsdam-Golm"
+      },
+      {
+        "name": "Steffen Klamt",
+        "affiliation": "Max Planck Institute Magdeburg"
+      },
+      {
+        "name": "Michael Bott",
+        "affiliation": "Jülich GmbH"
+      }
+    ],
+    "image": {
+      "src": "/media/2023/01/Screenshot-from-2023-01-30-00-17-16.webp",
+      "width": 571,
+      "height": 335,
+      "alt": {
+        "en": "GASB I"
+      }
+    },
+    "start": "2017-11-24",
+    "end": "2017-11-25"
+  }
+]

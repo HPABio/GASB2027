@@ -1,0 +1,83 @@
+---
+import Logo from "@/components/brand/Logo.astro";
+import { localePath, loc, t, type Locale } from "@/i18n";
+import type { Settings } from "@gasb/content/types";
+import SocialIcon from "./SocialIcon.astro";
+
+interface Props {
+  locale: Locale;
+  settings: Settings;
+}
+const { locale, settings } = Astro.props;
+const L = (p: string) => localePath(locale, p);
+const cols = [
+  {
+    title: t(locale, "footer.explore"),
+    links: [
+      [t(locale, "nav.guide"), L("/synbio/")],
+      [t(locale, "nav.atlas.labs"), L("/atlas/labs/")],
+      [t(locale, "nav.atlas.masters"), L("/atlas/masters/")],
+      [t(locale, "nav.activities.events"), L("/events/")],
+      [t(locale, "nav.news"), L("/news/")],
+      [t(locale, "nav.jobs"), L("/jobs/")],
+    ],
+  },
+  {
+    title: t(locale, "footer.association"),
+    links: [
+      [t(locale, "nav.about.mission"), L("/about/")],
+      [t(locale, "nav.about.team"), L("/about/team/")],
+      [t(locale, "nav.about.advisory"), L("/about/advisory-board/")],
+      [t(locale, "nav.activities.conferences"), L("/activities/conferences/")],
+      [t(locale, "nav.activities.politics"), L("/activities/politics/")],
+      [t(locale, "nav.about.membership"), L("/membership/")],
+      [t(locale, "footer.memberPortal"), settings.memberPortalUrl],
+    ],
+  },
+];
+const year = new Date().getFullYear();
+---
+<footer class="mt-24 bg-strong text-strong-foreground">
+  <div class="container-page grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
+    <div class="max-w-sm">
+      <Logo inverted showName={false} />
+      <p class="mt-5 text-[0.95rem] leading-relaxed text-white/70">{t(locale, "footer.about")}</p>
+      <div class="mt-6 flex gap-2">
+        {settings.social.map((s) => (
+          <a href={s.url} rel="noopener" target="_blank" class="inline-flex size-10 items-center justify-center rounded-md bg-white/8 text-white/80 hover:bg-white/15 hover:text-white" aria-label={`GASB ${s.platform}`}>
+            <SocialIcon platform={s.platform} class="size-[1.1rem]" />
+          </a>
+        ))}
+      </div>
+    </div>
+    {cols.map((c) => (
+      <nav aria-label={c.title}>
+        <h2 class="text-sm font-semibold text-white">{c.title}</h2>
+        <ul class="mt-4 grid gap-2.5">
+          {c.links.map(([label, href]) => (
+            <li><a href={href} class="text-[0.95rem] text-white/70 hover:text-white">{label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    ))}
+    <div>
+      <h2 class="text-sm font-semibold text-white">{t(locale, "nav.contact")}</h2>
+      <address class="mt-4 text-[0.95rem] leading-relaxed text-white/70 not-italic">
+        GASB e.V.<br />
+        {settings.address.street}<br />
+        {settings.address.postalCode} {settings.address.city}<br />
+        <a href={`mailto:${settings.email}`} class="mt-2 inline-block text-white hover:underline">{settings.email}</a>
+      </address>
+      <a href={L("/contact/")} class="mt-4 inline-block text-[0.95rem] text-white/70 underline-offset-4 hover:text-white hover:underline">{t(locale, "nav.contact")}</a>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-page flex flex-col gap-3 py-6 text-sm text-white/55 sm:flex-row sm:items-center sm:justify-between">
+      <p>© {year} {settings.legalName} · {t(locale, "footer.register", { court: settings.register.court, number: settings.register.number })}</p>
+      <ul class="flex gap-5">
+        <li><a href={L("/imprint/")} class="hover:text-white">{t(locale, "footer.imprint")}</a></li>
+        <li><a href={L("/privacy/")} class="hover:text-white">{t(locale, "footer.privacy")}</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

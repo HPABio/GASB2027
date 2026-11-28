@@ -1,0 +1,30 @@
+---
+/**
+ * Static fallback for old WordPress URLs (for hosts that ignore _redirects): a tiny page that
+ * redirects immediately and tells search engines the canonical target.
+ */
+import { getContent } from "@/lib/content";
+
+export async function getStaticPaths() {
+  const LIVE = /^\/(de\/)?(news|events|atlas|about|activities|synbio|membership|contact|imprint|privacy|jobs)(\/|$)/;
+  const { redirects } = await getContent();
+  return redirects
+    .filter((r) => r.from !== r.to && r.from !== "/" && r.from !== "/de/" && !LIVE.test(r.from))
+    .map((r) => ({ params: { legacy: r.from.replace(/^\/|\/$/g, "") }, props: { to: r.to } }));
+}
+const { to } = Astro.props as { to: string };
+const target = new URL(to, Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={target} />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+  </head>
+  <body>
+    <p>This page has moved to <a href={to}>{target}</a>.</p>
+  </body>
+</html>

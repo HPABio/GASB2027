@@ -1,0 +1,47 @@
+[
+  {
+    "id": 15,
+    "count": 14,
+    "description": "",
+    "link": "https://gasb.de/mec-category/conference/",
+    "name": "Conference",
+    "slug": "conference",
+    "taxonomy": "mec_category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/mec_category/15",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/mec_category"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/mec_category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/mec-events?mec_category=15"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

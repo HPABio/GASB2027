@@ -1,0 +1,111 @@
+---
+import Base from "@/layouts/Base.astro";
+import Interactive from "@/components/guide/Interactive.astro";
+import ReadingStrand from "@/components/guide/ReadingStrand";
+import { getContent } from "@/lib/content";
+import { richTextToHtml } from "@/lib/richtext";
+import { loc, localePath, locales, t, type Locale } from "@/i18n";
+import { ArrowLeft, ArrowRight } from "@lucide/astro";
+
+export async function getStaticPaths() {
+  const c = await getContent();
+  return locales.flatMap((locale) => c.guide.chapters.map((ch) => ({ params: { lang: locale === "en" ? undefined : locale, chapter: ch.slug }, props: { locale, slug: ch.slug } })));
+}
+const { locale, slug } = Astro.props as { locale: Locale; slug: string };
+const c = await getContent();
+const chapters = [...c.guide.chapters].sort((a, b) => a.order - b.order);
+const idx = chapters.findIndex((ch) => ch.slug === slug);
+const ch = chapters[idx]!;
+const prev = chapters[idx - 1];
+const next = chapters[idx + 1];
+const L = (p: string) => localePath(locale, p);
+const html = richTextToHtml(loc(ch.body, locale), locale, import.meta.env.PUBLIC_CMS_URL ?? "");
+const parts = html.split(/<p>::interactive\[([a-z-]+)\]<\/p>/);
+const usedInline = parts.filter((_, i) => i % 2 === 1);
+const keyIdeas = loc(ch.keyIdeas, locale) ?? [];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  name: loc(ch.title, locale),
+  description: loc(ch.summary, locale),
+  inLanguage: locale,
+  isPartOf: { "@type": "Course", name: t(locale, "guide.title") },
+  educationalLevel: "beginner",
+  timeRequired: `PT${ch.readingMinutes}M`,
+};
+---
+<Base locale={locale} title={`${loc(ch.title, locale)} – ${t(locale, "nav.guide")}`} description={loc(ch.summary, locale)} type="article" jsonLd={jsonLd}>
+  <ReadingStrand client:idle label={t(locale, "guide.progress")} />
+  <div class="container-page grid gap-12 pt-10 lg:grid-cols-[15rem_minmax(0,1fr)] xl:gap-16">
+    <aside class="hidden lg:block">
+      <nav class="sticky top-[calc(var(--header-h)+2rem)]" aria-label={t(locale, "guide.contents")}>
+        <a href={L("/synbio/")} class="text-sm font-semibold text-muted-foreground hover:text-foreground">{t(locale, "guide.backToGuide")}</a>
+        <ol class="mt-4 grid gap-0.5 border-l">
+          {chapters.map((x) => (
+            <li>
+              <a href={L(`/synbio/${x.slug}/`)} aria-current={x.slug === slug ? "page" : undefined} class="-ml-px flex gap-2.5 border-l-2 border-transparent py-1.5 pl-4 text-[0.93rem] leading-snug text-muted-foreground hover:text-foreground aria-[current=page]:border-primary aria-[current=page]:font-semibold aria-[current=page]:text-foreground">
+                <span class="w-5 shrink-0 tabular">{x.order}</span>
+                <span>{loc(x.title, locale)}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+        <a href={L("/synbio/glossary/")} class="mt-5 inline-block text-sm font-semibold text-primary hover:underline">{t(locale, "guide.glossary")}</a>
+      </nav>
+    </aside>
+
+    <article class="min-w-0" data-chapter-body>
+      <header class="max-w-[46rem]">
+        <p class="font-semibold text-primary">{t(locale, "guide.chapter", { n: ch.order })} <span class="font-normal text-muted-foreground">/ {chapters.length}</span></p>
+        <h1 class="heading-1 mt-3 text-aubergine dark:text-white">{loc(ch.title, locale)}</h1>
+        <p class="lead mt-5">{loc(ch.summary, locale)}</p>
+        <p class="mt-4 text-sm text-muted-foreground">{t(locale, "guide.minutes", { n: ch.readingMinutes })}</p>
+      </header>
+
+      {keyIdeas.length > 0 && (
+        <section class="mt-10 max-w-[46rem] rounded-2xl border bg-mist/60 p-6 dark:bg-accent/30" aria-labelledby="key-ideas">
+          <h2 id="key-ideas" class="text-sm font-semibold text-muted-foreground">{t(locale, "guide.keyIdeas")}</h2>
+          <ul class="mt-3 grid gap-2.5">
+            {keyIdeas.map((k) => (
+              <li class="grid grid-cols-[1.25rem_1fr] gap-2 leading-relaxed">
+                <span class="mt-[0.6rem] h-[4px] w-3 bg-primary" style="transform: skewY(-13.5deg)" aria-hidden="true"></span>
+                <span>{k}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <div class="mt-10 max-w-[46rem]">
+        {parts.map((part, i) => (i % 2 === 1 ? <Interactive name={part} locale={locale} guide={c.guide} /> : <div class="prose-gasb guide-body" set:html={part} />))}
+        {ch.interactive && !usedInline.includes(ch.interactive) && <Interactive name={ch.interactive} locale={locale} guide={c.guide} />}
+      </div>
+
+      {ch.sources.length > 0 && (
+        <section class="mt-14 max-w-[46rem] border-t pt-8" aria-labelledby="sources">
+          <h2 id="sources" class="text-sm font-semibold text-muted-foreground">{t(locale, "guide.sources")}</h2>
+          <ol class="mt-3 grid list-decimal gap-2 pl-5 text-[0.95rem]">
+            {ch.sources.map((s) => (
+              <li><a href={s.url} target="_blank" rel="noopener" class="link">{s.label}</a></li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <nav class="mt-14 grid max-w-[46rem] gap-3 sm:grid-cols-2" aria-label={`${t(locale, "guide.prev")} / ${t(locale, "guide.next")}`}>
+        {prev ? (
+          <a href={L(`/synbio/${prev.slug}/`)} class="group rounded-xl border p-5 hover:border-primary">
+            <span class="inline-flex items-center gap-1.5 text-sm text-muted-foreground"><ArrowLeft class="size-4" aria-hidden="true" />{t(locale, "guide.prev")}</span>
+            <span class="mt-1 block font-semibold group-hover:text-primary">{loc(prev.title, locale)}</span>
+          </a>
+        ) : <span />}
+        {next && (
+          <a href={L(`/synbio/${next.slug}/`)} class="group rounded-xl border p-5 text-right hover:border-primary">
+            <span class="inline-flex items-center gap-1.5 text-sm text-muted-foreground">{t(locale, "guide.next")}<ArrowRight class="size-4" aria-hidden="true" /></span>
+            <span class="mt-1 block font-semibold group-hover:text-primary">{loc(next.title, locale)}</span>
+          </a>
+        )}
+      </nav>
+    </article>
+  </div>
+</Base>

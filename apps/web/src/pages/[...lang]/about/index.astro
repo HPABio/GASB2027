@@ -1,0 +1,42 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import BlockRenderer from "@/components/blocks/BlockRenderer.astro";
+import Mark from "@/components/brand/Mark.astro";
+import { getContent, pageBySlug } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { ArrowRight } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const page = pageBySlug(c, "about");
+const links = [
+  [t(locale, "nav.about.team"), t(locale, "nav.about.team.desc"), "/about/team/"],
+  [t(locale, "nav.about.advisory"), t(locale, "nav.about.advisory.desc"), "/about/advisory-board/"],
+  [t(locale, "nav.about.membership"), t(locale, "nav.about.membership.desc"), "/membership/"],
+];
+---
+<Base locale={locale} title={loc(page.title, locale)} description={loc(page.intro, locale)}>
+  <PageHeader locale={locale} title={loc(page.title, locale)} intro={loc(page.intro, locale)} crumbs={[{ label: t(locale, "nav.about"), href: localePath(locale, "/about/") }]} />
+  <div class="container-page grid gap-10 pt-4 lg:grid-cols-[1fr_18rem]">
+    <div><BlockRenderer blocks={page.blocks.slice(0, 1)} locale={locale} content={c} /></div>
+    <aside class="hidden items-start justify-center pt-16 lg:flex" aria-hidden="true">
+      <Mark class="h-72 w-auto opacity-90" />
+    </aside>
+  </div>
+  <BlockRenderer blocks={page.blocks.slice(1)} locale={locale} content={c} />
+  <section class="container-page py-12">
+    <ul class="grid gap-4 md:grid-cols-3">
+      {links.map(([title, desc, href]) => (
+        <li>
+          <a href={localePath(locale, href)} class="group flex h-full flex-col rounded-xl border p-6 hover:border-primary">
+            <span class="heading-3 group-hover:text-primary">{title}</span>
+            <span class="mt-2 text-muted-foreground">{desc}</span>
+            <ArrowRight class="mt-5 size-5 text-primary transition-transform group-hover:translate-x-1" aria-hidden="true" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

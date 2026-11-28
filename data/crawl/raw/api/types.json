@@ -1,0 +1,769 @@
+[
+  {
+    "post": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Posts",
+      "slug": "post",
+      "icon": "dashicons-admin-post",
+      "taxonomies": [
+        "category",
+        "post_tag"
+      ],
+      "rest_base": "posts",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/posts"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "page": {
+      "description": "",
+      "hierarchical": true,
+      "has_archive": false,
+      "name": "Pages",
+      "slug": "page",
+      "icon": "dashicons-admin-page",
+      "taxonomies": [],
+      "rest_base": "pages",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/pages"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "attachment": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Media",
+      "slug": "attachment",
+      "icon": "dashicons-admin-media",
+      "taxonomies": [],
+      "rest_base": "media",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/media"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "nav_menu_item": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Navigation Menu Items",
+      "slug": "nav_menu_item",
+      "icon": null,
+      "taxonomies": [
+        "nav_menu"
+      ],
+      "rest_base": "menu-items",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/menu-items"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_block": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Patterns",
+      "slug": "wp_block",
+      "icon": null,
+      "taxonomies": [
+        "wp_pattern_category"
+      ],
+      "rest_base": "blocks",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/blocks"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_template": {
+      "description": "Templates to include in your theme.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Templates",
+      "slug": "wp_template",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "templates",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/templates"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_template_part": {
+      "description": "Template parts to include in your templates.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Template Parts",
+      "slug": "wp_template_part",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "template-parts",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/template-parts"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_global_styles": {
+      "description": "Global styles to include in themes.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Global Styles",
+      "slug": "wp_global_styles",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "global-styles",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/global-styles"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_navigation": {
+      "description": "Navigation menus that can be inserted into your site.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Navigation Menus",
+      "slug": "wp_navigation",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "navigation",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/navigation"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_font_family": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Font Families",
+      "slug": "wp_font_family",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "font-families",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/font-families"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_font_face": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Font Faces",
+      "slug": "wp_font_face",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "font-families/(?P<font_family_id>[\\d]+)/font-faces",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/font-families/(?P<font_family_id>[\\d]+)/font-faces"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "job_listing": {
+      "description": "This is where you can create and manage Jobs.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Jobs",
+      "slug": "job_listing",
+      "icon": null,
+      "taxonomies": [
+        "job_listing_category",
+        "job_listing_type"
+      ],
+      "rest_base": "job-listings",
+      "rest_namespace": "wp/v2",
+      "template": [
+        [
+          "core/freeform"
+        ]
+      ],
+      "template_lock": "all",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/job-listings"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "project": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": true,
+      "name": "Projects",
+      "slug": "project",
+      "icon": null,
+      "taxonomies": [
+        "project_category",
+        "project_tag"
+      ],
+      "rest_base": "project",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/project"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "igmap": {
+      "description": "",
+      "hierarchical": true,
+      "has_archive": false,
+      "name": "MapGeo",
+      "slug": "igmap",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zMS40NjcgMzguMjgyQzIzLjA1ODMgMjUuMjAxOCAzMi40NSA3Ljk5OTQ1IDQ3Ljk5OTggNy45OTk0NUM2My41NDk2IDcuOTk5NDUgNzIuOTQxMyAyNS4yMDE4IDY0LjUzMjYgMzguMjgyTDQ5LjE4MjYgNjIuMTU5OEM0OC42MjkxIDYzLjAyMDggNDcuMzcwNSA2My4wMjA4IDQ2LjgxNzEgNjIuMTU5OEwzMS40NjcgMzguMjgyWk01NS45OTk5IDI3Ljk5OTVDNTUuOTk5OSAzMi40MTc4IDUyLjQxODIgMzUuOTk5NSA0Ny45OTk5IDM1Ljk5OTVDNDMuNTgxNiAzNS45OTk1IDM5Ljk5OTkgMzIuNDE3OCAzOS45OTk5IDI3Ljk5OTVDMzkuOTk5OSAyMy41ODEyIDQzLjU4MTYgMTkuOTk5NSA0Ny45OTk5IDE5Ljk5OTVDNTIuNDE4MiAxOS45OTk1IDU1Ljk5OTkgMjMuNTgxMiA1NS45OTk5IDI3Ljk5OTVaTTU3LjA3MDMgNjQuMDAwM0M1Ni40MDE2IDY0LjAwMDMgNTUuNzc3MSA2NC4zMzQ1IDU1LjQwNjIgNjQuODkwOUw0OS42NjQgNzMuNTA0MkM0OC44NzI0IDc0LjY5MTYgNDcuMTI3NCA3NC42OTE2IDQ2LjMzNTggNzMuNTA0Mkw0MC41OTM2IDY0Ljg5MDlDNDAuMjIyNyA2NC4zMzQ1IDM5LjU5ODIgNjQuMDAwMyAzOC45Mjk1IDY0LjAwMDNIMzIuODI4M0MzMi4yOTc5IDY0LjAwMDMgMzEuNzg5MiA2NC4yMTEgMzEuNDE0MSA2NC41ODYxTDExLjQxNCA4NC41ODYyQzEwLjE1NDEgODUuODQ2MSAxMS4wNDY0IDg4LjAwMDQgMTIuODI4MiA4OC4wMDA0SDYzLjE3MTZDNjMuNzAyIDg4LjAwMDQgNjQuMjEwNyA4Ny43ODk3IDY0LjU4NTggODcuNDE0Nkw4NC41ODU5IDY3LjQxNDVDODUuODQ1OCA2Ni4xNTQ2IDg0Ljk1MzUgNjQuMDAwMyA4My4xNzE2IDY0LjAwMDNINTcuMDcwM1oiIGZpbGw9IiMzMzMzMzMiLz4KPC9zdmc+Cg==",
+      "taxonomies": [],
+      "rest_base": "igmap",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/igmap"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "product": {
+      "description": "This is where you can browse products in this store.",
+      "hierarchical": false,
+      "has_archive": "shop",
+      "name": "Products",
+      "slug": "product",
+      "icon": "dashicons-archive",
+      "taxonomies": [
+        "product_cat",
+        "product_tag"
+      ],
+      "rest_base": "product",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/product"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "feedback": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Form Responses",
+      "slug": "feedback",
+      "icon": "dashicons-feedback",
+      "taxonomies": [],
+      "rest_base": "feedback",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/feedback"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "jetpack_form": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Forms",
+      "slug": "jetpack_form",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "jetpack-forms",
+      "rest_namespace": "wp/v2",
+      "template": [
+        [
+          "jetpack/contact-form"
+        ]
+      ],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/jetpack-forms"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "mec-events": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": true,
+      "name": "Events",
+      "slug": "mec-events",
+      "icon": "https://gasb.de/wp-content/plugins/modern-events-calendar-lite/app/features/../../assets/img/mec.svg",
+      "taxonomies": [
+        "post_tag",
+        "mec_category"
+      ],
+      "rest_base": "mec-events",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/mec-events"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "jp_act_log_event": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Activity Log Events",
+      "slug": "jp_act_log_event",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "activity-log-events",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/activity-log-events"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_knowledge": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Guidelines",
+      "slug": "wp_knowledge",
+      "icon": null,
+      "taxonomies": [
+        "wp_knowledge_type"
+      ],
+      "rest_base": "knowledge",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/knowledge"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "jp_pay_order": {
+      "description": "Simple Payments orders",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Order",
+      "slug": "jp_pay_order",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "jp_pay_order",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/jp_pay_order"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "jp_pay_product": {
+      "description": "Simple Payments products",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "Product",
+      "slug": "jp_pay_product",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "jp_pay_product",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/jp_pay_product"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "rm_content_editor": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "RM Content Editor",
+      "slug": "rm_content_editor",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "rm_content_editor",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/rm_content_editor"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    }
+  }
+]

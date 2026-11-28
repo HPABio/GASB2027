@@ -1,0 +1,194 @@
+---
+import Base from "@/layouts/Base.astro";
+import HelixRibbon from "@/components/brand/HelixRibbon";
+import PostCard from "@/components/news/PostCard.astro";
+import EventRow from "@/components/events/EventRow.astro";
+import GermanyMapStatic from "@/components/atlas/GermanyMapStatic.astro";
+import DbtlLoop from "@/components/guide/DbtlLoop.astro";
+import { getContent, sortEvents, sortPosts } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { Landmark, Map, MessagesSquare, BookOpen, ArrowRight } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const L = (p: string) => localePath(locale, p);
+const posts = sortPosts(c.posts).slice(0, 3);
+const { upcoming, past } = sortEvents(c.events);
+const eventList = upcoming.length ? upcoming.slice(0, 4) : past.slice(0, 4);
+const cities = new Set(c.labs.map((l) => l.city)).size;
+const cityCounts = Object.entries(c.labs.reduce<Record<string, number>>((a, l) => ((a[l.city] = (a[l.city] ?? 0) + 1), a), {}))
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 6);
+const pillarIcons = [MessagesSquare, Landmark, Map, BookOpen];
+const chapters = [...c.guide.chapters].sort((a, b) => a.order - b.order);
+---
+<Base locale={locale}>
+  <!-- HERO -->
+  <section class="relative overflow-hidden border-b">
+    <div class="container-page grid items-center gap-10 py-14 md:py-20 lg:grid-cols-[1.25fr_0.75fr] lg:py-24">
+      <div class="relative z-10">
+        <h1 class:list={["display-1 text-aubergine dark:text-white", locale === "de" ? "max-w-[18ch]" : "max-w-[14ch]"]}>{loc(c.home.heroTitle, locale)}</h1>
+        <p class="lead mt-7">{loc(c.home.heroBody, locale)}</p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href={L("/membership/")} class="inline-flex h-12 items-center rounded-md bg-primary px-6 text-base font-semibold text-primary-foreground transition-colors hover:bg-berry dark:hover:bg-[#f06aae]">
+            {t(locale, "home.primaryCta")}
+          </a>
+          <a href={L("/synbio/")} class="inline-flex h-12 items-center gap-2 rounded-md border border-foreground/15 px-6 text-base font-semibold hover:border-primary hover:text-primary">
+            {t(locale, "home.secondaryCta")}
+          </a>
+        </div>
+      </div>
+      <div class="pointer-events-none relative -mx-4 -mt-4 flex h-[14rem] justify-center sm:h-[24rem] lg:mt-0 lg:h-[34rem]">
+        <HelixRibbon client:idle bands={15} className="h-full w-auto" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section class="container-page py-20 md:py-28" aria-labelledby="what-we-do">
+    <div class="grid gap-12 lg:grid-cols-[0.8fr_2fr]">
+      <div>
+        <h2 id="what-we-do" class="heading-1">{t(locale, "home.whatWeDo")}</h2>
+        <span class="strand mt-6 text-primary" aria-hidden="true"><i /><i /><i /><i /></span>
+      </div>
+      <ul class="grid gap-x-12 gap-y-12 sm:grid-cols-2">
+        {c.home.pillars.map((p, i) => {
+          const Icon = pillarIcons[i] ?? BookOpen;
+          return (
+            <li class="group relative border-t pt-6">
+              <Icon class="size-6 text-primary" aria-hidden="true" stroke-width={1.6} />
+              <h3 class="heading-3 mt-4">{loc(p.title, locale)}</h3>
+              <p class="mt-3 leading-relaxed text-muted-foreground">{loc(p.body, locale)}</p>
+              <a href={L(p.href)} class="mt-4 inline-flex items-center gap-1.5 font-semibold text-primary after:absolute after:inset-0">
+                {loc(p.linkLabel, locale)}
+                <ArrowRight class="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+
+  <!-- ATLAS -->
+  <section class="border-y bg-mist/60 dark:bg-transparent" aria-labelledby="atlas-teaser">
+    <div class="container-page grid items-center gap-12 py-20 md:py-24 lg:grid-cols-2">
+      <div class="order-2 lg:order-1">
+        <GermanyMapStatic labs={c.labs} programs={c.programs} class="mx-auto h-auto w-full max-w-[30rem]" label={t(locale, "atlas.mapLabel")} />
+      </div>
+      <div class="order-1 lg:order-2">
+        <h2 id="atlas-teaser" class="heading-1 max-w-[16ch]">{t(locale, "home.atlasTitle")}</h2>
+        <p class="lead mt-6">{t(locale, "home.atlasBody", { labs: c.labs.length, programs: c.programs.length })}</p>
+        <dl class="mt-8 grid max-w-md grid-cols-2 gap-x-8 gap-y-2.5 sm:grid-cols-3">
+          {cityCounts.map(([city, n]) => (
+            <div class="flex items-baseline justify-between gap-3 border-b border-foreground/10 pb-2">
+              <dt class="font-medium">{city}</dt>
+              <dd class="tabular text-muted-foreground">{n}</dd>
+            </div>
+          ))}
+        </dl>
+        <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
+          <span class="inline-flex items-center gap-2"><span class="size-3 rounded-full bg-primary" aria-hidden="true" />{t(locale, "atlas.labs")}</span>
+          <span class="inline-flex items-center gap-2"><span class="size-2.5 rotate-45 border-2 border-plum bg-background dark:border-[#f2c6dd]" aria-hidden="true" />{t(locale, "atlas.programs")}</span>
+          <span>{cities} {t(locale, "atlas.cities")}</span>
+        </div>
+        <a href={L("/atlas/")} class="mt-9 inline-flex h-12 items-center rounded-md bg-foreground px-6 font-semibold text-background hover:bg-primary hover:text-primary-foreground">
+          {t(locale, "home.atlasCta")}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  {chapters.length > 0 && (
+    <section class="bg-strong text-strong-foreground" aria-labelledby="guide-teaser">
+      <div class="container-page grid items-center gap-14 py-20 md:py-28 lg:grid-cols-[1fr_1fr]">
+        <div>
+          <h2 id="guide-teaser" class="heading-1 text-white">{t(locale, "home.guideTitle")}</h2>
+          <p class="mt-6 max-w-[52ch] text-lg leading-relaxed text-white/75">{t(locale, "home.guideBody", { n: chapters.length })}</p>
+          <ol class="mt-9 grid gap-1 sm:grid-cols-2 sm:gap-x-8">
+            {chapters.map((ch) => (
+              <li>
+                <a href={L(`/synbio/${ch.slug}/`)} class="group flex items-baseline gap-3 rounded-md py-2 text-white/85 hover:text-white">
+                  <span class="w-6 shrink-0 text-sm font-semibold text-[#f2a3c9] tabular">{String(ch.order).padStart(2, "0")}</span>
+                  <span class="underline-offset-4 group-hover:underline">{loc(ch.title, locale)}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+          <a href={L("/synbio/")} class="mt-9 inline-flex h-12 items-center rounded-md bg-white px-6 font-semibold text-aubergine hover:bg-[#f6d3e5]">{t(locale, "home.guideCta")}</a>
+        </div>
+        <DbtlLoop locale={locale} class="mx-auto w-full max-w-[28rem]" />
+      </div>
+    </section>
+  )}
+
+  <!-- NEWS + EVENTS -->
+  <section class="container-page py-20 md:py-28">
+    <div class="grid gap-16 lg:grid-cols-[1.9fr_1fr]">
+      <div aria-labelledby="home-news">
+        <div class="flex items-end justify-between gap-4">
+          <h2 id="home-news" class="heading-2">{t(locale, "home.news")}</h2>
+          <a href={L("/news/")} class="link font-semibold">{t(locale, "home.allNews")}</a>
+        </div>
+        <div class="mt-8 grid gap-10 sm:grid-cols-2 xl:grid-cols-3">
+          {posts.map((p) => <PostCard post={p} locale={locale} categories={c.categories} />)}
+        </div>
+      </div>
+      <div aria-labelledby="home-events">
+        <div class="flex items-end justify-between gap-4">
+          <h2 id="home-events" class="heading-2">{upcoming.length ? t(locale, "events.upcoming") : t(locale, "home.events")}</h2>
+          <a href={L("/events/")} class="link font-semibold">{t(locale, "home.allEvents")}</a>
+        </div>
+        {!upcoming.length && <p class="mt-4 text-sm text-muted-foreground">{t(locale, "events.none")}</p>}
+        <div class="mt-4 divide-y">
+          {eventList.map((e) => <EventRow event={e} locale={locale} compact />)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP -->
+  <section class="container-page pb-8" aria-labelledby="home-join">
+    <div class="relative overflow-hidden rounded-[28px] border bg-accent/50 p-8 sm:p-12 lg:p-16 dark:bg-accent/40">
+      <div class="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+        <div>
+          <h2 id="home-join" class="heading-1 max-w-[15ch]">{t(locale, "home.joinTitle")}</h2>
+          <p class="lead mt-5 text-foreground/75">{t(locale, "home.joinBody")}</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href={c.settings.membershipFormUrl} target="_blank" rel="noopener" class="inline-flex h-12 items-center rounded-md bg-primary px-6 font-semibold text-primary-foreground hover:bg-berry dark:hover:bg-[#f06aae]">{t(locale, "membership.apply")}</a>
+            <a href={L("/membership/")} class="inline-flex h-12 items-center rounded-md border border-foreground/20 bg-background px-6 font-semibold hover:border-primary hover:text-primary">{t(locale, "common.learnMore")}</a>
+          </div>
+        </div>
+        <table class="w-full text-left">
+          <caption class="sr-only">{t(locale, "membership.fees")}</caption>
+          <tbody>
+            {c.membership.fees.map((f) => (
+              <tr class="border-b border-foreground/10 last:border-0">
+                <th scope="row" class="py-3 pr-4 font-medium">{loc(f.label, locale)}</th>
+                <td class="py-3 text-right text-lg font-light tabular whitespace-nowrap">{f.amount} €</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  {c.partners.length > 0 && (
+    <section class="container-page pt-20" aria-labelledby="home-projects">
+      <h2 id="home-projects" class="text-sm font-semibold text-muted-foreground">{t(locale, "home.projects")}</h2>
+      <ul class="mt-6 grid grid-cols-2 items-center gap-x-10 gap-y-8 sm:grid-cols-4">
+        {c.partners.map((p) => (
+          <li>
+            <a href={p.url ? (p.url.startsWith("/") ? L(p.url) : p.url) : undefined} target={p.url?.startsWith("http") ? "_blank" : undefined} rel="noopener" class="flex h-16 items-center opacity-80 grayscale transition hover:opacity-100 hover:grayscale-0 dark:invert dark:hover:invert-0" title={p.name}>
+              {p.logo ? <img src={p.logo.src} alt={p.name} width={p.logo.width} height={p.logo.height} loading="lazy" class="max-h-14 w-auto max-w-[11rem] object-contain" /> : <span class="font-semibold">{p.name}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</Base>

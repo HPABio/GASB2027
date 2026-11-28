@@ -1,0 +1,18 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import RichText from "@/components/RichText.astro";
+import { getContent, pageBySlug } from "@/lib/content";
+import { langPaths, loc, type Locale } from "@/i18n";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const page = pageBySlug(c, "imprint");
+---
+<Base locale={locale} title={loc(page.title, locale)}>
+  <PageHeader locale={locale} title={loc(page.title, locale)} intro={loc(page.intro, locale)} />
+  <div class="container-page py-14">
+    {page.blocks.map((b) => (b.type === "richText" ? <RichText value={loc(b.body, locale)} locale={locale} /> : null))}
+  </div>
+</Base>

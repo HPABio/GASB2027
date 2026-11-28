@@ -1,0 +1,368 @@
+{
+  "categories": [
+    {
+      "wpId": 121,
+      "name": "Conference",
+      "slug": "conference",
+      "count": 4
+    },
+    {
+      "wpId": 57,
+      "name": "Education",
+      "slug": "education",
+      "count": 0,
+      "description": "Posts that should land on Education page"
+    },
+    {
+      "wpId": 97,
+      "name": "GASB",
+      "slug": "gasb",
+      "count": 2
+    },
+    {
+      "wpId": 60,
+      "name": "GASB meets Ökoprog",
+      "slug": "gasb-meets-okoprog",
+      "count": 6
+    },
+    {
+      "wpId": 59,
+      "name": "News",
+      "slug": "news",
+      "count": 22,
+      "description": "Posts that should land on the News page"
+    },
+    {
+      "wpId": 125,
+      "name": "People",
+      "slug": "people",
+      "count": 1
+    },
+    {
+      "wpId": 58,
+      "name": "Politics",
+      "slug": "politics",
+      "count": 9,
+      "description": "Posts that should land on the politics page"
+    },
+    {
+      "wpId": 1,
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "count": 0
+    }
+  ],
+  "tags": [
+    {
+      "wpId": 105,
+      "name": "2023",
+      "slug": "2023",
+      "count": 1
+    },
+    {
+      "wpId": 119,
+      "name": "Belgium",
+      "slug": "belgium",
+      "count": 1
+    },
+    {
+      "wpId": 117,
+      "name": "Bioeconomy",
+      "slug": "bioeconomy",
+      "count": 1
+    },
+    {
+      "wpId": 116,
+      "name": "Biotechnology",
+      "slug": "biotechnology",
+      "count": 1
+    },
+    {
+      "wpId": 63,
+      "name": "Bottom-up",
+      "slug": "bottom-up",
+      "count": 1
+    },
+    {
+      "wpId": 118,
+      "name": "Brussels",
+      "slug": "brussels",
+      "count": 1
+    },
+    {
+      "wpId": 103,
+      "name": "CBD",
+      "slug": "cbd",
+      "count": 1
+    },
+    {
+      "wpId": 43,
+      "name": "Conference",
+      "slug": "conference",
+      "count": 11
+    },
+    {
+      "wpId": 104,
+      "name": "Convention on Biological Diversity",
+      "slug": "convention-on-biological-diversity",
+      "count": 1
+    },
+    {
+      "wpId": 109,
+      "name": "CRISPR/Cas",
+      "slug": "crispr-cas",
+      "count": 1
+    },
+    {
+      "wpId": 80,
+      "name": "Darmstadt",
+      "slug": "darmstadt",
+      "count": 1
+    },
+    {
+      "wpId": 66,
+      "name": "DE",
+      "slug": "de",
+      "count": 2
+    },
+    {
+      "wpId": 69,
+      "name": "Discussion round",
+      "slug": "discussion-round",
+      "count": 1
+    },
+    {
+      "wpId": 76,
+      "name": "EBRC",
+      "slug": "ebrc",
+      "count": 1
+    },
+    {
+      "wpId": 102,
+      "name": "Education",
+      "slug": "education",
+      "count": 1
+    },
+    {
+      "wpId": 127,
+      "name": "Equality",
+      "slug": "equality",
+      "count": 1
+    },
+    {
+      "wpId": 106,
+      "name": "EU",
+      "slug": "eu",
+      "count": 5
+    },
+    {
+      "wpId": 115,
+      "name": "Europe",
+      "slug": "europe",
+      "count": 1
+    },
+    {
+      "wpId": 82,
+      "name": "European Union",
+      "slug": "european-union",
+      "count": 5
+    },
+    {
+      "wpId": 114,
+      "name": "France",
+      "slug": "france",
+      "count": 1
+    },
+    {
+      "wpId": 67,
+      "name": "GASB",
+      "slug": "gasb",
+      "count": 3
+    },
+    {
+      "wpId": 99,
+      "name": "GASB Conference",
+      "slug": "gasb-conference",
+      "count": 1
+    },
+    {
+      "wpId": 68,
+      "name": "GASB meets PAW",
+      "slug": "gasb-meets-paw",
+      "count": 1
+    },
+    {
+      "wpId": 100,
+      "name": "GASB7",
+      "slug": "gasb7",
+      "count": 1
+    },
+    {
+      "wpId": 112,
+      "name": "GCSB",
+      "slug": "gcsb",
+      "count": 1
+    },
+    {
+      "wpId": 65,
+      "name": "Germany",
+      "slug": "germany",
+      "count": 4
+    },
+    {
+      "wpId": 128,
+      "name": "Industry",
+      "slug": "industry",
+      "count": 1
+    },
+    {
+      "wpId": 77,
+      "name": "Interview",
+      "slug": "interview",
+      "count": 1
+    },
+    {
+      "wpId": 72,
+      "name": "Lausanne",
+      "slug": "lausanne",
+      "count": 1
+    },
+    {
+      "wpId": 61,
+      "name": "Mammalian Synthetic Biology",
+      "slug": "mammalian-synthetic-biology",
+      "count": 1
+    },
+    {
+      "wpId": 74,
+      "name": "Munich",
+      "slug": "munich",
+      "count": 1
+    },
+    {
+      "wpId": 124,
+      "name": "News",
+      "slug": "news",
+      "count": 1
+    },
+    {
+      "wpId": 107,
+      "name": "NGT",
+      "slug": "ngt",
+      "count": 2
+    },
+    {
+      "wpId": 126,
+      "name": "People",
+      "slug": "people",
+      "count": 1
+    },
+    {
+      "wpId": 108,
+      "name": "Politics",
+      "slug": "politics",
+      "count": 3
+    },
+    {
+      "wpId": 98,
+      "name": "Recap",
+      "slug": "recap",
+      "count": 1
+    },
+    {
+      "wpId": 75,
+      "name": "Statement",
+      "slug": "statement",
+      "count": 1
+    },
+    {
+      "wpId": 71,
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "count": 1
+    },
+    {
+      "wpId": 78,
+      "name": "SynBio",
+      "slug": "synbio",
+      "count": 2
+    },
+    {
+      "wpId": 101,
+      "name": "SynBio trifft Nachhaltigkeit",
+      "slug": "synbio-trifft-nachhaltigkeit",
+      "count": 1
+    },
+    {
+      "wpId": 79,
+      "name": "SynBio World Cafe",
+      "slug": "synbio-world-cafe",
+      "count": 2
+    },
+    {
+      "wpId": 45,
+      "name": "Synthetic Biology",
+      "slug": "synthetic-biology",
+      "count": 9
+    },
+    {
+      "wpId": 44,
+      "name": "US",
+      "slug": "us",
+      "count": 5
+    },
+    {
+      "wpId": 122,
+      "name": "Vote",
+      "slug": "vote",
+      "count": 1
+    },
+    {
+      "wpId": 123,
+      "name": "Vozte",
+      "slug": "vozte",
+      "count": 0
+    },
+    {
+      "wpId": 53,
+      "name": "Workshop",
+      "slug": "workshop",
+      "count": 1
+    }
+  ],
+  "eventCategories": [
+    {
+      "wpId": 15,
+      "name": "Conference",
+      "slug": "conference",
+      "count": 14
+    }
+  ],
+  "authors": [
+    {
+      "wpId": 11,
+      "name": "Florian Hänsel",
+      "slug": "uhaensel"
+    },
+    {
+      "wpId": 1,
+      "name": "GASB",
+      "slug": "gasb_steering"
+    },
+    {
+      "wpId": 2,
+      "name": "Michael Burgis",
+      "slug": "mburgis"
+    },
+    {
+      "wpId": 18,
+      "name": "Praarthanaa Jaisankar",
+      "slug": "pjaisankar"
+    },
+    {
+      "wpId": 14,
+      "name": "Tim Render",
+      "slug": "trender"
+    }
+  ]
+}

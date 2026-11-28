@@ -1,0 +1,365 @@
+[
+  {
+    "category": {
+      "name": "Categories",
+      "slug": "category",
+      "description": "",
+      "types": [
+        "post"
+      ],
+      "hierarchical": true,
+      "rest_base": "categories",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/categories"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "post_tag": {
+      "name": "Tags",
+      "slug": "post_tag",
+      "description": "",
+      "types": [
+        "post",
+        "mec-events"
+      ],
+      "hierarchical": false,
+      "rest_base": "tags",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/tags"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "nav_menu": {
+      "name": "Navigation Menus",
+      "slug": "nav_menu",
+      "description": "",
+      "types": [
+        "nav_menu_item"
+      ],
+      "hierarchical": false,
+      "rest_base": "menus",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/menus"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_pattern_category": {
+      "name": "Pattern Categories",
+      "slug": "wp_pattern_category",
+      "description": "",
+      "types": [
+        "wp_block"
+      ],
+      "hierarchical": false,
+      "rest_base": "wp_pattern_category",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/wp_pattern_category"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "job_listing_category": {
+      "name": "Job categories",
+      "slug": "job_listing_category",
+      "description": "",
+      "types": [
+        "job_listing"
+      ],
+      "hierarchical": true,
+      "rest_base": "job-categories",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/job-categories"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "job_listing_type": {
+      "name": "Job types",
+      "slug": "job_listing_type",
+      "description": "",
+      "types": [
+        "job_listing"
+      ],
+      "hierarchical": true,
+      "rest_base": "job-types",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/job-types"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "project_category": {
+      "name": "Project Categories",
+      "slug": "project_category",
+      "description": "",
+      "types": [
+        "project"
+      ],
+      "hierarchical": true,
+      "rest_base": "project_category",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/project_category"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "project_tag": {
+      "name": "Project Tags",
+      "slug": "project_tag",
+      "description": "",
+      "types": [
+        "project"
+      ],
+      "hierarchical": false,
+      "rest_base": "project_tag",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/project_tag"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "product_cat": {
+      "name": "Product categories",
+      "slug": "product_cat",
+      "description": "",
+      "types": [
+        "product"
+      ],
+      "hierarchical": true,
+      "rest_base": "product_cat",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/product_cat"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "product_tag": {
+      "name": "Product tags",
+      "slug": "product_tag",
+      "description": "",
+      "types": [
+        "product"
+      ],
+      "hierarchical": false,
+      "rest_base": "product_tag",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/product_tag"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "mec_category": {
+      "name": "category",
+      "slug": "mec_category",
+      "description": "",
+      "types": [
+        "mec-events"
+      ],
+      "hierarchical": true,
+      "rest_base": "mec_category",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/mec_category"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_knowledge_type": {
+      "name": "Guideline Types",
+      "slug": "wp_knowledge_type",
+      "description": "",
+      "types": [
+        "wp_knowledge"
+      ],
+      "hierarchical": true,
+      "rest_base": "wp_knowledge_type",
+      "rest_namespace": "wp/v2",
+      "_links": {
+        "collection": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/taxonomies"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://gasb.de/wp-json/wp/v2/wp_knowledge_type"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    }
+  }
+]

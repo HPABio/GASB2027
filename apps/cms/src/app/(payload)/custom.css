@@ -1,0 +1,10 @@
+/* GASB admin theme: brand magenta as the success/primary accent */
+:root {
+  --theme-success-500: #bb056b;
+  --theme-success-400: #c93d86;
+  --theme-success-600: #a0095d;
+}
+.nav__brand svg,
+.graphic-icon {
+  height: 26px;
+}

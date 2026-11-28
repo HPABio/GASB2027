@@ -1,0 +1,12 @@
+{
+  "name": "@gasb/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed, bilingual content snapshot for GASB (migrated from gasb.de + authored guide). Seeds the CMS and serves as the website's offline fallback.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./data/*": "./data/*"
+  }
+}

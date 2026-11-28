@@ -1,0 +1,56 @@
+[
+  {
+    "id": 243806,
+    "date": "2023-01-01T23:38:02",
+    "date_gmt": "2023-01-01T23:38:02",
+    "guid": {
+      "rendered": "https://gasb.de/?post_type=igmap&#038;p=243806"
+    },
+    "modified": "2025-02-17T14:05:07",
+    "modified_gmt": "2025-02-17T14:05:07",
+    "slug": "masteratlas",
+    "status": "publish",
+    "type": "igmap",
+    "link": "https://gasb.de/igmap/masteratlas/",
+    "title": {
+      "rendered": "Masteratlas"
+    },
+    "parent": 0,
+    "template": "",
+    "wpcf_dashboard": "<div class=\"woocommerce\"><div class=\"woocommerce-info\">Please log in first? <a class=\"wpneoShowLogin\" href=\"#\">Click here to login</a></div><div class=\"wpneo_login_form_div\" style=\"display: none;\"><form name=\"loginform\" id=\"loginform\" action=\"https://gasb.de/wp-login.php\" method=\"post\"><p class=\"login-username\">\n\t\t\t\t<label for=\"user_login\">Username or Email Address</label>\n\t\t\t\t<input type=\"text\" name=\"log\" id=\"user_login\" autocomplete=\"username\" class=\"input\" value=\"\" size=\"20\" />\n\t\t\t</p><p class=\"login-password\">\n\t\t\t\t<label for=\"user_pass\">Password</label>\n\t\t\t\t<input type=\"password\" name=\"pwd\" id=\"user_pass\" autocomplete=\"current-password\" spellcheck=\"false\" class=\"input\" value=\"\" size=\"20\" />\n\t\t\t</p><p class=\"login-remember\"><label><input name=\"rememberme\" type=\"checkbox\" id=\"rememberme\" value=\"forever\" /> Remember Me</label></p><p class=\"login-submit\">\n\t\t\t\t<input type=\"submit\" name=\"wp-submit\" id=\"wp-submit\" class=\"button button-primary\" value=\"Log In\" />\n\t\t\t\t<input type=\"hidden\" name=\"redirect_to\" value=\"https://gasb.de/wp-json/wp/v2/igmap?per_page=100&#038;page=1&#038;\" />\n\t\t\t</p></form></div></div>",
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/igmap/243806",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/igmap"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/types/igmap"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/media?parent=243806"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

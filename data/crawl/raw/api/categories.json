@@ -1,0 +1,362 @@
+[
+  {
+    "id": 121,
+    "count": 4,
+    "description": "",
+    "link": "https://gasb.de/category/conference/",
+    "name": "Conference",
+    "slug": "conference",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/121",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=121"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "count": 0,
+    "description": "Posts that should land on Education page",
+    "link": "https://gasb.de/category/education/",
+    "name": "Education",
+    "slug": "education",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/57",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=57"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "count": 2,
+    "description": "",
+    "link": "https://gasb.de/category/gasb/",
+    "name": "GASB",
+    "slug": "gasb",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/97",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=97"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "count": 6,
+    "description": "",
+    "link": "https://gasb.de/category/gasb-meets-okoprog/",
+    "name": "GASB meets Ökoprog",
+    "slug": "gasb-meets-okoprog",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/60",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=60"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "count": 22,
+    "description": "Posts that should land on the News page",
+    "link": "https://gasb.de/category/news/",
+    "name": "News",
+    "slug": "news",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/59",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=59"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "count": 1,
+    "description": "",
+    "link": "https://gasb.de/category/people/",
+    "name": "People",
+    "slug": "people",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/125",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=125"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "count": 9,
+    "description": "Posts that should land on the politics page",
+    "link": "https://gasb.de/category/politics/",
+    "name": "Politics",
+    "slug": "politics",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/58",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=58"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/category/uncategorized/",
+    "name": "Uncategorized",
+    "slug": "uncategorized",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/posts?categories=1"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

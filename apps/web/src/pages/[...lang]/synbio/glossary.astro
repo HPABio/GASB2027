@@ -1,0 +1,57 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { Search } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const terms = [...c.guide.glossary].sort((a, b) => loc(a.term, locale).localeCompare(loc(b.term, locale), locale));
+const letters = [...new Set(terms.map((x) => loc(x.term, locale)[0]!.toUpperCase()))];
+const chapterTitle = (slug?: string) => c.guide.chapters.find((ch) => ch.slug === slug);
+---
+<Base locale={locale} title={t(locale, "guide.glossary")} description={t(locale, "guide.glossaryIntro")}>
+  <PageHeader locale={locale} title={t(locale, "guide.glossary")} intro={t(locale, "guide.glossaryIntro")} crumbs={[{ label: t(locale, "nav.guide"), href: localePath(locale, "/synbio/") }, { label: t(locale, "guide.glossary"), href: localePath(locale, "/synbio/glossary/") }]} />
+  <section class="container-page py-10" data-glossary>
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <label class="relative block w-full md:w-80">
+        <span class="sr-only">{t(locale, "guide.searchGlossary")}</span>
+        <Search class="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+        <input type="search" data-q placeholder={t(locale, "guide.searchGlossary")} class="h-11 w-full rounded-md border border-input bg-background pr-3 pl-9 outline-none focus:border-primary" />
+      </label>
+      <nav aria-label="A–Z" class="flex flex-wrap gap-1">
+        {letters.map((l) => <a href={`#letter-${l}`} class="inline-flex size-8 items-center justify-center rounded-md text-sm font-semibold hover:bg-accent">{l}</a>)}
+      </nav>
+    </div>
+    {letters.map((l) => (
+      <section id={`letter-${l}`} class="scroll-mt-28" data-letter>
+        <h2 class="mt-10 text-2xl font-extralight text-primary">{l}</h2>
+        <dl class="mt-2 divide-y border-y">
+          {terms.filter((x) => loc(x.term, locale)[0]!.toUpperCase() === l).map((x) => {
+            const ch = chapterTitle(x.chapter);
+            return (
+              <div id={x.slug} data-term data-text={`${loc(x.term, locale)} ${loc(x.definition, locale)}`.toLowerCase()} class="grid gap-1 py-4 md:grid-cols-[16rem_1fr] md:gap-8">
+                <dt class="font-semibold">{loc(x.term, locale)}</dt>
+                <dd class="leading-relaxed text-muted-foreground">
+                  {loc(x.definition, locale)}
+                  {ch && <a href={localePath(locale, `/synbio/${ch.slug}/`)} class="mt-1 block text-sm font-medium text-primary hover:underline">{t(locale, "guide.chapter", { n: ch.order })}: {loc(ch.title, locale)}</a>}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+      </section>
+    ))}
+  </section>
+</Base>
+<script>
+  const root = document.querySelector<HTMLElement>("[data-glossary]");
+  const input = root?.querySelector<HTMLInputElement>("[data-q]");
+  input?.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    root!.querySelectorAll<HTMLElement>("[data-term]").forEach((el) => (el.hidden = !!q && !el.dataset.text!.includes(q)));
+    root!.querySelectorAll<HTMLElement>("[data-letter]").forEach((s) => (s.hidden = ![...s.querySelectorAll<HTMLElement>("[data-term]")].some((el) => !el.hidden)));
+  });
+</script>

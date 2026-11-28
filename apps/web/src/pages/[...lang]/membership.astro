@@ -1,0 +1,84 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, loc, localePath, t, type Locale } from "@/i18n";
+import { ArrowUpRight, FileText, Mail, Check } from "@lucide/astro";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const m = c.membership;
+const s = c.settings;
+---
+<Base locale={locale} title={t(locale, "membership.title")} description={loc(m.intro, locale)}>
+  <PageHeader locale={locale} title={t(locale, "membership.title")} intro={loc(m.intro, locale)} crumbs={[{ label: t(locale, "nav.about"), href: localePath(locale, "/about/") }, { label: t(locale, "membership.title"), href: localePath(locale, "/membership/") }]}>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href={s.membershipFormUrl} target="_blank" rel="noopener" class="inline-flex h-12 items-center gap-2 rounded-md bg-primary px-6 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "membership.apply")}<ArrowUpRight class="size-4" aria-hidden="true" /><span class="sr-only">({t(locale, "common.external")})</span></a>
+      <a href={s.memberPortalUrl} target="_blank" rel="noopener" class="inline-flex h-12 items-center gap-2 rounded-md border border-foreground/20 px-6 font-semibold hover:border-primary hover:text-primary">{t(locale, "membership.portal")}<ArrowUpRight class="size-4" aria-hidden="true" /></a>
+    </div>
+  </PageHeader>
+
+  <section class="container-page grid gap-14 py-16 lg:grid-cols-2" aria-labelledby="benefits">
+    <div>
+      <h2 id="benefits" class="heading-2">{t(locale, "membership.benefits")}</h2>
+      <ul class="mt-8 grid gap-7">
+        {m.benefits.map((b) => (
+          <li class="grid grid-cols-[2rem_1fr] gap-3">
+            <Check class="mt-1 size-5 text-primary" aria-hidden="true" />
+            <div>
+              <h3 class="text-lg font-semibold">{loc(b.title, locale)}</h3>
+              <p class="mt-1 leading-relaxed text-muted-foreground">{loc(b.body, locale)}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2 class="heading-2">{t(locale, "membership.fees")}</h2>
+      <table class="mt-8 w-full text-left">
+        <thead>
+          <tr class="border-b text-sm text-muted-foreground">
+            <th scope="col" class="pb-3 font-semibold">{t(locale, "membership.category")}</th>
+            <th scope="col" class="pb-3 text-right font-semibold">{t(locale, "membership.fee")}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {m.fees.map((f) => (
+            <tr class="border-b">
+              <th scope="row" class="py-4 pr-4 font-medium">{loc(f.label, locale)}{f.note && <span class="block text-sm font-normal text-muted-foreground">{loc(f.note, locale)}</span>}</th>
+              <td class="py-4 text-right whitespace-nowrap"><span class="text-2xl font-light tabular">{f.amount} €</span> <span class="text-sm text-muted-foreground">{t(locale, "membership.perYear")}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="mt-4 text-sm text-muted-foreground">{t(locale, "membership.feesNote")}</p>
+    </div>
+  </section>
+
+  <section id="active" class="bg-strong text-strong-foreground" aria-labelledby="active-h">
+    <div class="container-page grid gap-10 py-16 md:py-20 lg:grid-cols-[1fr_1.3fr]">
+      <h2 id="active-h" class="heading-1 text-white">{t(locale, "membership.active")}</h2>
+      <div>
+        <p class="text-lg leading-relaxed text-white/80">{loc(m.active, locale)}</p>
+        <a href={`mailto:${m.contact.email}`} class="mt-8 inline-flex h-12 items-center gap-2 rounded-md bg-white px-6 font-semibold text-aubergine hover:bg-[#f6d3e5]"><Mail class="size-4" aria-hidden="true" />{m.contact.email}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-page grid gap-10 py-16 md:grid-cols-2" aria-labelledby="docs">
+    <div>
+      <h2 id="docs" class="heading-2">{t(locale, "membership.documents")}</h2>
+      <ul class="mt-6 grid gap-3">
+        {[s.statutes, s.sepaForm].filter(Boolean).map((d) => (
+          <li><a href={d!.href} class="inline-flex items-center gap-3 rounded-lg border px-4 py-3 font-medium hover:border-primary hover:text-primary"><FileText class="size-5 text-primary" aria-hidden="true" />{loc(d!.label, locale)} <span class="text-sm text-muted-foreground">PDF</span></a></li>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2 class="heading-2">{t(locale, "membership.questions")}</h2>
+      <p class="mt-6 text-lg">{loc(m.contact.name, locale)}</p>
+      <a href={`mailto:${m.contact.email}`} class="link mt-1 inline-block text-lg">{m.contact.email}</a>
+    </div>
+  </section>
+</Base>

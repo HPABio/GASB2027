@@ -1,0 +1,63 @@
+---
+import Base from "@/layouts/Base.astro";
+import RichText from "@/components/RichText.astro";
+import PostCard from "@/components/news/PostCard.astro";
+import { getContent, readingMinutes, sortPosts } from "@/lib/content";
+import { formatDate, loc, localePath, locales, t, type Locale } from "@/i18n";
+import { richTextToPlain } from "@/lib/richtext";
+import { ArrowLeft } from "@lucide/astro";
+
+export async function getStaticPaths() {
+  const c = await getContent();
+  return locales.flatMap((locale) => c.posts.map((post) => ({ params: { lang: locale === "en" ? undefined : locale, slug: post.slug }, props: { locale, post } })));
+}
+const { locale, post } = Astro.props as { locale: Locale; post: Awaited<ReturnType<typeof getContent>>["posts"][number] };
+const c = await getContent();
+const title = loc(post.title, locale);
+const body = loc(post.body, locale);
+const cats = post.categories.map((s) => c.categories.find((x) => x.slug === s)).filter(Boolean);
+const related = sortPosts(c.posts.filter((p) => p.slug !== post.slug && p.categories.some((x) => post.categories.includes(x)))).slice(0, 3);
+const untranslated = locale === "de" && !post.body.de;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  headline: title,
+  datePublished: post.date,
+  dateModified: post.updated ?? post.date,
+  image: post.image ? [new URL(post.image.src, Astro.site).href] : undefined,
+  author: { "@type": "Organization", name: "GASB" },
+  publisher: { "@type": "Organization", name: "GASB" },
+  description: richTextToPlain(loc(post.excerpt, locale)),
+};
+---
+<Base locale={locale} title={title} description={loc(post.excerpt, locale)} image={post.image?.src} type="article" jsonLd={jsonLd}>
+  <article>
+    <header class="container-prose pt-10 md:pt-14">
+      <a href={localePath(locale, "/news/")} class="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground"><ArrowLeft class="size-4" aria-hidden="true" />{t(locale, "news.back")}</a>
+      <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted-foreground">
+        <time datetime={post.date}>{formatDate(post.date, locale)}</time>
+        <span>{t(locale, "guide.minutes", { n: readingMinutes(typeof body === "string" ? body : richTextToPlain(body)) })}</span>
+        {cats.map((cat) => <a href={localePath(locale, `/news/?category=${cat!.slug}`)} class="font-semibold text-primary hover:underline">{loc(cat!.name, locale)}</a>)}
+      </div>
+      <h1 class="heading-1 mt-4 text-aubergine dark:text-white">{title}</h1>
+      {post.author && <p class="mt-4 text-muted-foreground">{post.author}</p>}
+    </header>
+    {post.image && (
+      <div class="container-page mt-10">
+        <img src={post.image.src} alt="" width={post.image.width} height={post.image.height} class="box-frame mx-auto max-h-[36rem] w-full max-w-5xl object-cover" />
+      </div>
+    )}
+    <div class="container-prose py-12">
+      {untranslated && <p class="mb-8 rounded-lg bg-accent px-4 py-3 text-sm text-accent-foreground">{t(locale, "common.translationNote")}</p>}
+      <RichText value={body} locale={locale} />
+    </div>
+  </article>
+  {related.length > 0 && (
+    <section class="container-page border-t pt-14" aria-labelledby="related">
+      <h2 id="related" class="heading-2">{t(locale, "news.related")}</h2>
+      <div class="mt-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+        {related.map((p) => <PostCard post={p} locale={locale} categories={c.categories} />)}
+      </div>
+    </section>
+  )}
+</Base>

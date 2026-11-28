@@ -1,0 +1,29 @@
+{
+  "name": "gasb2027",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "crawl": "bun run scripts/crawl/crawl.ts",
+    "crawl:transform": "bun run scripts/crawl/transform.ts",
+    "content:build": "bun run scripts/content/build-content.ts",
+    "dev": "bun run --filter '@gasb/*' dev",
+    "dev:web": "bun run --filter @gasb/web dev",
+    "dev:cms": "bun run --filter @gasb/cms dev",
+    "build": "bun run --filter @gasb/web build",
+    "seed": "bun run --filter @gasb/cms seed"
+  },
+  "devDependencies": {
+    "@types/turndown": "^5.0.5",
+    "axe-core": "^4.14.1",
+    "cheerio": "^1.0.0",
+    "domhandler": "^6.0.1",
+    "marked": "^15",
+    "sharp": "^0.35",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

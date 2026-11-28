@@ -1,0 +1,34 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import PersonCard from "@/components/site/PersonCard.astro";
+import { getContent } from "@/lib/content";
+import { langPaths, localePath, t, type Locale } from "@/i18n";
+import type { PersonGroup } from "@gasb/content/types";
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const c = await getContent();
+const groups: { key: PersonGroup; label: string }[] = [
+  { key: "steering", label: t(locale, "team.steering") },
+  { key: "project-lead", label: t(locale, "team.projectLeads") },
+  { key: "active", label: t(locale, "team.active") },
+];
+const by = (g: PersonGroup) => c.people.filter((p) => p.group === g).sort((a, b) => a.order - b.order);
+---
+<Base locale={locale} title={t(locale, "team.title")} description={t(locale, "team.intro")}>
+  <PageHeader locale={locale} title={t(locale, "team.title")} intro={t(locale, "team.intro")} crumbs={[{ label: t(locale, "nav.about"), href: localePath(locale, "/about/") }, { label: t(locale, "nav.about.team"), href: localePath(locale, "/about/team/") }]}>
+    <a href={localePath(locale, "/membership/#active")} class="mt-8 inline-flex h-11 items-center rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{t(locale, "team.getActive")}</a>
+  </PageHeader>
+  {groups.map((g) => {
+    const list = by(g.key);
+    return list.length ? (
+      <section class="container-page py-14" aria-labelledby={`g-${g.key}`}>
+        <h2 id={`g-${g.key}`} class="heading-2">{g.label}</h2>
+        <div class:list={["mt-10 grid gap-x-10 gap-y-14", g.key === "steering" ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4"]}>
+          {list.map((p) => <PersonCard person={p} locale={locale} size={g.key === "steering" ? "lg" : "md"} />)}
+        </div>
+      </section>
+    ) : null;
+  })}
+</Base>

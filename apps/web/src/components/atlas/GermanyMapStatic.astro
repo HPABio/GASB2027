@@ -1,0 +1,59 @@
+---
+import { germanyMap, cityMarkers } from "@/lib/geo";
+import type { Lab, MasterProgram } from "@gasb/content/types";
+interface Props {
+  labs: Lab[];
+  programs: MasterProgram[];
+  class?: string;
+  label: string;
+  labelCities?: number;
+}
+const { labs, programs, class: cls, label, labelCities = 8 } = Astro.props;
+const frame = germanyMap(520, 700);
+const labMarkers = cityMarkers(labs, frame);
+const r = (n: number) => 4 + Math.sqrt(n) * 4;
+const labAt = new Map(labMarkers.map((m) => [m.city, m]));
+
+// programmes: diamond next to the lab dot when both share a city
+const progMarkers = programs.map((p) => {
+  const [x, y] = frame.project(p.lng, p.lat);
+  const lab = labAt.get(p.city);
+  return lab ? { x: x - r(lab.count) - 5, y: y + r(lab.count) + 3 } : { x, y };
+});
+
+// labels: biggest cities first, skip any label that would collide with an earlier one
+type Box = { x0: number; y0: number; x1: number; y1: number };
+const halo = (m: { x: number; y: number; count: number }) => ({ x0: m.x - r(m.count) - 4, y0: m.y - r(m.count) - 4, x1: m.x + r(m.count) + 4, y1: m.y + r(m.count) + 4 });
+const boxes: Box[] = labMarkers.map(halo);
+const hit = (a: Box, b: Box) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+const labels: { city: string; x: number; y: number; anchor: "start" | "end" }[] = [];
+for (const m of labMarkers.filter((x) => x.count >= 2).slice(0, labelCities)) {
+  const w = m.city.length * 7.6;
+  for (const side of ["right", "left"] as const) {
+    const x = side === "right" ? m.x + r(m.count) + 6 : m.x - r(m.count) - 6;
+    const box = side === "right" ? { x0: x, y0: m.y - 9, x1: x + w, y1: m.y + 7 } : { x0: x - w, y0: m.y - 9, x1: x, y1: m.y + 7 };
+    if (box.x1 > frame.width - 2 || box.x0 < 2) continue;
+    const own = halo(m);
+    if (boxes.some((b) => hit(b, box) && !(b.x0 === own.x0 && b.y0 === own.y0))) continue;
+    boxes.push(box);
+    labels.push({ city: m.city, x, y: m.y + 4.5, anchor: side === "right" ? "start" : "end" });
+    break;
+  }
+}
+---
+<svg viewBox={`0 0 ${frame.width} ${frame.height}`} class={cls} role="img" aria-label={label}>
+  <path d={frame.germany} class="fill-background stroke-foreground/30 dark:fill-[#1e0e17]" stroke-width="1.4" stroke-linejoin="round" />
+  {labMarkers.map((m) => (
+    <g>
+      <circle cx={m.x} cy={m.y} r={r(m.count) + 5} class="fill-primary/12" />
+      <circle cx={m.x} cy={m.y} r={r(m.count)} class="fill-primary" />
+      {m.count > 1 && <text x={m.x} y={m.y + 4} text-anchor="middle" class="fill-white text-[11px] font-bold">{m.count}</text>}
+    </g>
+  ))}
+  {progMarkers.map(({ x, y }) => (
+    <rect x={x - 6} y={y - 6} width="12" height="12" transform={`rotate(45 ${x} ${y})`} class="fill-background stroke-plum dark:stroke-[#f2c6dd]" stroke-width="2.5" />
+  ))}
+  {labels.map((l) => (
+    <text x={l.x} y={l.y} text-anchor={l.anchor} class="fill-foreground text-[13px] font-semibold" paint-order="stroke" stroke="var(--background)" stroke-width="4" stroke-linejoin="round">{l.city}</text>
+  ))}
+</svg>

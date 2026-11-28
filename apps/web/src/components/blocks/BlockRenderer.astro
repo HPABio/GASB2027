@@ -1,0 +1,146 @@
+---
+import type { Block, Snapshot } from "@gasb/content/types";
+import RichText from "@/components/RichText.astro";
+import PostCard from "@/components/news/PostCard.astro";
+import PositionsExplorer from "./PositionsExplorer";
+import { loc, localePath, t, type Locale } from "@/i18n";
+import { sortPosts } from "@/lib/content";
+import { richTextToHtml } from "@/lib/richtext";
+import { FlaskConical, Factory, Landmark, Users, ShieldCheck, Sparkles, ArrowRight, ArrowUpRight } from "@lucide/astro";
+
+interface Props {
+  blocks: Block[];
+  locale: Locale;
+  content: Snapshot;
+}
+const { blocks, locale, content } = Astro.props;
+const icons: Record<string, any> = { flask: FlaskConical, factory: Factory, landmark: Landmark, users: Users, shield: ShieldCheck };
+const href = (h?: string) => (h ? (h.startsWith("/") ? localePath(locale, h) : h) : undefined);
+const ext = (h?: string) => !!h && /^https?:/.test(h);
+---
+{blocks.map((b) => (
+  <>
+    {b.type === "richText" && (
+      <section class="container-page py-12 md:py-16">
+        <RichText value={loc(b.body, locale)} locale={locale} class="mx-auto lg:mx-0" />
+      </section>
+    )}
+
+    {b.type === "features" && (
+      <section class="container-page py-12 md:py-16">
+        {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+        {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+        <ul class="mt-10 grid gap-x-10 gap-y-10 md:grid-cols-2 xl:grid-cols-3">
+          {b.items.map((it) => {
+            const Icon = icons[it.icon ?? ""] ?? Sparkles;
+            return (
+              <li class="group relative border-t pt-6">
+                <Icon class="size-6 text-primary" stroke-width={1.6} aria-hidden="true" />
+                <h3 class="heading-3 mt-4">{loc(it.title, locale)}</h3>
+                <p class="mt-3 leading-relaxed text-muted-foreground">{loc(it.body, locale)}</p>
+                {it.href && (
+                  <a href={href(it.href)} class="mt-4 inline-flex items-center gap-1.5 font-semibold text-primary after:absolute after:inset-0">
+                    {t(locale, "common.learnMore")}<ArrowRight class="size-4" aria-hidden="true" />
+                    <span class="sr-only">: {loc(it.title, locale)}</span>
+                  </a>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )}
+
+    {b.type === "formats" && (
+      <section class="container-page py-8 md:py-12">
+        {b.heading && <h2 class="heading-2 mb-8">{loc(b.heading, locale)}</h2>}
+        <ul class="divide-y border-y">
+          {b.items.map((it) => (
+            <li class="grid gap-6 py-10 md:grid-cols-[13rem_1fr] md:gap-12 lg:grid-cols-[16rem_1fr_auto]">
+              <div class="flex h-24 items-center md:h-28">
+                {it.logo ? <img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" class="max-h-full w-auto max-w-[12rem] object-contain dark:invert" /> : null}
+              </div>
+              <div class="max-w-[62ch]">
+                {b.heading ? <h3 class="heading-2">{loc(it.title, locale)}</h3> : <h2 class="heading-2">{loc(it.title, locale)}</h2>}
+                <p class="mt-3 text-[1.05rem] leading-relaxed text-muted-foreground">{loc(it.body, locale)}</p>
+              </div>
+              {it.href && (
+                <div class="lg:self-center">
+                  <a href={href(it.href)} target={ext(it.href) ? "_blank" : undefined} rel={ext(it.href) ? "noopener" : undefined} class="inline-flex h-11 items-center gap-2 rounded-md border border-foreground/15 px-5 font-semibold whitespace-nowrap hover:border-primary hover:text-primary">
+                    {it.cta ? loc(it.cta, locale) : t(locale, "common.learnMore")}
+                    {ext(it.href) ? <ArrowUpRight class="size-4" aria-hidden="true" /> : <ArrowRight class="size-4" aria-hidden="true" />}
+                  </a>
+                </div>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {b.type === "cta" && (
+      <section class="container-page py-12">
+        <div class="rounded-[24px] bg-accent/60 p-8 sm:p-12">
+          <h2 class="heading-2">{loc(b.heading, locale)}</h2>
+          {b.body && <p class="lead mt-4">{loc(b.body, locale)}</p>}
+          <div class="mt-7 flex flex-wrap gap-3">
+            {b.primary && <a href={href(b.primary.href)} class="inline-flex h-11 items-center rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry">{loc(b.primary.label, locale)}</a>}
+            {b.secondary && <a href={href(b.secondary.href)} class="inline-flex h-11 items-center rounded-md border border-foreground/20 px-5 font-semibold hover:border-primary hover:text-primary">{loc(b.secondary.label, locale)}</a>}
+          </div>
+        </div>
+      </section>
+    )}
+
+    {b.type === "faq" && (
+      <section class="container-page py-12">
+        {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+        <div class="mt-6 divide-y border-y">
+          {b.items.map((it) => (
+            <details class="group py-5">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
+                {loc(it.q, locale)}
+                <span class="text-2xl font-light text-primary transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <RichText value={loc(it.a, locale)} locale={locale} class="mt-3" />
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {b.type === "quote" && (
+      <section class="container-page py-12">
+        <figure class="max-w-[48rem] border-l-2 border-primary pl-6">
+          <blockquote class="text-2xl leading-snug font-light">{loc(b.quote, locale)}</blockquote>
+          {b.author && <figcaption class="mt-4 text-muted-foreground">{b.author}{b.role && <>, {loc(b.role, locale)}</>}</figcaption>}
+        </figure>
+      </section>
+    )}
+
+    {b.type === "postList" && (
+      <section class="container-page py-12 md:py-16">
+        <div class="flex items-end justify-between gap-4">
+          <h2 class="heading-2">{loc(b.heading, locale)}</h2>
+          <a href={localePath(locale, `/news/?category=${b.category}`)} class="link font-semibold">{t(locale, "home.allNews")}</a>
+        </div>
+        <div class="mt-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          {sortPosts(content.posts.filter((p) => p.categories.includes(b.category))).slice(0, b.limit ?? 6).map((p) => <PostCard post={p} locale={locale} categories={content.categories} />)}
+        </div>
+      </section>
+    )}
+
+    {b.type === "positions" && (
+      <section class="container-page py-12 md:py-16">
+        <h2 class="heading-2 max-w-[28ch]">{loc(b.heading, locale)}</h2>
+        {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+        <PositionsExplorer
+          client:visible
+          locale={locale}
+          questions={b.questions.map((q) => ({ title: loc(q.title, locale), question: loc(q.question, locale), answers: q.answers.map((a) => ({ party: a.party, html: richTextToHtml(loc(a.answer, locale), locale) })) }))}
+          labels={{ compare: t(locale, "politics.compare"), question: t(locale, "politics.byQuestion"), party: t(locale, "politics.party") }}
+        />
+        {b.source && <p class="mt-6 text-sm text-muted-foreground">{loc(b.source, locale)}</p>}
+      </section>
+    )}
+  </>
+))}

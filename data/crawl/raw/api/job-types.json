@@ -1,0 +1,331 @@
+[
+  {
+    "id": 18,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=full-time",
+    "name": "Full Time",
+    "slug": "full-time",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": "FULL_TIME"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/18",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=18"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=industry",
+    "name": "Industry",
+    "slug": "industry",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/33",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=33"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=internship",
+    "name": "Internship",
+    "slug": "internship",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": "INTERN"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/22",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=22"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=part-time",
+    "name": "Part-time",
+    "slug": "part-time",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": "PART_TIME"
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/40",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=40"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=ph-d",
+    "name": "PhD",
+    "slug": "ph-d",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/31",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=31"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=postdoc",
+    "name": "PostDoc",
+    "slug": "postdoc",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/32",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=32"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "count": 0,
+    "description": "",
+    "link": "https://gasb.de/?taxonomy=job_listing_type&term=startup",
+    "name": "StartUp",
+    "slug": "startup",
+    "taxonomy": "job_listing_type",
+    "parent": 0,
+    "meta": {
+      "employment_type": ""
+    },
+    "_links": {
+      "self": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types/34",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-types"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/taxonomies/job_listing_type"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://gasb.de/wp-json/wp/v2/job-listings?job-types=34"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "intro": {
+    "en": "GASB is a Germany-wide non-profit association run by PhD students and professionals. Members get reduced fees and priority places at our events, and a community of people building synthetic biology in Germany. Students, PhD students, PIs and institutions are all welcome.",
+    "de": "Die GASB ist ein deutschlandweiter gemeinnütziger Verein, getragen von Promovierenden und Berufstätigen. Mitglieder erhalten ermäßigte Gebühren und bevorzugte Plätze bei unseren Veranstaltungen und eine Community von Menschen, die Synthetische Biologie in Deutschland voranbringen. Studierende, Promovierende, PIs und Institutionen sind willkommen."
+  },
+  "benefits": [
+    {
+      "title": {
+        "en": "Reduced event fees",
+        "de": "Ermäßigte Teilnahmegebühren"
+      },
+      "body": {
+        "en": "Pay less for GASB conferences and workshops.",
+        "de": "Weniger zahlen bei GASB-Konferenzen und Workshops."
+      }
+    },
+    {
+      "title": {
+        "en": "Priority places",
+        "de": "Bevorzugte Plätze"
+      },
+      "body": {
+        "en": "Get in first when places at an event are limited.",
+        "de": "Zuerst dabei sein, wenn Plätze begrenzt sind."
+      }
+    },
+    {
+      "title": {
+        "en": "A national network",
+        "de": "Ein bundesweites Netzwerk"
+      },
+      "body": {
+        "en": "Meet people from labs, start-ups and companies across Germany, and present your own work at the annual conference.",
+        "de": "Lerne Menschen aus Laboren, Start-ups und Unternehmen in ganz Deutschland kennen und stelle deine Arbeit auf der Jahreskonferenz vor."
+      }
+    },
+    {
+      "title": {
+        "en": "Room for your ideas",
+        "de": "Raum für deine Ideen"
+      },
+      "body": {
+        "en": "Organise an event, run a social channel, write a policy statement or start a podcast. Active members shape what GASB does.",
+        "de": "Organisiere eine Veranstaltung, betreue einen Social-Media-Kanal, schreibe ein politisches Statement oder starte einen Podcast. Aktive Mitglieder gestalten, was die GASB tut."
+      }
+    }
+  ],
+  "fees": [
+    {
+      "label": {
+        "en": "Students and apprentices",
+        "de": "Studierende und Auszubildende"
+      },
+      "amount": 12
+    },
+    {
+      "label": {
+        "en": "Unemployed or on parental leave",
+        "de": "Arbeitslos oder in Elternzeit"
+      },
+      "amount": 12
+    },
+    {
+      "label": {
+        "en": "Pensioners",
+        "de": "Rentner:innen"
+      },
+      "amount": 18
+    },
+    {
+      "label": {
+        "en": "PhD students",
+        "de": "Promovierende"
+      },
+      "amount": 36
+    },
+    {
+      "label": {
+        "en": "All other members",
+        "de": "Alle anderen Mitglieder"
+      },
+      "amount": 72
+    }
+  ],
+  "active": {
+    "en": "Your interest goes beyond a normal membership? GASB runs on its active members. Work in a team with people from all over Germany and Europe on one of our current projects: event organisation, social media, political statements or a steering role. All work is remote, and you decide how much time you give. You can also pitch your own idea. GASB is not a research group, and all our projects are non-profit.",
+    "de": "Dein Interesse geht über eine normale Mitgliedschaft hinaus? Die GASB lebt von ihren aktiven Mitgliedern. Arbeite im Team mit Menschen aus ganz Deutschland und Europa an einem unserer aktuellen Projekte: Eventorganisation, Social Media, politische Statements oder eine Rolle im Steering Committee. Alles läuft remote, und du entscheidest, wie viel Zeit du investierst. Du kannst auch deine eigene Idee einbringen. Die GASB ist keine Forschungsgruppe, und alle unsere Projekte sind gemeinnützig."
+  },
+  "contact": {
+    "name": {
+      "en": "HR team – member administration",
+      "de": "HR-Team – Mitgliederverwaltung"
+    },
+    "email": "hr@ga-sb.de"
+  }
+}
