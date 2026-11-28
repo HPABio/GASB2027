@@ -36,14 +36,14 @@ const jsonLd = {
         <p class="mt-6 inline-flex rounded-full bg-accent px-3 py-1 text-sm font-semibold text-accent-foreground">{kindLabel}</p>
         <h1 class="heading-1 mt-4 max-w-[24ch] text-aubergine dark:text-white">{title}</h1>
         <dl class="mt-8 grid gap-4 sm:grid-cols-2 lg:max-w-3xl">
-          <div class="flex gap-3">
-            <CalendarDays class="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
-            <div><dt class="text-sm text-muted-foreground">{t(locale, "events.when")}</dt><dd class="font-semibold">{formatRange(e.start, e.end, locale)}{e.timeLabel && <span class="block font-normal text-muted-foreground">{e.timeLabel}</span>}</dd></div>
+          <div>
+            <dt class="flex items-center gap-2 text-sm text-muted-foreground"><CalendarDays class="size-4 text-primary" aria-hidden="true" />{t(locale, "events.when")}</dt>
+            <dd class="mt-1 font-semibold">{formatRange(e.start, e.end, locale)}{e.timeLabel && <span class="block font-normal text-muted-foreground">{e.timeLabel}</span>}</dd>
           </div>
           {(where || e.format === "online") && (
-            <div class="flex gap-3">
-              <MapPin class="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
-              <div><dt class="text-sm text-muted-foreground">{t(locale, "events.where")}</dt><dd class="font-semibold">{where || t(locale, "events.format.online")}</dd></div>
+            <div>
+              <dt class="flex items-center gap-2 text-sm text-muted-foreground"><MapPin class="size-4 text-primary" aria-hidden="true" />{t(locale, "events.where")}</dt>
+              <dd class="mt-1 font-semibold">{where || t(locale, "events.format.online")}</dd>
             </div>
           )}
         </dl>

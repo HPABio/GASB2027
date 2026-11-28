@@ -92,7 +92,7 @@ const jsonLd = {
         </section>
       )}
 
-      <nav class="mt-14 grid max-w-[46rem] gap-3 sm:grid-cols-2" aria-label={t(locale, "guide.contents")}>
+      <nav class="mt-14 grid max-w-[46rem] gap-3 sm:grid-cols-2" aria-label={`${t(locale, "guide.prev")} / ${t(locale, "guide.next")}`}>
         {prev ? (
           <a href={L(`/synbio/${prev.slug}/`)} class="group rounded-xl border p-5 hover:border-primary">
             <span class="inline-flex items-center gap-1.5 text-sm text-muted-foreground"><ArrowLeft class="size-4" aria-hidden="true" />{t(locale, "guide.prev")}</span>

@@ -43,7 +43,7 @@ const cell = (s?: string) => s ?? "–";
   </section>
 
   {programs.map((p) => (
-    <section id={p.slug} class="container-page scroll-mt-24 border-t py-14" aria-labelledby={`${p.slug}-h`}>
+    <section id={p.slug} class="container-page scroll-mt-24 border-t py-14" aria-label={`${p.degree}, ${p.university}`}>
       <div class="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
         <div>
           <p class="inline-flex items-center gap-1.5 font-semibold text-primary"><MapPin class="size-4" aria-hidden="true" />{p.city}</p>

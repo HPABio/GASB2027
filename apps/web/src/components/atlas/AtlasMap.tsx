@@ -132,14 +132,14 @@ export default function AtlasMap({ width, height, germany, neighbours, cities, l
         {sel ? (
           <div className="rounded-2xl border p-6" aria-live="polite">
             <div className="flex items-start justify-between gap-4">
-              <h3 className="heading-2">{sel.city}</h3>
+              <h2 className="heading-2">{sel.city}</h2>
               <button onClick={() => setActive(null)} className="inline-flex size-9 items-center justify-center rounded-md hover:bg-accent" aria-label={labels.close}>
                 <X className="size-4" />
               </button>
             </div>
             {sel.programs.length > 0 && (
               <>
-                <h4 className="mt-6 text-sm font-semibold text-muted-foreground">{labels.programs}</h4>
+                <h3 className="mt-6 text-sm font-semibold text-muted-foreground">{labels.programs}</h3>
                 <ul className="mt-2 grid gap-2">
                   {sel.programs.map((p) => (
                     <li key={p.slug}>
@@ -154,7 +154,7 @@ export default function AtlasMap({ width, height, germany, neighbours, cities, l
             )}
             {sel.labs.length > 0 && (
               <>
-                <h4 className="mt-6 text-sm font-semibold text-muted-foreground">{labels.labs}</h4>
+                <h3 className="mt-6 text-sm font-semibold text-muted-foreground">{labels.labs}</h3>
                 <ul className="mt-2 divide-y">
                   {sel.labs.map((l) => (
                     <li key={l.slug}>
@@ -173,9 +173,9 @@ export default function AtlasMap({ width, height, germany, neighbours, cities, l
           </div>
         ) : (
           <div>
-            <h3 className="text-sm font-semibold text-muted-foreground">
+            <h2 className="text-sm font-semibold text-muted-foreground">
               {visible.length} {labels.cities}
-            </h3>
+            </h2>
             <ul className="mt-3 grid grid-cols-2 gap-x-6 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
               {visible.map((c) => (
                 <li key={c.city}>

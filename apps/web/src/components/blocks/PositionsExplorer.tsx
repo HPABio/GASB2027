@@ -64,7 +64,7 @@ export default function PositionsExplorer({ questions, labels }: Props) {
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {q.answers.map((a) => (
               <article key={a.party} className="rounded-xl border p-5">
-                <h4 className="font-semibold">{a.party}</h4>
+                <h3 className="font-semibold">{a.party}</h3>
                 <div className="prose-gasb mt-2 text-[0.98rem]" dangerouslySetInnerHTML={{ __html: a.html }} />
               </article>
             ))}
@@ -72,7 +72,7 @@ export default function PositionsExplorer({ questions, labels }: Props) {
         ) : (
           answer && (
             <article className="mt-6 rounded-xl border bg-card p-6" aria-live="polite">
-              <h4 className="font-semibold">{answer.party}</h4>
+              <h3 className="font-semibold">{answer.party}</h3>
               <div className="prose-gasb mt-2" dangerouslySetInnerHTML={{ __html: answer.html }} />
             </article>
           )
