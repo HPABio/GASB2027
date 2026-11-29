@@ -67,8 +67,7 @@ const ld = [org, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#160a11" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" />
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content="GASB" />
     <meta property="og:title" content={title ?? fullTitle} />
@@ -83,8 +82,11 @@ const ld = [org, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
       (() => {
         let theme = null;
         try { theme = localStorage.getItem("theme"); } catch {}
-        const dark = theme ? theme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        // Light is the default; dark only when the visitor has explicitly chosen it via the toggle.
+        const dark = theme === "dark";
         document.documentElement.classList.toggle("dark", dark);
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", dark ? "#160a11" : "#ffffff");
       })();
     </script>
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
