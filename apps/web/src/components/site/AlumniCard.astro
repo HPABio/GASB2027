@@ -1,6 +1,8 @@
 ---
 import type { Person } from "@gasb/content/types";
 import { loc, t, type Locale } from "@/i18n";
+import Medal from "./Medal.astro";
+import { medalsFor } from "@/lib/medals";
 interface Props {
   person: Person;
   locale: Locale;
@@ -9,15 +11,23 @@ const { person: p, locale } = Astro.props;
 const offices = p.offices ?? [];
 const initials = p.name.split(/\s+/).map((s) => s[0]).slice(0, 2).join("");
 const years = [...new Set(offices.flatMap((o) => Array.from({ length: o.to - o.from + 1 }, (_, i) => o.from + i)))].sort();
+const medals = medalsFor(p);
 const span = (o: { from: number; to: number }) => (o.from === o.to ? String(o.from) : `${o.from}–${o.to}`);
 ---
-<li class="flex gap-4" data-years={years.join(" ")}>
-  <div class="relative size-[4.5rem] shrink-0 overflow-hidden rounded-full bg-background ring-1 ring-border">
+<li class="flex gap-4" data-years={years.join(" ")} data-medals={medals.join(" ")}>
+  <div class="flex w-[5.75rem] shrink-0 flex-col items-center">
+  <div class="relative size-[5rem] overflow-hidden rounded-full bg-background ring-1 ring-border">
     {p.photo ? (
       <img src={p.photo.src} alt={t(locale, "common.photo", { name: p.name })} width={p.photo.width} height={p.photo.height} loading="lazy" decoding="async" class="size-full object-cover" />
     ) : (
       <div class="flex size-full items-center justify-center text-lg font-semibold text-primary" aria-hidden="true">{initials}</div>
     )}
+  </div>
+  {medals.length > 0 && (
+    <ul class="relative -mt-2.5 flex flex-wrap justify-center gap-x-0.5 gap-y-1.5" aria-label={t(locale, "team.medals")}>
+      {medals.map((id) => <li class="leading-none"><Medal id={id} locale={locale} class="h-9 w-auto" /></li>)}
+    </ul>
+  )}
   </div>
   <div class="min-w-0 pt-1">
     <h3 class="font-semibold leading-snug">{p.name}</h3>

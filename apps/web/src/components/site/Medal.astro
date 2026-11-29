@@ -1,0 +1,87 @@
+---
+/**
+ * GASB medal, drawn in brand colours. Serious medals are plum discs; silly ones are Petri dishes.
+ * The ribbon strips use the 13.5° slant from the logo.
+ */
+import { medalById, type MedalId } from "@/lib/medals";
+import { loc, type Locale } from "@/i18n";
+interface Props {
+  id: MedalId;
+  locale: Locale;
+  class?: string;
+  /** decorative: hide from assistive tech (e.g. when the label is printed next to it) */
+  decorative?: boolean;
+}
+const { id, locale, class: cls, decorative = false } = Astro.props;
+const m = medalById[id];
+const silly = m.kind === "silly";
+const label = `${loc(m.name, locale)}: ${loc(m.description, locale)}`;
+
+// emblems in a 24×24 box, stroked
+const EMBLEM: Record<MedalId, string> = {
+  founder: "M12 21v-9M12 12c0-4.5 3-7 7.5-7 0 4.5-3 7-7.5 7zM12 15c0-3.5-2.6-5.5-6.5-5.5 0 3.5 2.6 5.5 6.5 5.5z",
+  chair: "M3.5 18h17M4.5 18 3 7.5l5 3.5 4-7 4 7 5-3.5-1.5 10.5",
+  treasurer: "M12 3.5v17M5 7h14M5 7l-3 6.5a3 3 0 0 0 6 0zM19 7l-3 6.5a3 3 0 0 0 6 0zM8.5 20.5h7",
+  veteran: "M6 3h12M6 21h12M7.5 3c0 5.5 9 6 9 9s-9 3.5-9 9M16.5 3c0 5.5-9 6-9 9s9 3.5 9 9",
+  polymath: "M12 3 2.5 8 12 13l9.5-5zM2.5 12.5 12 17.5l9.5-5M2.5 16.5 12 21.5l9.5-5",
+  multiplex: "M6 3v3.5a6 6 0 0 0 12 0V3M12 12.5V21M4 6h4M16 6h4M8.5 21h7",
+  upregulated: "M4 20.5h16M7 17v-3M12 17v-6.5M17 17V4.5M14 7l3-3 3 3",
+  promoter: "M3 10v4.5h3.5L13 19V5.5L6.5 10zM16.5 9a4 4 0 0 1 0 6.5M19 6.5a8 8 0 0 1 0 11.5",
+  biosafety: "M12 11.5a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2zM8.6 17.4a3.6 3.6 0 1 1-6.2-3.6 3.6 3.6 0 0 1 6.2 3.6zM15.4 17.4a3.6 3.6 0 1 0 6.2-3.6 3.6 3.6 0 0 0-6.2 3.6zM12 14.2v.01",
+  insilico: "M7 7h10v10H7zM10 10h4v4h-4zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4",
+  minutes: "M6 3h9l3.5 3.5V21H6zM9 9h7M9 13h7M9 17h4",
+};
+---
+<svg viewBox="0 0 40 54" class:list={["medal", silly ? "medal--silly" : "medal--serious", cls]} role={decorative ? undefined : "img"} aria-label={decorative ? undefined : label} aria-hidden={decorative ? "true" : undefined}>
+  {!decorative && <title>{label}</title>}
+  <polygon points="9,0 19,0 23,27 13,27" class="r1" />
+  <polygon points="21,0 31,0 27,27 17,27" class="r2" />
+  {silly && <polygon points="13,0 15.5,0 19.6,27 17.1,27" class="r3" />}
+  {silly && <polygon points="24.5,0 27,0 22.9,27 20.4,27" class="r3" />}
+  <circle cx="20" cy="37.5" r="16" class="disc" />
+  <circle cx="20" cy="37.5" r="12.6" class="inner" />
+  {silly ? (
+    <g class="colonies">
+      <circle cx="11.2" cy="34" r="1.2" />
+      <circle cx="28.6" cy="44.4" r="1" />
+      <circle cx="27.4" cy="30.4" r="0.8" />
+      <circle cx="12.8" cy="44" r="0.7" />
+    </g>
+  ) : (
+    <path d="M8.6 31.5a12.6 12.6 0 0 1 6.4-5.6" class="shine" />
+  )}
+  <g transform="translate(13.4 30.9) scale(0.55)">
+    <path d={EMBLEM[id]} class="emblem" />
+  </g>
+</svg>
+
+<style>
+  .medal {
+    --m-plum: var(--plum);
+    --m-magenta: var(--magenta);
+    --m-pink: #f2c6dd;
+    --m-agar: #fdf0f6;
+    flex: none;
+    overflow: visible;
+  }
+  :global(.dark) .medal {
+    --m-plum: #8c1a59;
+    --m-agar: #2a1420;
+  }
+  .medal .emblem { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+  .medal--serious .r1 { fill: var(--m-magenta); }
+  .medal--serious .r2 { fill: var(--m-plum); }
+  .medal--serious .disc { fill: var(--m-plum); stroke: var(--m-magenta); stroke-width: 1.4; }
+  .medal--serious .inner { fill: none; stroke: var(--m-pink); stroke-opacity: 0.55; stroke-width: 0.8; }
+  .medal--serious .shine { fill: none; stroke: #fff; stroke-opacity: 0.45; stroke-width: 1.4; stroke-linecap: round; }
+  .medal--serious .emblem { stroke: #fff; }
+
+  .medal--silly .r1 { fill: var(--m-pink); }
+  .medal--silly .r2 { fill: var(--m-magenta); }
+  .medal--silly .r3 { fill: #fff; fill-opacity: 0.8; }
+  .medal--silly .disc { fill: var(--background); stroke: var(--m-magenta); stroke-width: 1.8; }
+  .medal--silly .inner { fill: var(--m-agar); stroke: var(--m-magenta); stroke-opacity: 0.45; stroke-width: 0.8; }
+  .medal--silly .colonies { fill: var(--m-magenta); fill-opacity: 0.45; }
+  .medal--silly .emblem { stroke: var(--m-magenta); }
+</style>
