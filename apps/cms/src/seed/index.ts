@@ -230,8 +230,14 @@ async function main() {
         linkedin: p.linkedin,
         x: p.x,
         website: p.website,
+        offices: p.offices?.map((o) => ({ title: o.title.en, from: o.from, to: o.to })),
       },
-      async () => ({ role: de(p.role), bio: p.bio?.de ? await rich(p.bio.de) : undefined }),
+      async (doc: any) => ({
+        role: de(p.role),
+        bio: p.bio?.de ? await rich(p.bio.de) : undefined,
+        // localized fields inside arrays are matched by row id
+        offices: p.offices?.length ? p.offices.map((o, i) => ({ id: doc?.offices?.[i]?.id, title: o.title.de ?? o.title.en, from: o.from, to: o.to })) : undefined,
+      }),
     );
   }
   log(`people ${people.length}`);

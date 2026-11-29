@@ -193,6 +193,7 @@ export async function loadFromCms(base: string, _fallback?: T.Snapshot): Promise
       linkedin: p.linkedin ?? undefined,
       x: p.x ?? undefined,
       website: p.website ?? undefined,
+      offices: p.offices?.length ? p.offices.map((o: any) => ({ title: Lreq(o.title), from: o.from, to: o.to ?? o.from })) : undefined,
       order: p.order ?? 0,
     })),
     labs: labs.map((l) => ({

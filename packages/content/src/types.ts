@@ -99,7 +99,10 @@ export type Conference = {
   website?: string;
 };
 
-export type PersonGroup = "steering" | "project-lead" | "active" | "advisory-chair" | "advisory" | "office";
+export type PersonGroup = "steering" | "project-lead" | "active" | "advisory-chair" | "advisory" | "office" | "alumni";
+
+/** An elected steering-committee office and the calendar years it was held (terms run from one members' meeting to the next). */
+export type Office = { title: L; from: number; to: number };
 
 export type Person = {
   slug: string;
@@ -113,6 +116,8 @@ export type Person = {
   linkedin?: string;
   x?: string;
   website?: string;
+  /** former steering-committee offices (group "alumni") */
+  offices?: Office[];
   order: number;
 };
 

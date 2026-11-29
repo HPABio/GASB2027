@@ -27,6 +27,7 @@ export const People: CollectionConfig = {
             { label: { en: "Advisory board – chair", de: "Beirat – Vorsitz" }, value: "advisory-chair" },
             { label: { en: "Advisory board – member", de: "Beirat – Mitglied" }, value: "advisory" },
             { label: { en: "Office / shared contact", de: "Geschäftsstelle / Funktionspostfach" }, value: "office" },
+            { label: { en: "Former steering committee", de: "Ehemaliges Steering Committee" }, value: "alumni" },
           ],
         },
         { name: "order", type: "number", defaultValue: 0, admin: { width: "50%", description: "Lower numbers appear first." } },
@@ -44,6 +45,28 @@ export const People: CollectionConfig = {
       ],
     },
     { type: "row", fields: [{ name: "x", type: "text", admin: { width: "50%" } }, { name: "website", type: "text", admin: { width: "50%" } }] },
+    {
+      name: "offices",
+      label: { en: "Former steering committee offices", de: "Frühere Ämter im Steering Committee" },
+      type: "array",
+      admin: {
+        description: {
+          en: "Offices this person held on the steering committee, with the years. Anyone with offices who is not on the current committee is listed under “Former steering committee” on the team page.",
+          de: "Ämter, die die Person im Steering Committee hatte, mit Jahren. Wer Ämter hat und nicht im aktuellen Steering Committee ist, erscheint auf der Teamseite unter „Ehemaliges Steering Committee“.",
+        },
+        initCollapsed: true,
+      },
+      fields: [
+        { name: "title", type: "text", required: true, localized: true },
+        {
+          type: "row",
+          fields: [
+            { name: "from", type: "number", required: true, min: 2017, admin: { width: "50%" } },
+            { name: "to", type: "number", min: 2017, admin: { width: "50%", description: { en: "Leave empty for a single year.", de: "Leer lassen bei nur einem Jahr." } } },
+          ],
+        },
+      ],
+    },
     slugField("name"),
   ],
 };

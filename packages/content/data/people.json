@@ -141,7 +141,33 @@
     },
     "email": "jan.kalkowski@ga-sb.de",
     "linkedin": "https://www.linkedin.com/in/jan-kalkowski-791017200/",
-    "order": 5
+    "order": 5,
+    "offices": [
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2024,
+        "to": 2024
+      },
+      {
+        "title": {
+          "en": "Vice Head of Steering",
+          "de": "Stellvertretender Vorsitz"
+        },
+        "from": 2023,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Officer for Education",
+          "de": "Vorstand für Bildung"
+        },
+        "from": 2022,
+        "to": 2022
+      }
+    ]
   },
   {
     "slug": "michael-spadt",
@@ -166,7 +192,17 @@
     "email": "michael.spaedt@ga-sb.de",
     "linkedin": "https://www.linkedin.com/in/michael-sp%C3%A4dt-73a694263/",
     "x": "https://x.com/MichaelSpaedt",
-    "order": 6
+    "order": 6,
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Public Relations",
+          "de": "Vorstand für Öffentlichkeitsarbeit"
+        },
+        "from": 2024,
+        "to": 2024
+      }
+    ]
   },
   {
     "slug": "peter-yudichev",
@@ -338,7 +374,41 @@
       }
     },
     "website": "https://www.sprind.org/en/",
-    "order": 7
+    "order": 7,
+    "offices": [
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "title": {
+          "en": "Officer for Academic Collaboration",
+          "de": "Vorstand für akademische Kooperationen"
+        },
+        "from": 2018,
+        "to": 2020
+      },
+      {
+        "title": {
+          "en": "Officer for Education",
+          "de": "Vorstand für Bildung"
+        },
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "title": {
+          "en": "Founding steering committee",
+          "de": "Gründungsvorstand"
+        },
+        "from": 2017,
+        "to": 2018
+      }
+    ]
   },
   {
     "slug": "melanie-mikosch-wersching",
@@ -448,7 +518,17 @@
       }
     },
     "website": "https://www.molgen.mpg.de/person/129966/2168",
-    "order": 14
+    "order": 14,
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Public Relations",
+          "de": "Vorstand für Öffentlichkeitsarbeit"
+        },
+        "from": 2019,
+        "to": 2022
+      }
+    ]
   },
   {
     "slug": "hr-team",
@@ -464,5 +544,869 @@
       "de": "Fragen zum Beitritt, zur aktiven Mitarbeit oder zu Mitgliedsbeiträgen? Schreib dem HR-Team."
     },
     "order": 0
+  },
+  {
+    "slug": "carolina-elizondo-cantu",
+    "name": "Carolina Elizondo Cantú",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/Carolina_Elizondo-e1706119829915-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Carolina Elizondo Cantú"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Vice Head of Steering",
+          "de": "Stellvertretender Vorsitz"
+        },
+        "from": 2024,
+        "to": 2025
+      }
+    ],
+    "order": 0
+  },
+  {
+    "slug": "louis-schanzmann",
+    "name": "Louis Schanzmann",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/Louis-Schanzmann-e1706121327529-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Louis Schanzmann"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2025,
+        "to": 2025
+      },
+      {
+        "title": {
+          "en": "Officer for Industry Collaboration",
+          "de": "Vorstand für Industriekooperation"
+        },
+        "from": 2024,
+        "to": 2024
+      }
+    ],
+    "order": 1
+  },
+  {
+    "slug": "andrea-ponitzsch",
+    "name": "Andrea Pönitzsch",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Industry Collaboration",
+          "de": "Vorstand für Industriekooperation"
+        },
+        "from": 2025,
+        "to": 2025
+      }
+    ],
+    "order": 2
+  },
+  {
+    "slug": "raoul-polder",
+    "name": "Raoul Polder",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Treasurer",
+          "de": "Kassenwart"
+        },
+        "from": 2025,
+        "to": 2025
+      }
+    ],
+    "order": 3
+  },
+  {
+    "slug": "janine-wanke",
+    "name": "Janine Wanke",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/09/Janine-Wanke-1-e1671135814708-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Janine Wanke"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Treasurer",
+          "de": "Kassenwart"
+        },
+        "from": 2024,
+        "to": 2024
+      },
+      {
+        "title": {
+          "en": "Officer for Academic Collaboration",
+          "de": "Vorstand für akademische Kooperationen"
+        },
+        "from": 2022,
+        "to": 2023
+      }
+    ],
+    "order": 5
+  },
+  {
+    "slug": "andrea-aquize",
+    "name": "Andrea Aquize",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/12/Andrea-Aquize-1024x10242-1-e1671197219849-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Andrea Aquize"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Association Collaboration",
+          "de": "Vorstand für Vereinskooperationen"
+        },
+        "from": 2023,
+        "to": 2024
+      }
+    ],
+    "order": 6
+  },
+  {
+    "slug": "cedric-brinkmann",
+    "name": "Cedric Brinkmann",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "IT Officer",
+          "de": "IT-Vorstand"
+        },
+        "from": 2023,
+        "to": 2024
+      }
+    ],
+    "order": 7
+  },
+  {
+    "slug": "christian-rauch",
+    "name": "Christian Rauch",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/Christian-Rauch-e1706122562793-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Christian Rauch"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Legal Affairs and Data Protection",
+          "de": "Vorstand für rechtliche Angelegenheiten und Datenschutz"
+        },
+        "from": 2023,
+        "to": 2024
+      }
+    ],
+    "order": 8
+  },
+  {
+    "slug": "marwan-kaufmann",
+    "name": "Marwan Kaufmann",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/Marwan-Kaufmann-e1706122216110-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Marwan Kaufmann"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Human Resources",
+          "de": "Vorstand für Personalwesen"
+        },
+        "from": 2024,
+        "to": 2024
+      },
+      {
+        "title": {
+          "en": "Officer for Public Relations",
+          "de": "Vorstand für Öffentlichkeitsarbeit"
+        },
+        "from": 2023,
+        "to": 2023
+      }
+    ],
+    "order": 9
+  },
+  {
+    "slug": "michael-burgis",
+    "name": "Michael Burgis",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/Michael-Burgis-e1706122519440-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Michael Burgis"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Website and Online Presence",
+          "de": "Vorstand für Internetpräsenz"
+        },
+        "from": 2023,
+        "to": 2024
+      }
+    ],
+    "order": 10
+  },
+  {
+    "slug": "charlotte-desczyk",
+    "name": "Charlotte Desczyk",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2024/01/bild_von_mir_1-transformed-Charlotte-Desczyk-e1706121181504-w400.webp",
+      "width": 200,
+      "height": 202,
+      "alt": {
+        "en": "Charlotte Desczyk"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Academic Collaboration",
+          "de": "Vorstand für akademische Kooperationen"
+        },
+        "from": 2024,
+        "to": 2024
+      }
+    ],
+    "order": 11
+  },
+  {
+    "slug": "daniel-sabatelli",
+    "name": "Daniel Sabatelli",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Biosecurity and Responsible Research",
+          "de": "Vorstand für Biosicherheit und verantwortungsbewusste Forschung"
+        },
+        "from": 2024,
+        "to": 2024
+      }
+    ],
+    "order": 12
+  },
+  {
+    "slug": "max-hoffmann-becking",
+    "name": "Max Hoffmann-Becking",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Sponsoring",
+          "de": "Vorstand für Sponsoring"
+        },
+        "from": 2024,
+        "to": 2024
+      }
+    ],
+    "order": 13
+  },
+  {
+    "slug": "hendrik-cooper",
+    "name": "Hendrik Cooper",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/09/Hendrik-Cooper-e1671129769332-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Hendrik Cooper"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Industry Collaboration",
+          "de": "Vorstand für Industriekooperation"
+        },
+        "from": 2023,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2021,
+        "to": 2022
+      },
+      {
+        "title": {
+          "en": "Vice Head of Steering",
+          "de": "Stellvertretender Vorsitz"
+        },
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "title": {
+          "en": "Officer for Public Relations",
+          "de": "Vorstand für Öffentlichkeitsarbeit"
+        },
+        "from": 2018,
+        "to": 2019
+      }
+    ],
+    "order": 15
+  },
+  {
+    "slug": "rene-inckemann",
+    "name": "René Inckemann",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/09/Rene-Inckeman-e1671134591604-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "René Inckemann"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2023,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Vice Head of Steering",
+          "de": "Stellvertretender Vorsitz"
+        },
+        "from": 2021,
+        "to": 2022
+      },
+      {
+        "title": {
+          "en": "Officer for Education",
+          "de": "Vorstand für Bildung"
+        },
+        "from": 2019,
+        "to": 2021
+      },
+      {
+        "title": {
+          "en": "Officer for Association Collaboration",
+          "de": "Vorstand für Vereinskooperationen"
+        },
+        "from": 2019,
+        "to": 2020
+      }
+    ],
+    "order": 16
+  },
+  {
+    "slug": "jonathan-funk",
+    "name": "Jonathan Funk",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2023/04/JonathanFunk-e1682800044820-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Jonathan Funk"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Chief Financial Officer",
+          "de": "Finanzvorstand"
+        },
+        "from": 2022,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Treasurer",
+          "de": "Kassenwart"
+        },
+        "from": 2021,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Officer for Industry Collaboration",
+          "de": "Vorstand für Industriekooperation"
+        },
+        "from": 2021,
+        "to": 2021
+      }
+    ],
+    "order": 17
+  },
+  {
+    "slug": "marvin-albers",
+    "name": "Marvin Albers",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/12/Marvin-Albers-731x1024-1-e1671180440592-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Marvin Albers"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Human Resources",
+          "de": "Vorstand für Personalwesen"
+        },
+        "from": 2022,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Administrative Officer (interim)",
+          "de": "Verwaltungsvorstand (kommissarisch)"
+        },
+        "from": 2021,
+        "to": 2021
+      }
+    ],
+    "order": 18
+  },
+  {
+    "slug": "vinca-seiler",
+    "name": "Vinca Seiler",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/12/Vinca-e1671180361559-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Vinca Seiler"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Education",
+          "de": "Vorstand für Bildung"
+        },
+        "from": 2023,
+        "to": 2023
+      },
+      {
+        "title": {
+          "en": "Administrative Officer",
+          "de": "Verwaltungsvorstand"
+        },
+        "from": 2022,
+        "to": 2022
+      },
+      {
+        "title": {
+          "en": "Officer for Academic Collaboration",
+          "de": "Vorstand für akademische Kooperationen"
+        },
+        "from": 2021,
+        "to": 2021
+      }
+    ],
+    "order": 19
+  },
+  {
+    "slug": "alexander-niederau",
+    "name": "Alexander Niederau",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/12/ANiederau-1-1024x1024-1-e1671180781485-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Alexander Niederau"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Education",
+          "de": "Vorstand für Bildung"
+        },
+        "from": 2022,
+        "to": 2023
+      }
+    ],
+    "order": 20
+  },
+  {
+    "slug": "alexander-pattberg",
+    "name": "Alexander Pattberg",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2023/01/Alexander-Pattberg-e1672677933351-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Alexander Pattberg"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Politics",
+          "de": "Vorstand für Politik"
+        },
+        "from": 2023,
+        "to": 2023
+      }
+    ],
+    "order": 21
+  },
+  {
+    "slug": "jillian-hofmann",
+    "name": "Jillian Hofmann",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/12/Jillian-Hoffmann-e1671197584513-w400.webp",
+      "width": 200,
+      "height": 200,
+      "alt": {
+        "en": "Jillian Hofmann"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Administrative Officer",
+          "de": "Verwaltungsvorstand"
+        },
+        "from": 2023,
+        "to": 2023
+      }
+    ],
+    "order": 22
+  },
+  {
+    "slug": "fabian-rohden",
+    "name": "Fabian Rohden",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2021/05/Fabian-Farbbild-w400.webp",
+      "width": 400,
+      "height": 554,
+      "alt": {
+        "en": "Fabian Rohden"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Politics",
+          "de": "Vorstand für Politik"
+        },
+        "from": 2018,
+        "to": 2022
+      },
+      {
+        "title": {
+          "en": "Officer for Ethics",
+          "de": "Vorstand für Ethik"
+        },
+        "from": 2018,
+        "to": 2021
+      },
+      {
+        "title": {
+          "en": "Head of Steering",
+          "de": "Vorsitz"
+        },
+        "from": 2018,
+        "to": 2019
+      }
+    ],
+    "order": 23
+  },
+  {
+    "slug": "svenja-vinke",
+    "name": "Svenja Vinke",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2022/01/Svenja-w400.webp",
+      "width": 400,
+      "height": 400,
+      "alt": {
+        "en": "Svenja Vinke"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Biosecurity and Responsible Research",
+          "de": "Vorstand für Biosicherheit und verantwortungsbewusste Forschung"
+        },
+        "from": 2022,
+        "to": 2022
+      }
+    ],
+    "order": 25
+  },
+  {
+    "slug": "katarzyna-lipinska",
+    "name": "Katarzyna Lipinska",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2021/06/Kasia-w400.webp",
+      "width": 400,
+      "height": 599,
+      "alt": {
+        "en": "Katarzyna Lipinska"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Association Collaboration",
+          "de": "Vorstand für Vereinskooperationen"
+        },
+        "from": 2021,
+        "to": 2021
+      },
+      {
+        "title": {
+          "en": "Administrative Officer",
+          "de": "Verwaltungsvorstand"
+        },
+        "from": 2018,
+        "to": 2021
+      },
+      {
+        "title": {
+          "en": "Secretary",
+          "de": "Schriftführung"
+        },
+        "from": 2018,
+        "to": 2019
+      }
+    ],
+    "order": 26
+  },
+  {
+    "slug": "anna-trodler",
+    "name": "Anna Trodler",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Sponsoring",
+          "de": "Vorstand für Sponsoring"
+        },
+        "from": 2021,
+        "to": 2021
+      },
+      {
+        "title": {
+          "en": "Secretary",
+          "de": "Schriftführung"
+        },
+        "from": 2019,
+        "to": 2021
+      }
+    ],
+    "order": 27
+  },
+  {
+    "slug": "simon-kelterborn",
+    "name": "Simon Kelterborn",
+    "group": "alumni",
+    "photo": {
+      "src": "/media/2021/06/Simon-w400.webp",
+      "width": 300,
+      "height": 450,
+      "alt": {
+        "en": "Simon Kelterborn"
+      }
+    },
+    "offices": [
+      {
+        "title": {
+          "en": "IT Officer",
+          "de": "IT-Vorstand"
+        },
+        "from": 2021,
+        "to": 2021
+      }
+    ],
+    "order": 28
+  },
+  {
+    "slug": "anne-lochner",
+    "name": "Anne Löchner",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Treasurer",
+          "de": "Kassenwart"
+        },
+        "from": 2018,
+        "to": 2020
+      },
+      {
+        "title": {
+          "en": "Founding steering committee",
+          "de": "Gründungsvorstand"
+        },
+        "from": 2017,
+        "to": 2018
+      }
+    ],
+    "order": 29
+  },
+  {
+    "slug": "daniel-hurtgen",
+    "name": "Daniel Hürtgen",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Industry Collaboration",
+          "de": "Vorstand für Industriekooperation"
+        },
+        "from": 2018,
+        "to": 2020
+      },
+      {
+        "title": {
+          "en": "Officer for Sponsoring",
+          "de": "Vorstand für Sponsoring"
+        },
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "title": {
+          "en": "Founding steering committee",
+          "de": "Gründungsvorstand"
+        },
+        "from": 2017,
+        "to": 2018
+      }
+    ],
+    "order": 30
+  },
+  {
+    "slug": "robert-giessmann",
+    "name": "Robert Giessmann",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "IT Officer",
+          "de": "IT-Vorstand"
+        },
+        "from": 2018,
+        "to": 2020
+      }
+    ],
+    "order": 32
+  },
+  {
+    "slug": "anja-hofmann",
+    "name": "Anja Hofmann",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Sponsoring",
+          "de": "Vorstand für Sponsoring"
+        },
+        "from": 2019,
+        "to": 2020
+      }
+    ],
+    "order": 33
+  },
+  {
+    "slug": "luis-carreira",
+    "name": "Luis Carreira",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Officer for Association Collaboration",
+          "de": "Vorstand für Vereinskooperationen"
+        },
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "title": {
+          "en": "Founding steering committee",
+          "de": "Gründungsvorstand"
+        },
+        "from": 2017,
+        "to": 2018
+      }
+    ],
+    "order": 34
+  },
+  {
+    "slug": "max-mundt",
+    "name": "Max Mundt",
+    "group": "alumni",
+    "offices": [
+      {
+        "title": {
+          "en": "Vice Head of Steering",
+          "de": "Stellvertretender Vorsitz"
+        },
+        "from": 2018,
+        "to": 2019
+      },
+      {
+        "title": {
+          "en": "Founding steering committee",
+          "de": "Gründungsvorstand"
+        },
+        "from": 2017,
+        "to": 2018
+      }
+    ],
+    "order": 35
   }
 ]

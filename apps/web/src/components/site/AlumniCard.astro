@@ -1,0 +1,33 @@
+---
+import type { Person } from "@gasb/content/types";
+import { loc, t, type Locale } from "@/i18n";
+interface Props {
+  person: Person;
+  locale: Locale;
+}
+const { person: p, locale } = Astro.props;
+const offices = p.offices ?? [];
+const initials = p.name.split(/\s+/).map((s) => s[0]).slice(0, 2).join("");
+const years = [...new Set(offices.flatMap((o) => Array.from({ length: o.to - o.from + 1 }, (_, i) => o.from + i)))].sort();
+const span = (o: { from: number; to: number }) => (o.from === o.to ? String(o.from) : `${o.from}–${o.to}`);
+---
+<li class="flex gap-4" data-years={years.join(" ")}>
+  <div class="relative size-[4.5rem] shrink-0 overflow-hidden rounded-full bg-background ring-1 ring-border">
+    {p.photo ? (
+      <img src={p.photo.src} alt={t(locale, "common.photo", { name: p.name })} width={p.photo.width} height={p.photo.height} loading="lazy" decoding="async" class="size-full object-cover" />
+    ) : (
+      <div class="flex size-full items-center justify-center text-lg font-semibold text-primary" aria-hidden="true">{initials}</div>
+    )}
+  </div>
+  <div class="min-w-0 pt-1">
+    <h3 class="font-semibold leading-snug">{p.name}</h3>
+    <dl class="mt-1.5 grid gap-1 text-sm leading-snug">
+      {offices.map((o) => (
+        <div class="flex flex-wrap items-baseline gap-x-2">
+          <dt class="text-foreground/80">{loc(o.title, locale)}</dt>
+          <dd class="tabular-nums text-muted-foreground">{span(o)}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</li>

@@ -79,7 +79,7 @@ to fail instead).
 | Route (EN; DE under `/de/…`) | Content |
 |---|---|
 | `/` | Home: mission, what we do, Atlas map, guide, news, events, membership |
-| `/about/`, `/about/team/`, `/about/advisory-board/` | Mission & vision, team, advisory board |
+| `/about/`, `/about/team/`, `/about/advisory-board/` | Mission & vision, team incl. former steering committee (2017–2025), advisory board |
 | `/membership/` | Fees, benefits, active membership, documents |
 | `/activities/`, `/activities/conferences/`, `/activities/politics/` | Formats, conference archive, politics incl. party-position explorer |
 | `/events/`, `/events/[slug]/`, `/events/[slug].ics` | Calendar with filters, detail pages, calendar export |
