@@ -78,6 +78,9 @@ const joinHref = localePath(locale, "/membership/");
     btn.addEventListener("click", () => {
       const dark = !document.documentElement.classList.contains("dark");
       document.documentElement.classList.toggle("dark", dark);
+      document
+        .querySelector('meta[name="theme-color"]')
+        ?.setAttribute("content", dark ? "#160a11" : "#ffffff");
       try {
         localStorage.setItem("theme", dark ? "dark" : "light");
       } catch {}
