@@ -16,6 +16,7 @@ import sharp from "sharp";
 import type * as T from "../../packages/content/src/types";
 import { settings, home, membership, pages, categories, partnersAuthored, conferenceExtras } from "../../packages/content/authored/site";
 import { guide } from "../../packages/content/authored/guide";
+import { alumni } from "../../packages/content/authored/alumni";
 
 const ROOT = join(import.meta.dir, "../..");
 const CRAWL = join(ROOT, "data/crawl");
@@ -419,6 +420,27 @@ people.push({
   },
   order: 0,
 });
+
+// former steering committee members: offices are attached to an existing person (e.g. now on the
+// advisory board) or the person is added to the "alumni" group. Ordered by most recent office.
+{
+  const last = (a: (typeof alumni)[number]) => Math.max(...a.offices.map(([, from, to]) => to ?? from));
+  const first = (a: (typeof alumni)[number]) => Math.min(...a.offices.map(([, from]) => from));
+  const sorted = [...alumni].sort((a, b) => last(b) - last(a) || first(a) - first(b) || a.name.localeCompare(b.name));
+  for (const [i, a] of sorted.entries()) {
+    const offices: T.Office[] = a.offices
+      .map(([title, from, to]) => ({ title, from, to: to ?? from }))
+      .sort((x, y) => y.to - x.to || y.from - x.from);
+    const slug = slugify(a.name);
+    const existing = people.find((p) => p.slug === slug);
+    if (existing?.group === "steering") throw new Error(`${a.name} is on the current steering committee; remove from alumni.ts`);
+    if (existing) {
+      existing.offices = offices;
+      continue;
+    }
+    people.push({ slug, name: a.name, group: "alumni", photo: await image(a.photo, a.name, 400), offices, order: i });
+  }
+}
 
 // ------------------------------------------------------------------ labs
 const CITY: Record<string, [number, number]> = {

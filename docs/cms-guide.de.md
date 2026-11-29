@@ -47,6 +47,13 @@ Nachrichten aus dem Kontaktformular findest du unter **Community → Posteingang
 Committee, Projektleitung, Aktive, Beirat). Mit **Order** legst du die Reihenfolge fest
 (kleinere Zahlen zuerst).
 
+**Ehemaliges Steering Committee:** Unter *Frühere Ämter im Steering Committee* trägst du jedes
+Amt mit Titel (EN und DE) und Jahren ein (*From*/*To*; *To* leer lassen, wenn es nur ein Jahr war).
+Alle Personen mit früheren Ämtern, die nicht im aktuellen Steering Committee sind, erscheinen
+automatisch auf der Teamseite unter „Ehemaliges Steering Committee“. Das gilt auch für Personen,
+die heute in einer anderen Gruppe stehen, z. B. im Beirat. Wer aus dem Vorstand ausscheidet,
+bekommt die Gruppe *Ehemaliges Steering Committee* (oder eine andere passende Gruppe) und seine Ämter.
+
 ### Labore und Studiengänge im Atlas
 **Atlas → Labore** bzw. **Masterstudiengänge**. Für die Karte braucht jeder Eintrag
 **Breiten- und Längengrad** (z. B. Marburg: 50.80 / 8.77; Koordinaten z. B. aus OpenStreetMap).

@@ -2,6 +2,7 @@
 import Base from "@/layouts/Base.astro";
 import PageHeader from "@/components/site/PageHeader.astro";
 import PersonCard from "@/components/site/PersonCard.astro";
+import AlumniCard from "@/components/site/AlumniCard.astro";
 import { getContent } from "@/lib/content";
 import { langPaths, localePath, t, type Locale } from "@/i18n";
 import type { PersonGroup } from "@gasb/content/types";
@@ -15,6 +16,16 @@ const groups: { key: PersonGroup; label: string }[] = [
   { key: "active", label: t(locale, "team.active") },
 ];
 const by = (g: PersonGroup) => c.people.filter((p) => p.group === g).sort((a, b) => a.order - b.order);
+
+// former steering committee: everyone with past offices who is not on the current committee
+const lastYear = (p: (typeof c.people)[number]) => Math.max(...(p.offices ?? []).map((o) => o.to));
+const firstYear = (p: (typeof c.people)[number]) => Math.min(...(p.offices ?? []).map((o) => o.from));
+const alumni = c.people
+  .filter((p) => p.group !== "steering" && p.offices?.length)
+  .sort((a, b) => lastYear(b) - lastYear(a) || firstYear(a) - firstYear(b) || a.name.localeCompare(b.name));
+const alumniYears = alumni.length ? Array.from({ length: Math.max(...alumni.map(lastYear)) - Math.min(...alumni.map(firstYear)) + 1 }, (_, i) => Math.min(...alumni.map(firstYear)) + i) : [];
+const countAll = t(locale, "team.alumniCountAll", { n: alumni.length });
+const countYear = t(locale, "team.alumniCountYear", { n: "{n}", year: "{year}" });
 ---
 <Base locale={locale} title={t(locale, "team.title")} description={t(locale, "team.intro")}>
   <PageHeader locale={locale} title={t(locale, "team.title")} intro={t(locale, "team.intro")} crumbs={[{ label: t(locale, "nav.about"), href: localePath(locale, "/about/") }, { label: t(locale, "nav.about.team"), href: localePath(locale, "/about/team/") }]}>
@@ -31,4 +42,62 @@ const by = (g: PersonGroup) => c.people.filter((p) => p.group === g).sort((a, b)
       </section>
     ) : null;
   })}
+  {alumni.length > 0 && (
+    <section class="border-t bg-mist/50 py-16 dark:bg-transparent" aria-labelledby="g-alumni" data-alumni>
+      <div class="container-page">
+        <h2 id="g-alumni" class="heading-2">{t(locale, "team.alumni")}</h2>
+        <p class="mt-3 max-w-2xl text-lg text-muted-foreground">{t(locale, "team.alumniIntro")}</p>
+        <div class="mt-8" role="group" aria-labelledby="alumni-filter-label">
+          <p id="alumni-filter-label" class="text-sm font-semibold text-muted-foreground">{t(locale, "team.alumniFilter")}</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button type="button" data-year="" aria-pressed="true" class="alumni-year">{t(locale, "team.allYears")}</button>
+            {alumniYears.map((y) => <button type="button" data-year={y} aria-pressed="false" class="alumni-year tabular-nums">{y}</button>)}
+          </div>
+        </div>
+        <p class="mt-6 text-sm text-muted-foreground" aria-live="polite" data-count data-all={countAll} data-year-tpl={countYear}>{countAll}</p>
+        <ul class="mt-6 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+          {alumni.map((p) => <AlumniCard person={p} locale={locale} />)}
+        </ul>
+      </div>
+    </section>
+  )}
 </Base>
+
+<style>
+  .alumni-year {
+    display: inline-flex;
+    height: 2.25rem;
+    align-items: center;
+    border-radius: 9999px;
+    border: 1px solid var(--border);
+    padding-inline: 0.9rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--muted-foreground);
+    background: var(--background);
+  }
+  .alumni-year:hover { border-color: color-mix(in oklab, var(--foreground) 40%, transparent); color: var(--foreground); }
+  .alumni-year[aria-pressed="true"] { border-color: var(--foreground); background: var(--foreground); color: var(--background); }
+  .alumni-year:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-alumni]")) {
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>("button[data-year]")];
+    const items = [...root.querySelectorAll<HTMLElement>("li[data-years]")];
+    const count = root.querySelector<HTMLElement>("[data-count]")!;
+    for (const b of buttons) {
+      b.addEventListener("click", () => {
+        const year = b.dataset.year ?? "";
+        for (const x of buttons) x.setAttribute("aria-pressed", String(x === b));
+        let n = 0;
+        for (const li of items) {
+          const show = !year || li.dataset.years!.split(" ").includes(year);
+          li.hidden = !show;
+          if (show) n++;
+        }
+        count.textContent = year ? count.dataset.yearTpl!.replace("{n}", String(n)).replace("{year}", year) : count.dataset.all!;
+      });
+    }
+  }
+</script>

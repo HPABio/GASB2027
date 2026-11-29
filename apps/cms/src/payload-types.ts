@@ -571,7 +571,7 @@ export interface Conference {
 export interface Person {
   id: number;
   name: string;
-  group: 'steering' | 'project-lead' | 'active' | 'advisory-chair' | 'advisory' | 'office';
+  group: 'steering' | 'project-lead' | 'active' | 'advisory-chair' | 'advisory' | 'office' | 'alumni';
   /**
    * Lower numbers appear first.
    */
@@ -598,6 +598,20 @@ export interface Person {
   linkedin?: string | null;
   x?: string | null;
   website?: string | null;
+  /**
+   * Offices this person held on the steering committee, with the years. Anyone with offices who is not on the current committee is listed under “Former steering committee” on the team page.
+   */
+  offices?:
+    | {
+        title: string;
+        from: number;
+        /**
+         * Leave empty for a single year.
+         */
+        to?: number | null;
+        id?: string | null;
+      }[]
+    | null;
   /**
    * Part of the URL. Lowercase letters, numbers and dashes.
    */
@@ -1400,6 +1414,14 @@ export interface PeopleSelect<T extends boolean = true> {
   linkedin?: T;
   x?: T;
   website?: T;
+  offices?:
+    | T
+    | {
+        title?: T;
+        from?: T;
+        to?: T;
+        id?: T;
+      };
   slug?: T;
   updatedAt?: T;
   createdAt?: T;
