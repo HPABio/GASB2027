@@ -29,7 +29,16 @@ async function all(base: string, collection: string, sort = "-createdAt"): Promi
   return out;
 }
 
-const L = <X = string>(v: any): T.L<X> | undefined => (v === null || v === undefined ? undefined : typeof v === "object" && !Array.isArray(v) && ("en" in v || "de" in v) ? (v as T.L<X>) : ({ en: v } as T.L<X>));
+const blank = (x: any) => x === null || x === undefined || x === "";
+/** Localised value from a `locale=all` response. Empty optional fields come back as {}, null or { en: null }. */
+const L = <X = string>(v: any): T.L<X> | undefined => {
+  if (blank(v)) return undefined;
+  if (typeof v === "object" && !Array.isArray(v)) {
+    if ("en" in v || "de" in v) return blank(v.en) && blank(v.de) ? undefined : (v as T.L<X>);
+    if (Object.keys(v).length === 0) return undefined;
+  }
+  return { en: v } as T.L<X>;
+};
 const Lreq = <X = string>(v: any, fallback: any = ""): T.L<X> => L<X>(v) ?? ({ en: fallback } as T.L<X>);
 const day = (d?: string | null) => (d ? String(d).slice(0, 10) : undefined);
 
@@ -40,6 +49,8 @@ function img(m: any): T.Img | undefined {
 }
 
 const slugOf = (rel: any) => (rel && typeof rel === "object" ? rel.slug : undefined);
+
+const link = (l: Doc | undefined) => (l?.href ? { label: Lreq(l.label), href: l.href } : undefined);
 
 function block(b: Doc): T.Block | null {
   switch (b.blockType) {
@@ -71,6 +82,26 @@ function block(b: Doc): T.Block | null {
       };
     case "postList":
       return { type: "postList", heading: Lreq(b.heading), category: slugOf(b.category) ?? "", limit: b.limit ?? 6 };
+    case "hero":
+      return { type: "hero", heading: Lreq(b.heading), body: L(b.body), image: img(b.image), primary: link(b.primary), secondary: link(b.secondary) };
+    case "split":
+      return { type: "split", heading: L(b.heading), rows: (b.rows ?? []).map((r: Doc) => ({ title: Lreq(r.title), body: Lreq(r.body), image: img(r.image), link: link(r.link) })) };
+    case "stats":
+      return { type: "stats", heading: L(b.heading), items: (b.items ?? []).map((i: Doc) => ({ value: String(i.value ?? ""), label: Lreq(i.label) })) };
+    case "steps":
+      return { type: "steps", heading: L(b.heading), intro: L(b.intro), items: (b.items ?? []).map((i: Doc) => ({ title: Lreq(i.title), body: L(i.body), when: L(i.when) })) };
+    case "people":
+      return { type: "people", heading: L(b.heading), intro: L(b.intro), people: (b.people ?? []).map(slugOf).filter(Boolean) };
+    case "logos":
+      return { type: "logos", heading: L(b.heading), items: (b.items ?? []).map((i: Doc) => ({ name: i.name, logo: img(i.logo), href: i.href ?? undefined })) };
+    case "cards":
+      return { type: "cards", heading: L(b.heading), intro: L(b.intro), items: (b.items ?? []).map((i: Doc) => ({ title: Lreq(i.title), body: L(i.body), image: img(i.image), href: i.href ?? undefined })) };
+    case "embed":
+      return { type: "embed", heading: L(b.heading), url: b.url, title: Lreq(b.title), caption: L(b.caption) };
+    case "events":
+      return { type: "events", heading: Lreq(b.heading), kind: b.kind ?? undefined, limit: b.limit ?? 4 };
+    case "contact":
+      return { type: "contact", heading: L(b.heading), intro: L(b.intro), items: (b.items ?? []).map((i: Doc) => ({ channel: i.channel, label: Lreq(i.label), value: i.value, href: i.href })) };
     default:
       return null;
   }
@@ -233,7 +264,7 @@ export async function loadFromCms(base: string, _fallback?: T.Snapshot): Promise
     jobs: jobs
       .filter((j) => j.status === "published")
       .map((j) => ({ slug: j.slug ?? String(j.id), title: j.title, organization: j.organization, location: j.location ?? undefined, type: j.type, url: j.url ?? undefined, deadline: day(j.deadline), description: j.description ? { en: j.description } : undefined, published: j.published ?? j.updatedAt })),
-    pages: pages.map((p) => ({ slug: p.slug, title: Lreq(p.title), intro: L(p.intro), blocks: (p.blocks ?? []).map(block).filter(Boolean) as T.Block[], seo: p.seoDescription ? { description: L(p.seoDescription) } : undefined, legacyUrl: p.legacyUrl ?? undefined })),
+    pages: pages.map((p) => ({ slug: p.slug, title: Lreq(p.title), intro: L(p.intro), blocks: (p.blocks ?? []).map(block).filter(Boolean) as T.Block[], seo: p.seoDescription ? { description: L(p.seoDescription) } : undefined, legacyUrl: p.legacyUrl ?? undefined, noindex: p.noindex || undefined })),
     redirects: redirects.map((r) => ({ from: r.from, to: r.to })),
     guide: {
       chapters: chapters.map((c) => ({

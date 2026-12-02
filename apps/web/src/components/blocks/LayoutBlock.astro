@@ -1,0 +1,278 @@
+---
+/**
+ * Renderers for the layout blocks (hero, split, stats, steps, people, logos, cards, embed,
+ * events, contact). Used by BlockRenderer.astro.
+ */
+import type { Block, Snapshot } from "@gasb/content/types";
+import PersonCard from "@/components/site/PersonCard.astro";
+import EventRow from "@/components/events/EventRow.astro";
+import SocialIcon from "@/components/site/SocialIcon.astro";
+import { loc, localePath, t, type Locale } from "@/i18n";
+import { sortEvents } from "@/lib/content";
+import { ArrowRight, ArrowUpRight, Mail, MessageSquare, Globe, Phone, Play } from "@lucide/astro";
+
+type LayoutType = "hero" | "split" | "stats" | "steps" | "people" | "logos" | "cards" | "embed" | "events" | "contact";
+interface Props {
+  block: Extract<Block, { type: LayoutType }>;
+  locale: Locale;
+  content: Snapshot;
+  /** the hero is the first block of a page: render it as the page header with the h1 */
+  asHeader?: boolean;
+  crumbs?: { label: string; href: string }[];
+}
+const { block: b, locale, content, asHeader = false, crumbs = [] } = Astro.props;
+const href = (h?: string) => (h ? (h.startsWith("/") ? localePath(locale, h) : h) : undefined);
+const ext = (h?: string) => !!h && /^https?:/.test(h);
+
+// video: privacy-friendly embed URL (YouTube's no-cookie domain, Vimeo with do-not-track)
+function embedSrc(url: string): { src: string; host: string } | undefined {
+  const yt = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/);
+  if (yt) return { src: `https://www.youtube-nocookie.com/embed/${yt[1]}?autoplay=1&rel=0`, host: "YouTube" };
+  const vm = url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if (vm) return { src: `https://player.vimeo.com/video/${vm[1]}?autoplay=1&dnt=1`, host: "Vimeo" };
+  return undefined;
+}
+
+const btnPrimary = "inline-flex h-11 items-center gap-2 rounded-md bg-primary px-5 font-semibold text-primary-foreground hover:bg-berry";
+const btnSecondary = "inline-flex h-11 items-center gap-2 rounded-md border border-foreground/20 px-5 font-semibold hover:border-primary hover:text-primary";
+const H = asHeader ? "h1" : "h2";
+const trail = [{ label: t(locale, "site.home"), href: localePath(locale, "/") }, ...crumbs];
+---
+
+{b.type === "hero" && (
+  <section class:list={[asHeader && "border-b"]}>
+    <div class:list={["container-page grid items-center gap-10", b.image ? "lg:grid-cols-[1.1fr_0.9fr] lg:gap-16" : "", asHeader ? "pt-10 pb-14 md:pt-14 md:pb-20" : "py-14 md:py-20"]}>
+      <div>
+        {asHeader && (
+          <nav aria-label="Breadcrumb" class="mb-6">
+            <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground">
+              {trail.map((c, i) => (
+                <li class="flex items-center gap-1.5">
+                  {i > 0 && <span aria-hidden="true" class="text-foreground/25">/</span>}
+                  <a href={c.href} class="hover:text-foreground">{c.label}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+        <H class="display-2 max-w-[18ch] text-aubergine dark:text-white">{loc(b.heading, locale)}</H>
+        {b.body && <p class="lead mt-6">{loc(b.body, locale)}</p>}
+        {(b.primary || b.secondary) && (
+          <div class="mt-8 flex flex-wrap gap-3">
+            {b.primary && <a href={href(b.primary.href)} class={btnPrimary}>{loc(b.primary.label, locale)}</a>}
+            {b.secondary && <a href={href(b.secondary.href)} class={btnSecondary}>{loc(b.secondary.label, locale)}</a>}
+          </div>
+        )}
+      </div>
+      {b.image && (
+        <div class="box-frame aspect-[4/3] bg-mist">
+          <img src={b.image.src} alt={loc(b.image.alt, locale)} width={b.image.width} height={b.image.height} class="size-full object-cover" fetchpriority={asHeader ? "high" : undefined} loading={asHeader ? undefined : "lazy"} />
+        </div>
+      )}
+    </div>
+  </section>
+)}
+
+{b.type === "split" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2 mb-10">{loc(b.heading, locale)}</h2>}
+    <div class="grid gap-14 md:gap-20">
+      {b.rows.map((r, i) => (
+        <div class:list={["grid items-center gap-8 md:gap-14", r.image && "md:grid-cols-2"]}>
+          {r.image && (
+            <div class:list={["box-frame aspect-[4/3] bg-mist", i % 2 === 1 && "md:order-2"]}>
+              <img src={r.image.src} alt={loc(r.image.alt, locale)} width={r.image.width} height={r.image.height} loading="lazy" class="size-full object-cover" />
+            </div>
+          )}
+          <div class="max-w-[60ch]">
+            <h3 class="heading-2">{loc(r.title, locale)}</h3>
+            <p class="mt-4 text-[1.05rem] leading-relaxed text-muted-foreground">{loc(r.body, locale)}</p>
+            {r.link && (
+              <a href={href(r.link.href)} target={ext(r.link.href) ? "_blank" : undefined} rel={ext(r.link.href) ? "noopener" : undefined} class="mt-5 inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
+                {loc(r.link.label, locale)}{ext(r.link.href) ? <ArrowUpRight class="size-4" aria-hidden="true" /> : <ArrowRight class="size-4" aria-hidden="true" />}
+              </a>
+            )}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
+{b.type === "stats" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2 mb-8">{loc(b.heading, locale)}</h2>}
+    <dl class="grid grid-cols-2 gap-x-8 gap-y-10 border-t pt-8 md:grid-cols-3 lg:flex lg:justify-between">
+      {b.items.map((it) => (
+        <div class="flex flex-col-reverse justify-end">
+          <dt class="mt-2 max-w-[20ch] text-[0.95rem] leading-snug text-muted-foreground">{loc(it.label, locale)}</dt>
+          <dd class="display-2 tabular text-primary">{it.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+)}
+
+{b.type === "steps" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+    {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+    <ol class="mt-10 max-w-3xl">
+      {b.items.map((it, i) => (
+        <li class="relative grid grid-cols-[2.5rem_1fr] gap-5 pb-10 last:pb-0">
+          {i < b.items.length - 1 && <span class="absolute top-10 bottom-0 left-[1.2rem] w-px bg-border" aria-hidden="true" />}
+          <span class="flex size-10 items-center justify-center rounded-full border-2 border-primary text-sm font-semibold text-primary tabular" aria-hidden="true">{i + 1}</span>
+          <div class="pt-1.5">
+            {it.when && <p class="text-sm font-semibold text-muted-foreground">{loc(it.when, locale)}</p>}
+            <h3 class="heading-3 mt-0.5">{loc(it.title, locale)}</h3>
+            {it.body && <p class="mt-2 leading-relaxed text-muted-foreground">{loc(it.body, locale)}</p>}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+
+{b.type === "people" && (() => {
+  const list = b.people.map((slug) => content.people.find((p) => p.slug === slug)).filter((p) => !!p);
+  return list.length ? (
+    <section class="container-page py-12 md:py-16">
+      {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+      {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+      <div class="mt-10 grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
+        {list.map((p) => <PersonCard person={p} locale={locale} />)}
+      </div>
+    </section>
+  ) : null;
+})()}
+
+{b.type === "logos" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2 mb-8">{loc(b.heading, locale)}</h2>}
+    <ul class="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border bg-border sm:grid-cols-3 lg:grid-cols-4">
+      {b.items.map((it) => {
+        const inner = it.logo ? (
+          <img src={it.logo.src} alt={it.name} width={it.logo.width} height={it.logo.height} loading="lazy" class="max-h-14 w-auto max-w-[75%] object-contain dark:invert" />
+        ) : (
+          <span class="text-center font-semibold">{it.name}</span>
+        );
+        return (
+          <li class="flex h-32 items-center justify-center bg-background p-6">
+            {it.href ? <a href={href(it.href)} target={ext(it.href) ? "_blank" : undefined} rel={ext(it.href) ? "noopener" : undefined} class="flex size-full items-center justify-center rounded-lg opacity-85 hover:opacity-100">{inner}</a> : inner}
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+)}
+
+{b.type === "cards" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+    {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+    <ul class="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+      {b.items.map((it) => (
+        <li class="group relative flex flex-col">
+          {it.image && (
+            <div class="box-frame mb-5 aspect-[3/2] bg-mist">
+              <img src={it.image.src} alt="" width={it.image.width} height={it.image.height} loading="lazy" class="size-full object-cover" />
+            </div>
+          )}
+          <h3 class="heading-3">
+            {it.href ? (
+              <a href={href(it.href)} target={ext(it.href) ? "_blank" : undefined} rel={ext(it.href) ? "noopener" : undefined} class="after:absolute after:inset-0 group-hover:text-primary">
+                {loc(it.title, locale)}{ext(it.href) && <ArrowUpRight class="ml-1 inline size-4 align-baseline" aria-hidden="true" />}
+              </a>
+            ) : loc(it.title, locale)}
+          </h3>
+          {it.body && <p class="mt-2 leading-relaxed text-muted-foreground">{loc(it.body, locale)}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+{b.type === "embed" && (() => {
+  const e = embedSrc(b.url);
+  const title = loc(b.title, locale);
+  return e ? (
+    <section class="container-page py-12 md:py-16">
+      {b.heading && <h2 class="heading-2 mb-8">{loc(b.heading, locale)}</h2>}
+      <figure class="max-w-4xl">
+        <div class="box-frame relative aspect-video bg-brand-gradient" data-embed={e.src} data-embed-title={title}>
+          <button type="button" class="group absolute inset-0 flex flex-col items-center justify-center gap-4 p-6 text-center text-white">
+            <span class="flex size-16 items-center justify-center rounded-full bg-white text-primary transition-transform group-hover:scale-105 motion-reduce:transition-none"><Play class="ml-1 size-7" fill="currentColor" aria-hidden="true" /></span>
+            <span class="max-w-[36ch] text-lg font-semibold">{t(locale, "blocks.play", { title })}</span>
+            <span class="max-w-[48ch] text-sm text-white/80">{t(locale, "blocks.videoNotice", { host: e.host })}</span>
+          </button>
+        </div>
+        <figcaption class="mt-3 flex flex-wrap justify-between gap-x-6 gap-y-1 text-sm text-muted-foreground">
+          {b.caption ? <span>{loc(b.caption, locale)}</span> : <span />}
+          <a href={b.url} target="_blank" rel="noopener" class="link">{t(locale, "blocks.watchOn", { host: e.host })}</a>
+        </figcaption>
+      </figure>
+    </section>
+  ) : null;
+})()}
+
+{b.type === "events" && (() => {
+  const { upcoming } = sortEvents(content.events);
+  const list = upcoming.filter((e) => !b.kind || e.kind === b.kind).slice(0, b.limit ?? 4);
+  return (
+    <section class="container-page py-12 md:py-16">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 class="heading-2">{loc(b.heading, locale)}</h2>
+        <a href={localePath(locale, "/events/")} class="link font-semibold">{t(locale, "home.allEvents")}</a>
+      </div>
+      {list.length ? (
+        <div class="mt-6 grid divide-y border-y md:grid-cols-2 md:gap-x-10 md:divide-y-0 md:border-y-0">
+          {list.map((e) => <div class="md:border-b"><EventRow event={e} locale={locale} /></div>)}
+        </div>
+      ) : (
+        <p class="mt-6 max-w-[60ch] rounded-xl border border-dashed p-6 text-muted-foreground">{t(locale, "events.none")}</p>
+      )}
+    </section>
+  );
+})()}
+
+{b.type === "contact" && (
+  <section class="container-page py-12 md:py-16">
+    {b.heading && <h2 class="heading-2">{loc(b.heading, locale)}</h2>}
+    {b.intro && <p class="lead mt-4">{loc(b.intro, locale)}</p>}
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {b.items.map((it) => (
+        <li>
+          <a href={it.href} target={ext(it.href) ? "_blank" : undefined} rel={ext(it.href) ? "noopener" : undefined} class="group flex h-full items-start gap-4 rounded-2xl border p-5 hover:border-primary">
+            <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground">
+              {it.channel === "email" && <Mail class="size-5" aria-hidden="true" />}
+              {it.channel === "slack" && <MessageSquare class="size-5" aria-hidden="true" />}
+              {it.channel === "website" && <Globe class="size-5" aria-hidden="true" />}
+              {it.channel === "phone" && <Phone class="size-5" aria-hidden="true" />}
+              {["linkedin", "instagram", "bluesky"].includes(it.channel) && <SocialIcon platform={it.channel} class="size-5" />}
+            </span>
+            <span class="min-w-0">
+              <span class="block font-semibold">{loc(it.label, locale)}</span>
+              <span class="block break-words text-muted-foreground group-hover:text-primary">{it.value}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+
+<script>
+  // click-to-load video: nothing is requested from YouTube/Vimeo until the visitor presses play
+  for (const box of document.querySelectorAll<HTMLElement>("[data-embed]")) {
+    box.querySelector("button")?.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.src = box.dataset.embed!;
+      f.title = box.dataset.embedTitle ?? "";
+      f.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
+      f.allowFullscreen = true;
+      f.className = "absolute inset-0 size-full";
+      box.replaceChildren(f);
+      f.focus();
+    });
+  }
+</script>
