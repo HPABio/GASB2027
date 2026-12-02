@@ -247,6 +247,9 @@ const en = {
   "common.sending": "Sending…",
   "common.translationNote": "This content is only available in English.",
   "common.photo": "Photo of {name}",
+  "blocks.play": "Play video: {title}",
+  "blocks.videoNotice": "The video loads from {host} when you press play.",
+  "blocks.watchOn": "Watch on {host}",
 
   "404.title": "This page does not exist",
   "404.body": "The page may have moved when we rebuilt our website. Try the navigation or one of these:",
@@ -502,6 +505,9 @@ const de: Record<UiKey, string> = {
   "common.sending": "Wird gesendet …",
   "common.translationNote": "Dieser Inhalt ist nur auf Englisch verfügbar.",
   "common.photo": "Foto von {name}",
+  "blocks.play": "Video abspielen: {title}",
+  "blocks.videoNotice": "Das Video wird erst beim Abspielen von {host} geladen.",
+  "blocks.watchOn": "Auf {host} ansehen",
 
   "404.title": "Diese Seite gibt es nicht",
   "404.body": "Vielleicht ist die Seite beim Umbau unserer Website umgezogen. Probier die Navigation oder einen dieser Links:",

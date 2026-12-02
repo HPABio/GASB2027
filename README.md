@@ -88,6 +88,7 @@ to fail instead).
 | `/synbio/`, `/synbio/[chapter]/`, `/synbio/glossary/` | The guide: 10 chapters, 11 interactive modules, 46 terms |
 | `/jobs/`, `/contact/` | Job board with submission form, contact form |
 | `/imprint/`, `/privacy/` | Legal pages |
+| `/<slug>/` | Any other CMS page (block-based, can start from a template); `/blocks/` shows every block |
 
 Old WordPress URLs redirect via `dist/_redirects` (Netlify/Cloudflare) and static fallback pages.
 

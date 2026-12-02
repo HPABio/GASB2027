@@ -387,5 +387,129 @@ export function pages(pagesJson: PageJson[], md: (s: string, l: T.Locale) => str
       blocks: [{ type: "richText", body: { en: privacyDe, de: privacyDe } }],
       legacyUrl: "https://gasb.de/datenschutz/",
     },
+    blockGallery,
   ];
 }
+
+const UP = "https://gasb.de/wp-content/uploads/";
+
+/**
+ * Reference page for editors at /blocks/: every layout block with real GASB content.
+ * Hidden from search engines and the sitemap. Image fields ending in "Url" are resolved by
+ * build-content.ts.
+ */
+const blockGallery = {
+  slug: "blocks",
+  title: { en: "Page building blocks", de: "Bausteine für Seiten" },
+  intro: { en: "Every block editors can use on a page, with example content.", de: "Alle Blöcke, die die Redaktion auf Seiten nutzen kann, mit Beispielinhalten." },
+  noindex: true,
+  blocks: [
+    {
+      type: "hero",
+      heading: { en: "Page building blocks", de: "Bausteine für Seiten" },
+      body: {
+        en: "This page shows every block you can add to a page in the CMS, filled with real GASB content. It is hidden from search engines. Start a new page from the Project, Event or Statement template and swap in your own text.",
+        de: "Diese Seite zeigt alle Blöcke, die du im CMS zu einer Seite hinzufügen kannst, mit echten GASB-Inhalten. Sie ist vor Suchmaschinen verborgen. Starte eine neue Seite mit der Vorlage Projekt, Veranstaltung oder Stellungnahme und ersetze den Text.",
+      },
+      imageUrl: `${UP}2025/02/DSC03007-scaled.jpg`,
+      imageAlt: { en: "The GASB team behind the SynBioReactor banner, 2025", de: "Das GASB-Team hinter dem SynBioReactor-Banner, 2025" },
+      primary: { label: { en: "Become a member", de: "Mitglied werden" }, href: "/membership/" },
+      secondary: { label: { en: "Contact us", de: "Kontakt" }, href: "/contact/" },
+    },
+    {
+      type: "stats",
+      heading: { en: "GASB in numbers", de: "Die GASB in Zahlen" },
+      items: [
+        { value: "2017", label: { en: "founded in Marburg", de: "in Marburg gegründet" } },
+        { value: "261", label: { en: "members at the end of 2023", de: "Mitglieder Ende 2023" } },
+        { value: "7", label: { en: "GASB conferences", de: "GASB-Konferenzen" } },
+        { value: "53", label: { en: "labs in the SynBio Atlas", de: "Labore im SynBio-Atlas" } },
+      ],
+    },
+    {
+      type: "split",
+      heading: { en: "Image and text rows", de: "Bild-Text-Reihen" },
+      rows: [
+        {
+          title: { en: "A conference run by early-career researchers", de: "Eine Konferenz von jungen Forschenden" },
+          body: {
+            en: "Since 2017 GASB has organised a yearly conference on synthetic biology, from Marburg to Freiburg and Regensburg.",
+            de: "Seit 2017 organisiert die GASB eine jährliche Konferenz zur Synthetischen Biologie, von Marburg bis Freiburg und Regensburg.",
+          },
+          imageUrl: `${UP}2024/01/20231211134703-d9c9affd-xx.png`,
+          imageAlt: { en: "Participants of the GASB7 conference in Freiburg", de: "Teilnehmende der GASB7-Konferenz in Freiburg" },
+          link: { label: { en: "Conference archive", de: "Konferenzarchiv" }, href: "/activities/conferences/" },
+        },
+        {
+          title: { en: "Start-ups meet investors and researchers", de: "Start-ups treffen Investoren und Forschende" },
+          body: {
+            en: "In February 2025 GASB hosted the first SynBioReactor StartUp x Investor Summit in Berlin, born from our SynBio World Café.",
+            de: "Im Februar 2025 hat die GASB in Berlin den ersten SynBioReactor StartUp x Investor Summit ausgerichtet, hervorgegangen aus unserem SynBio World Café.",
+          },
+          imageUrl: `${UP}2025/02/DSC02741-scaled-e1739815136613.jpg`,
+          imageAlt: { en: "Discussion round at the SynBioReactor 2025", de: "Diskussionsrunde beim SynBioReactor 2025" },
+          link: { label: { en: "SynBioReactor website", de: "Website des SynBioReactor" }, href: "https://synbioreactor.de/" },
+        },
+      ],
+    },
+    {
+      type: "steps",
+      heading: { en: "How a new page gets published", de: "So wird eine neue Seite veröffentlicht" },
+      items: [
+        { title: { en: "Create a page and pick a template", de: "Seite anlegen und Vorlage wählen" }, when: { en: "Content → Pages", de: "Inhalte → Seiten" } },
+        { title: { en: "Fill in the blocks in English", de: "Blöcke auf Englisch ausfüllen" }, body: { en: "Add, move or delete blocks as you like.", de: "Blöcke nach Belieben hinzufügen, verschieben oder löschen." } },
+        { title: { en: "Switch the locale to German and translate", de: "Sprache auf Deutsch stellen und übersetzen" }, body: { en: "Empty German fields fall back to English.", de: "Leere deutsche Felder zeigen den englischen Text." } },
+        { title: { en: "Publish", de: "Veröffentlichen" }, body: { en: "The website rebuilds and the page appears at /slug/ a few minutes later.", de: "Die Website wird neu gebaut, und die Seite erscheint wenige Minuten später unter /slug/." } },
+      ],
+    },
+    {
+      type: "cards",
+      heading: { en: "Cards", de: "Karten" },
+      intro: { en: "Links to pages, projects or documents, with an optional image.", de: "Links zu Seiten, Projekten oder Dokumenten, optional mit Bild." },
+      items: [
+        { title: { en: "SynBio Atlas", de: "SynBio-Atlas" }, body: { en: "Research groups and master's programmes on a map.", de: "Forschungsgruppen und Masterstudiengänge auf einer Karte." }, href: "/atlas/" },
+        { title: { en: "What is synthetic biology?", de: "Was ist Synthetische Biologie?" }, body: { en: "Our guide in ten short chapters.", de: "Unser Leitfaden in zehn kurzen Kapiteln." }, href: "/synbio/" },
+        { title: { en: "Job board", de: "Stellenbörse" }, body: { en: "Positions in synthetic biology, or post your own.", de: "Stellen in der Synthetischen Biologie, oder schreib selbst eine aus." }, href: "/jobs/" },
+      ],
+    },
+    {
+      type: "people",
+      heading: { en: "People", de: "Personen" },
+      intro: { en: "Picked from Team & advisory board in the CMS.", de: "Ausgewählt aus Team & Beirat im CMS." },
+      people: ["florian-hansel", "dominic-schirmer", "benedikt-wiebach", "nikita-edel"],
+    },
+    {
+      type: "logos",
+      heading: { en: "Projects and partners", de: "Projekte und Partner" },
+      items: [
+        { name: "SynBioReactor", href: "https://synbioreactor.de/", logoUrl: `${UP}2024/11/SBR2025-Logo.png` },
+        { name: "Bio Innovations Europe", href: "https://www.bioinnovationseurope.com/", logoUrl: `${UP}2026/04/LogoDesign_BioInnovationsFinal_BIE_Colour_Dates-scaled-1.webp` },
+        { name: "SynBio Master Atlas", href: "/atlas/masters/", logoUrl: `${UP}2022/06/Synbio_Masteratlas_Schriftzug.png` },
+        { name: "Öko-Progressives Netzwerk", href: "https://oekoprog.de/", logoUrl: `${UP}2021/09/GASB-meets-Ökoprog-Logo-schwarz.png` },
+      ],
+    },
+    {
+      type: "embed",
+      heading: { en: "Video", de: "Video" },
+      url: "https://www.youtube.com/watch?v=xtNa1oKLT7k",
+      title: { en: "Plants of the future: panel discussion from GASB meets Ökoprog", de: "Pflanzen der Zukunft: Diskussion aus GASB meets Ökoprog" },
+      caption: { en: "Recording on the Progressive Agrarwende channel (in German).", de: "Aufzeichnung auf dem Kanal von Progressive Agrarwende." },
+    },
+    { type: "events", heading: { en: "Upcoming events", de: "Kommende Veranstaltungen" }, limit: 4 },
+    {
+      type: "contact",
+      heading: { en: "Get in touch", de: "Kontakt" },
+      items: [
+        { channel: "email", label: { en: "General questions", de: "Allgemeine Fragen" }, value: "info@ga-sb.de", href: "mailto:info@ga-sb.de" },
+        { channel: "email", label: { en: "Membership and getting active", de: "Mitgliedschaft und aktiv werden" }, value: "hr@ga-sb.de", href: "mailto:hr@ga-sb.de" },
+        { channel: "linkedin", label: { en: "News and events", de: "Neuigkeiten und Termine" }, value: "linkedin.com/company/gasb", href: "https://www.linkedin.com/company/gasb/" },
+      ],
+    },
+    {
+      type: "cta",
+      heading: { en: "Ready to build a page?", de: "Bereit für eine eigene Seite?" },
+      body: { en: "Open the CMS, create a page and choose a template.", de: "Öffne das CMS, lege eine Seite an und wähle eine Vorlage." },
+      primary: { label: { en: "Contact the web team", de: "Web-Team kontaktieren" }, href: "/contact/" },
+    },
+  ],
+} as unknown as T.Page;
