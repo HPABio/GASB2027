@@ -558,6 +558,11 @@ async function resolveBlocks(list: T.Page[]) {
     for (const b of page.blocks as any[]) {
       if (b.type === "formats") for (const it of b.items) if (it.logoUrl) it.logo = await image(it.logoUrl, it.title, 800);
       if (b.type === "richText") b.body = { en: md(b.body.en, "en"), de: b.body.de ? md(b.body.de, "de") : undefined };
+      if (b.type === "hero" && b.imageUrl) b.image = await image(b.imageUrl, b.imageAlt, 1600);
+      if (b.type === "split") for (const r of b.rows) if (r.imageUrl) r.image = await image(r.imageUrl, r.imageAlt, 1200);
+      if (b.type === "cards") for (const it of b.items) if (it.imageUrl) it.image = await image(it.imageUrl, it.title, 1200);
+      if (b.type === "logos") for (const it of b.items) if (it.logoUrl) it.logo = await image(it.logoUrl, it.name, 800);
+      for (const o of [b, ...(b.rows ?? []), ...(b.items ?? [])]) for (const k of ["imageUrl", "imageAlt", "logoUrl"]) delete o[k];
     }
   return list;
 }

@@ -1,0 +1,31 @@
+---
+/**
+ * Generic CMS page at /<slug>/ (EN) and /de/<slug>/ (DE). Pages with their own route
+ * (about, activities, politics, imprint, privacy) are skipped here.
+ */
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/components/site/PageHeader.astro";
+import BlockRenderer from "@/components/blocks/BlockRenderer.astro";
+import { getContent } from "@/lib/content";
+import { loc, locales, localePath, defaultLocale, type Locale } from "@/i18n";
+import type { Page } from "@gasb/content/types";
+
+export async function getStaticPaths() {
+  const FIXED = new Set(["about", "activities", "politics", "imprint", "privacy"]);
+  const { pages } = await getContent();
+  return pages
+    .filter((p) => !FIXED.has(p.slug))
+    .flatMap((page) => locales.map((locale) => ({ params: { lang: locale === defaultLocale ? undefined : locale, page: page.slug }, props: { locale, page } })));
+}
+
+const { locale, page } = Astro.props as { locale: Locale; page: Page };
+const c = await getContent();
+const title = loc(page.title, locale);
+const heroFirst = page.blocks[0]?.type === "hero";
+const crumbs = [{ label: title, href: localePath(locale, `/${page.slug}/`) }];
+const description = loc(page.seo?.description, locale) || loc(page.intro, locale) || undefined;
+---
+<Base locale={locale} title={title} description={description} noindex={page.noindex}>
+  {!heroFirst && <PageHeader locale={locale} title={title} intro={loc(page.intro, locale)} crumbs={crumbs} />}
+  <BlockRenderer blocks={page.blocks} locale={locale} content={c} heroAsHeader={heroFirst} crumbs={crumbs} />
+</Base>

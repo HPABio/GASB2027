@@ -162,7 +162,7 @@ export interface UserAuthOperations {
   };
 }
 /**
- * Text pages built from blocks. The slugs about, activities, politics, imprint and privacy are used by the website.
+ * Pages built from blocks. New pages appear at /slug/ on the website; pick a template to start with example blocks. The slugs about, activities, politics, imprint and privacy are used by fixed pages.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "pages".
@@ -173,6 +173,31 @@ export interface Page {
   intro?: string | null;
   blocks?:
     | (
+        | {
+            /**
+             * Used as the page title when this is the first block.
+             */
+            heading: string;
+            body?: string | null;
+            image?: (number | null) | Media;
+            primary?: {
+              label?: string | null;
+              /**
+               * /path/ for pages on this site, or a full URL
+               */
+              href?: string | null;
+            };
+            secondary?: {
+              label?: string | null;
+              /**
+               * /path/ for pages on this site, or a full URL
+               */
+              href?: string | null;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'hero';
+          }
         | {
             body?: {
               root: {
@@ -192,6 +217,80 @@ export interface Page {
             id?: string | null;
             blockName?: string | null;
             blockType: 'richText';
+          }
+        | {
+            heading?: string | null;
+            /**
+             * Images alternate between left and right.
+             */
+            rows?:
+              | {
+                  title: string;
+                  body: string;
+                  image?: (number | null) | Media;
+                  link?: {
+                    label?: string | null;
+                    /**
+                     * /path/ for pages on this site, or a full URL
+                     */
+                    href?: string | null;
+                  };
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'split';
+          }
+        | {
+            heading?: string | null;
+            items?:
+              | {
+                  /**
+                   * e.g. 260 or 2017
+                   */
+                  value: string;
+                  label: string;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'stats';
+          }
+        | {
+            heading?: string | null;
+            intro?: string | null;
+            items?:
+              | {
+                  title: string;
+                  /**
+                   * Optional date or phase, e.g. “Spring 2026”
+                   */
+                  when?: string | null;
+                  body?: string | null;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'steps';
+          }
+        | {
+            heading?: string | null;
+            intro?: string | null;
+            items?:
+              | {
+                  title: string;
+                  body?: string | null;
+                  image?: (number | null) | Media;
+                  href?: string | null;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'cards';
           }
         | {
             heading?: string | null;
@@ -226,19 +325,44 @@ export interface Page {
             blockType: 'formats';
           }
         | {
-            heading: string;
-            body?: string | null;
-            primary?: {
-              label?: string | null;
-              href?: string | null;
-            };
-            secondary?: {
-              label?: string | null;
-              href?: string | null;
-            };
+            heading?: string | null;
+            items?:
+              | {
+                  name: string;
+                  href?: string | null;
+                  /**
+                   * Without a logo the name is shown.
+                   */
+                  logo?: (number | null) | Media;
+                  id?: string | null;
+                }[]
+              | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'cta';
+            blockType: 'logos';
+          }
+        | {
+            heading?: string | null;
+            /**
+             * The video only loads after a visitor clicks play (privacy).
+             */
+            url: string;
+            /**
+             * What the video is about (for screen readers)
+             */
+            title: string;
+            caption?: string | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'embed';
+          }
+        | {
+            quote: string;
+            author?: string | null;
+            role?: string | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'quote';
           }
         | {
             heading?: string | null;
@@ -268,12 +392,71 @@ export interface Page {
             blockType: 'faq';
           }
         | {
-            quote: string;
-            author?: string | null;
-            role?: string | null;
+            heading?: string | null;
+            intro?: string | null;
+            items?:
+              | {
+                  channel: 'email' | 'slack' | 'linkedin' | 'instagram' | 'bluesky' | 'website' | 'phone';
+                  /**
+                   * e.g. “Questions about membership”
+                   */
+                  label: string;
+                  /**
+                   * Shown text, e.g. hr@ga-sb.de
+                   */
+                  value: string;
+                  /**
+                   * mailto:…, https://… or tel:…
+                   */
+                  href: string;
+                  id?: string | null;
+                }[]
+              | null;
             id?: string | null;
             blockName?: string | null;
-            blockType: 'quote';
+            blockType: 'contact';
+          }
+        | {
+            heading: string;
+            body?: string | null;
+            primary?: {
+              label?: string | null;
+              href?: string | null;
+            };
+            secondary?: {
+              label?: string | null;
+              href?: string | null;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'cta';
+          }
+        | {
+            heading?: string | null;
+            intro?: string | null;
+            /**
+             * Pick from Team & advisory board. The order here is kept.
+             */
+            people?: (number | Person)[] | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'people';
+          }
+        | {
+            heading: string;
+            kind?: ('gasb' | 'partner' | 'community') | null;
+            limit?: number | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'events';
+          }
+        | {
+            heading: string;
+            category: number | Category;
+            limit?: number | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'postList';
           }
         | {
             heading: string;
@@ -311,21 +494,21 @@ export interface Page {
             blockName?: string | null;
             blockType: 'positions';
           }
-        | {
-            heading: string;
-            category: number | Category;
-            limit?: number | null;
-            id?: string | null;
-            blockName?: string | null;
-            blockType: 'postList';
-          }
       )[]
     | null;
   /**
    * Part of the URL. Lowercase letters, numbers and dashes.
    */
   slug: string;
+  /**
+   * Fills an empty page with example blocks when you save it for the first time.
+   */
+  template?: ('project' | 'event' | 'statement') | null;
   seoDescription?: string | null;
+  /**
+   * Also leaves the page out of the sitemap.
+   */
+  noindex?: boolean | null;
   /**
    * Address on the old WordPress site (used for redirects)
    */
@@ -391,6 +574,61 @@ export interface Media {
       filename?: string | null;
     };
   };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "people".
+ */
+export interface Person {
+  id: number;
+  name: string;
+  group: 'steering' | 'project-lead' | 'active' | 'advisory-chair' | 'advisory' | 'office' | 'alumni';
+  /**
+   * Lower numbers appear first.
+   */
+  order?: number | null;
+  role?: string | null;
+  affiliation?: string | null;
+  photo?: (number | null) | Media;
+  bio?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  email?: string | null;
+  linkedin?: string | null;
+  x?: string | null;
+  website?: string | null;
+  /**
+   * Offices this person held on the steering committee, with the years. Anyone with offices who is not on the current committee is listed under “Former steering committee” on the team page.
+   */
+  offices?:
+    | {
+        title: string;
+        from: number;
+        /**
+         * Leave empty for a single year.
+         */
+        to?: number | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Part of the URL. Lowercase letters, numbers and dashes.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -557,61 +795,6 @@ export interface Conference {
     | null;
   image?: (number | null) | Media;
   website?: string | null;
-  /**
-   * Part of the URL. Lowercase letters, numbers and dashes.
-   */
-  slug: string;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "people".
- */
-export interface Person {
-  id: number;
-  name: string;
-  group: 'steering' | 'project-lead' | 'active' | 'advisory-chair' | 'advisory' | 'office' | 'alumni';
-  /**
-   * Lower numbers appear first.
-   */
-  order?: number | null;
-  role?: string | null;
-  affiliation?: string | null;
-  photo?: (number | null) | Media;
-  bio?: {
-    root: {
-      type: string;
-      children: {
-        type: any;
-        version: number;
-        [k: string]: unknown;
-      }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-      indent: number;
-      version: number;
-    };
-    [k: string]: unknown;
-  } | null;
-  email?: string | null;
-  linkedin?: string | null;
-  x?: string | null;
-  website?: string | null;
-  /**
-   * Offices this person held on the steering committee, with the years. Anyone with offices who is not on the current committee is listed under “Former steering committee” on the team page.
-   */
-  offices?:
-    | {
-        title: string;
-        from: number;
-        /**
-         * Leave empty for a single year.
-         */
-        to?: number | null;
-        id?: string | null;
-      }[]
-    | null;
   /**
    * Part of the URL. Lowercase letters, numbers and dashes.
    */
@@ -1167,10 +1350,99 @@ export interface PagesSelect<T extends boolean = true> {
   blocks?:
     | T
     | {
+        hero?:
+          | T
+          | {
+              heading?: T;
+              body?: T;
+              image?: T;
+              primary?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              secondary?:
+                | T
+                | {
+                    label?: T;
+                    href?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
         richText?:
           | T
           | {
               body?: T;
+              id?: T;
+              blockName?: T;
+            };
+        split?:
+          | T
+          | {
+              heading?: T;
+              rows?:
+                | T
+                | {
+                    title?: T;
+                    body?: T;
+                    image?: T;
+                    link?:
+                      | T
+                      | {
+                          label?: T;
+                          href?: T;
+                        };
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        stats?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    value?: T;
+                    label?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        steps?:
+          | T
+          | {
+              heading?: T;
+              intro?: T;
+              items?:
+                | T
+                | {
+                    title?: T;
+                    when?: T;
+                    body?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        cards?:
+          | T
+          | {
+              heading?: T;
+              intro?: T;
+              items?:
+                | T
+                | {
+                    title?: T;
+                    body?: T;
+                    image?: T;
+                    href?: T;
+                    id?: T;
+                  };
               id?: T;
               blockName?: T;
             };
@@ -1208,6 +1480,71 @@ export interface PagesSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
+        logos?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    name?: T;
+                    href?: T;
+                    logo?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        embed?:
+          | T
+          | {
+              heading?: T;
+              url?: T;
+              title?: T;
+              caption?: T;
+              id?: T;
+              blockName?: T;
+            };
+        quote?:
+          | T
+          | {
+              quote?: T;
+              author?: T;
+              role?: T;
+              id?: T;
+              blockName?: T;
+            };
+        faq?:
+          | T
+          | {
+              heading?: T;
+              items?:
+                | T
+                | {
+                    q?: T;
+                    a?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        contact?:
+          | T
+          | {
+              heading?: T;
+              intro?: T;
+              items?:
+                | T
+                | {
+                    channel?: T;
+                    label?: T;
+                    value?: T;
+                    href?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
         cta?:
           | T
           | {
@@ -1228,26 +1565,30 @@ export interface PagesSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        faq?:
+        people?:
           | T
           | {
               heading?: T;
-              items?:
-                | T
-                | {
-                    q?: T;
-                    a?: T;
-                    id?: T;
-                  };
+              intro?: T;
+              people?: T;
               id?: T;
               blockName?: T;
             };
-        quote?:
+        events?:
           | T
           | {
-              quote?: T;
-              author?: T;
-              role?: T;
+              heading?: T;
+              kind?: T;
+              limit?: T;
+              id?: T;
+              blockName?: T;
+            };
+        postList?:
+          | T
+          | {
+              heading?: T;
+              category?: T;
+              limit?: T;
               id?: T;
               blockName?: T;
             };
@@ -1274,18 +1615,11 @@ export interface PagesSelect<T extends boolean = true> {
               id?: T;
               blockName?: T;
             };
-        postList?:
-          | T
-          | {
-              heading?: T;
-              category?: T;
-              limit?: T;
-              id?: T;
-              blockName?: T;
-            };
       };
   slug?: T;
+  template?: T;
   seoDescription?: T;
+  noindex?: T;
   legacyUrl?: T;
   meta?:
     | T

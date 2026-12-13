@@ -283,7 +283,7 @@ async function main() {
     await upsert(
       "pages",
       { slug: { equals: page.slug } },
-      { ...published, slug: page.slug, title: en(page.title), intro: en(page.intro), blocks: blocksEn, legacyUrl: page.legacyUrl },
+      { ...published, slug: page.slug, title: en(page.title), intro: en(page.intro), blocks: blocksEn, legacyUrl: page.legacyUrl, noindex: page.noindex ?? false },
       async (doc) => ({
         ...published,
         title: de(page.title),
@@ -400,6 +400,7 @@ async function blockData(b: T.Block, locale: T.Locale, prev?: any): Promise<any>
   const pick = <X>(v?: T.L<X>) => (locale === "en" ? en(v) : de(v));
   const id = prev?.id;
   const rowId = (arr: any[] | undefined, i: number) => arr?.[i]?.id;
+  const lnk = (l?: T.Link) => (l ? { label: pick(l.label), href: l.href } : undefined);
   switch (b.type) {
     case "richText":
       return { id, blockType: "richText", body: await rich(pick(b.body)) };
@@ -433,6 +434,29 @@ async function blockData(b: T.Block, locale: T.Locale, prev?: any): Promise<any>
       const cat = await payload.find({ collection: "categories", where: { slug: { equals: b.category } }, limit: 1, depth: 0 });
       return { id, blockType: "postList", heading: pick(b.heading), category: cat.docs[0]?.id, limit: b.limit };
     }
+    case "hero":
+      return { id, blockType: "hero", heading: pick(b.heading), body: pick(b.body), image: await media(b.image), primary: lnk(b.primary), secondary: lnk(b.secondary) };
+    case "split":
+      return { id, blockType: "split", heading: pick(b.heading), rows: await Promise.all(b.rows.map(async (r, i) => ({ id: rowId(prev?.rows, i), title: pick(r.title), body: pick(r.body), image: await media(r.image), link: lnk(r.link) }))) };
+    case "stats":
+      return { id, blockType: "stats", heading: pick(b.heading), items: b.items.map((it, i) => ({ id: rowId(prev?.items, i), value: it.value, label: pick(it.label) })) };
+    case "steps":
+      return { id, blockType: "steps", heading: pick(b.heading), intro: pick(b.intro), items: b.items.map((it, i) => ({ id: rowId(prev?.items, i), title: pick(it.title), body: pick(it.body), when: pick(it.when) })) };
+    case "people": {
+      const found = await payload.find({ collection: "people", where: { slug: { in: b.people } }, limit: 100, depth: 0 });
+      const ids = b.people.map((slug) => found.docs.find((d: any) => d.slug === slug)?.id).filter(Boolean);
+      return { id, blockType: "people", heading: pick(b.heading), intro: pick(b.intro), people: ids };
+    }
+    case "logos":
+      return { id, blockType: "logos", heading: pick(b.heading), items: await Promise.all(b.items.map(async (it, i) => ({ id: rowId(prev?.items, i), name: it.name, href: it.href, logo: await media(it.logo) }))) };
+    case "cards":
+      return { id, blockType: "cards", heading: pick(b.heading), intro: pick(b.intro), items: await Promise.all(b.items.map(async (it, i) => ({ id: rowId(prev?.items, i), title: pick(it.title), body: pick(it.body), image: await media(it.image), href: it.href }))) };
+    case "embed":
+      return { id, blockType: "embed", heading: pick(b.heading), url: b.url, title: pick(b.title), caption: pick(b.caption) };
+    case "events":
+      return { id, blockType: "events", heading: pick(b.heading), kind: b.kind, limit: b.limit };
+    case "contact":
+      return { id, blockType: "contact", heading: pick(b.heading), intro: pick(b.intro), items: b.items.map((it, i) => ({ id: rowId(prev?.items, i), channel: it.channel, label: pick(it.label), value: it.value, href: it.href })) };
   }
 }
 

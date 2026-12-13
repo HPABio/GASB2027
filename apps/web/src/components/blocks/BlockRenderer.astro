@@ -3,6 +3,7 @@ import type { Block, Snapshot } from "@gasb/content/types";
 import RichText from "@/components/RichText.astro";
 import PostCard from "@/components/news/PostCard.astro";
 import PositionsExplorer from "./PositionsExplorer";
+import LayoutBlock from "./LayoutBlock.astro";
 import { loc, localePath, t, type Locale } from "@/i18n";
 import { sortPosts } from "@/lib/content";
 import { richTextToHtml } from "@/lib/richtext";
@@ -12,14 +13,19 @@ interface Props {
   blocks: Block[];
   locale: Locale;
   content: Snapshot;
+  /** render a leading hero block as the page header (generic pages) */
+  heroAsHeader?: boolean;
+  crumbs?: { label: string; href: string }[];
 }
-const { blocks, locale, content } = Astro.props;
+const { blocks, locale, content, heroAsHeader = false, crumbs } = Astro.props;
+const LAYOUT = new Set(["hero", "split", "stats", "steps", "people", "logos", "cards", "embed", "events", "contact"]);
 const icons: Record<string, any> = { flask: FlaskConical, factory: Factory, landmark: Landmark, users: Users, shield: ShieldCheck };
 const href = (h?: string) => (h ? (h.startsWith("/") ? localePath(locale, h) : h) : undefined);
 const ext = (h?: string) => !!h && /^https?:/.test(h);
 ---
-{blocks.map((b) => (
+{blocks.map((b, i) => (
   <>
+    {LAYOUT.has(b.type) && <LayoutBlock block={b as any} locale={locale} content={content} asHeader={heroAsHeader && i === 0 && b.type === "hero"} crumbs={crumbs} />}
     {b.type === "richText" && (
       <section class="container-page py-12 md:py-16">
         <RichText value={loc(b.body, locale)} locale={locale} class="mx-auto lg:mx-0" />

@@ -64,6 +64,30 @@ Unter **Website** liegen die globalen Einstellungen:
 Mitgliederportal, Satzung), *Startseite* (Überschrift und „Was wir tun“) und
 *Mitgliedschaft* (Vorteile und Beiträge).
 
+### Neue Seite mit Vorlage anlegen
+**Inhalte → Seiten → Neu anlegen.** Rechts unter **Mit einer Vorlage beginnen** wählst du
+*Projektseite*, *Veranstaltungsseite* oder *Stellungnahme / Kampagne*. Beim ersten Speichern
+wird die Seite mit passenden Beispiel-Blöcken gefüllt; Texte ersetzen, Blöcke verschieben oder
+löschen. Die Seite erscheint nach dem Veröffentlichen unter `/slug/` (Deutsch: `/de/slug/`).
+Slugs wie `news`, `events`, `atlas`, `jobs` oder `contact` sind belegt.
+Mit **Vor Suchmaschinen verbergen** bleibt eine Seite aus Google und der Sitemap.
+
+Eine Übersicht aller Blöcke mit Beispielinhalten gibt es unter **/blocks/** auf der Website
+(nicht verlinkt und für Suchmaschinen verborgen).
+
+| Block | Wofür |
+|---|---|
+| Hero | Großer Einstieg mit Überschrift, Text, Buttons und Bild. Als erster Block ersetzt er den Seitenkopf. |
+| Bild-Text-Reihen | Abschnitte mit Bild, abwechselnd links und rechts |
+| Zahlen | 2 bis 6 Kennzahlen, z. B. Gründungsjahr, Mitglieder |
+| Schritte / Zeitleiste | Ablauf, Programm oder Projektphasen |
+| Karten mit Bild | Verweise auf Seiten, Projekte oder Dokumente |
+| Logos | Partner und Sponsoren, mit oder ohne Logo |
+| Video | YouTube oder Vimeo; lädt erst nach Klick auf Play (Datenschutz) |
+| Kontaktwege | E-Mail, Slack, LinkedIn usw. |
+| Personen | Auswahl aus *Team & Beirat* |
+| Kommende Veranstaltungen | Automatisch aus dem Kalender, optional nach Art gefiltert |
+
 ### Seiten mit Blöcken
 **Inhalte → Seiten** enthält Textseiten wie *Mission und Vision*, *Aktivitäten*, *Politik*,
 *Impressum* und *Datenschutz*. Eine Seite besteht aus Blöcken (Text, Feature-Liste,

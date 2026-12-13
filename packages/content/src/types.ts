@@ -180,7 +180,20 @@ export type Block =
   | { type: "faq"; heading?: L; items: { q: L; a: L }[] }
   | { type: "quote"; quote: L; author?: string; role?: L }
   | { type: "positions"; heading: L; intro?: L; source?: L; questions: { title: L; question: L; answers: { party: string; answer: L }[] }[] }
-  | { type: "postList"; heading: L; category: string; limit?: number };
+  | { type: "postList"; heading: L; category: string; limit?: number }
+  // layout blocks (page templates)
+  | { type: "hero"; heading: L; body?: L; image?: Img; primary?: Link; secondary?: Link }
+  | { type: "split"; heading?: L; rows: { title: L; body: L; image?: Img; link?: Link }[] }
+  | { type: "stats"; heading?: L; items: { value: string; label: L }[] }
+  | { type: "steps"; heading?: L; intro?: L; items: { title: L; body?: L; when?: L }[] }
+  | { type: "people"; heading?: L; intro?: L; people: string[] }
+  | { type: "logos"; heading?: L; items: { name: string; logo?: Img; href?: string }[] }
+  | { type: "cards"; heading?: L; intro?: L; items: { title: L; body?: L; image?: Img; href?: string }[] }
+  | { type: "embed"; heading?: L; url: string; title: L; caption?: L }
+  | { type: "events"; heading: L; kind?: EventKind; limit?: number }
+  | { type: "contact"; heading?: L; intro?: L; items: { channel: ContactChannel; label: L; value: string; href: string }[] };
+
+export type ContactChannel = "email" | "slack" | "linkedin" | "instagram" | "bluesky" | "website" | "phone";
 
 export type Page = {
   slug: string;
@@ -189,6 +202,8 @@ export type Page = {
   blocks: Block[];
   seo?: { description?: L };
   legacyUrl?: string;
+  /** keep out of search engines and the sitemap (e.g. drafts, the block gallery) */
+  noindex?: boolean;
 };
 
 export type Fee = { label: L; amount: number; note?: L };
